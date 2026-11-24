@@ -1,0 +1,14 @@
+<nav class="ruta-institucional" aria-label="Ubicación">
+  <ol class="list-unstyled d-flex flex-wrap m-0 row-gap-1 column-gap-2">
+    {% for elemento in elementos %}
+    <li class="d-flex align-items-center gap-2">
+      {% if not forloop.first %}<i class="fa-solid fa-chevron-right" aria-hidden="true"></i>{% endif %}
+      {% if elemento.url %}
+        <a href="{{ elemento.url }}" class="text-decoration-underline">{{ elemento.etiqueta }}</a>
+      {% else %}
+        <span{% if elemento.actual %} aria-current="page"{% endif %}>{{ elemento.etiqueta }}</span>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+</nav>

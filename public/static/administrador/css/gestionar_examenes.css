@@ -1,8 +1,8 @@
 
 .admin-container {
-  max-width: 1300px;
+  width: 100%;
+  max-width: 81.25rem;
   margin: 0 auto;
-  padding: 2.5rem 1.5rem;
 }
 
 .page-header h1 {
@@ -15,48 +15,46 @@
 
 .subtitle {
   color: #64748b;
-  font-size: 1.05rem;
-  margin-bottom: 2.5rem;
+  font-size: 0.875rem;
+  margin: 0;
 }
 
 
 .carreras-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr); 
-  gap: 24px;
-  margin-top: 20px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--espacio-grid);
 }
 
 
 .card-square {
   background: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: 16px;
-  padding: 1.75rem;
-  box-shadow: 0 4px 15px -2px rgba(15, 23, 42, 0.05), 
-              0 2px 6px -1px rgba(15, 23, 42, 0.03);
+  border-radius: 1rem;
+  padding: var(--espacio-panel);
+  min-width: 0;
+  box-shadow: 0 0.25rem 0.9375rem -0.125rem rgba(15, 23, 42, 0.05),
+              0 0.125rem 0.375rem -1px rgba(15, 23, 42, 0.03);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   box-sizing: border-box;
-  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
   position: relative;
   overflow: hidden;
 }
 
 .card-square:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 24px -4px rgba(15, 23, 42, 0.1), 
-              0 4px 8px -2px rgba(15, 23, 42, 0.04);
+  box-shadow: 0 0.75rem 1.5rem -0.25rem rgba(15, 23, 42, 0.1),
+              0 0.25rem 0.5rem -0.125rem rgba(15, 23, 42, 0.04);
   border-color: #cbd5e1;
 }
 
 .card-header-sq {
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  gap: 0.3125rem;
   align-items: flex-start;
-  margin-bottom: 1.5rem;
+  margin-bottom: 0.75rem;
 }
 
 .card-header-sq h3 {
@@ -70,20 +68,20 @@
 .badge-cargado {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 0.375rem;
   font-size: 0.75rem;
   font-weight: 700;
   color: #047857;
   background-color: #ecfdf5;
   border: 1px solid #a7f3d0;
-  padding: 4px 12px;
-  border-radius: 20px;
+  padding: 0.25rem 0.75rem;
+  border-radius: 1.25rem;
 }
 
 .card-body-sq {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 0.75rem;
   margin-top: auto;
 }
 
@@ -92,82 +90,73 @@
   font-size: 0.85rem;
   font-weight: 600;
   color: #475569;
-  margin-bottom: 8px;
+  margin-bottom: 0.375rem;
 }
 
 
 .input-file-sq {
   font-size: 0.85rem;
   width: 100%;
-  min-height: 90px;          
-  padding: 3rem;            
-  
-  border: 2px dashed #cbd5e1;
-  border-radius: 6px;         
+  min-height: 2.75rem;
+  padding: 0.625rem 0.75rem;
+
+  border: 0.125rem dashed #cbd5e1;
+  border-radius: 0.375rem;
   background-color: #f8fafc;
   color: #475569;
   box-sizing: border-box;
 
-  display: flex;
-  align-items: center;       
-  justify-content: center;   
-  
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 
 .input-file-sq:hover {
   background-color: #f1f5f9;
-  border-color: #1f3a94;      
+  border-color: var(--azul);
 }
 
 .input-file-sq:focus {
   outline: none;
-  border-color: #1f3a94;
+  border-color: var(--azul);
   background-color: #ffffff;
 }
 
 .card-actions {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 0.625rem;
 }
 
 .btn-primary-sq {
   width: 100%;
-  padding: 12px;
+  padding: 0.75rem;
   font-size: 0.9rem;
   font-weight: 600;
-  background-color: #1f3a94;
+  background-color: var(--azul);
   color: #ffffff;
   border: none;
-  border-radius: 10px;
+  border-radius: 0.625rem;
   cursor: pointer;
-  box-shadow: 0 2px 4px rgba(31, 58, 148, 0.2);
-  transition: all 0.2s ease;
+  box-shadow: 0 0.125rem 0.25rem rgba(31, 58, 148, 0.2);
+  transition: background-color 0.15s ease;
 }
 
 .btn-primary-sq:hover {
-  background-color: #162b70;
-  box-shadow: 0 4px 10px rgba(31, 58, 148, 0.3);
-  transform: translateY(-1px);
-}
-
-.btn-primary-sq:active {
-  transform: translateY(0);
+  background-color: var(--azul-oscuro);
+  box-shadow: 0 0.25rem 0.625rem rgba(31, 58, 148, 0.3);
 }
 
 .btn-quitar-sq {
   width: 100%;
-  padding: 10px;
+  padding: 0.625rem;
   font-size: 0.85rem;
   font-weight: 600;
   background-color: transparent;
   color: #dc2626;
-  border: 1.5px solid #fca5a5;
-  border-radius: 10px;
+  border: 0.09375rem solid #fca5a5;
+  border-radius: 0.625rem;
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 
 .btn-quitar-sq:hover {
@@ -179,14 +168,13 @@
   position: fixed;
   inset: 0;
   background: rgba(15, 23, 42, 0.5);
-  backdrop-filter: blur(4px);
+  backdrop-filter: blur(0.25rem);
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 20px;
+  padding: 1.25rem;
   opacity: 0;
   visibility: hidden;
-  transition: opacity 0.25s ease, visibility 0.25s ease;
   z-index: 1000;
 }
 
@@ -201,29 +189,23 @@ body.modal-abierto {
 
 .modal-box {
   width: 100%;
-  max-width: 440px;
+  max-width: 27.5rem;
   background: #ffffff;
-  border-radius: 16px;
-  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 
-              0 10px 10px -5px rgba(0, 0, 0, 0.04);
-  padding: 28px;
-  transform: scale(0.95);
-  transition: transform 0.2s ease;
-}
-
-.modal-overlay.mostrar .modal-box {
-  transform: scale(1);
+  border-radius: 1rem;
+  box-shadow: 0 1.25rem 1.5625rem -0.3125rem rgba(0, 0, 0, 0.1),
+              0 0.625rem 0.625rem -0.3125rem rgba(0, 0, 0, 0.04);
+  padding: 1.75rem;
 }
 
 .modal-box h2 {
-  margin: 0 0 10px 0;
+  margin: 0 0 0.625rem 0;
   font-size: 1.25rem;
   font-weight: 700;
   color: #0f172a;
 }
 
 .modal-box p {
-  margin: 0 0 24px 0;
+  margin: 0 0 1.5rem 0;
   color: #64748b;
   font-size: 0.95rem;
   line-height: 1.5;
@@ -232,12 +214,12 @@ body.modal-abierto {
 .modal-botones {
   display: flex;
   justify-content: flex-end;
-  gap: 12px;
+  gap: 0.75rem;
 }
 
 .btn-cancelar-modal {
-  padding: 10px 18px;
-  border-radius: 8px;
+  padding: 0.625rem 1.125rem;
+  border-radius: 0.5rem;
   border: 1px solid #cbd5e1;
   background: #ffffff;
   color: #475569;
@@ -251,10 +233,10 @@ body.modal-abierto {
 }
 
 .btn-confirmar-modal {
-  padding: 10px 18px;
-  border-radius: 8px;
+  padding: 0.625rem 1.125rem;
+  border-radius: 0.5rem;
   border: none;
-  background: #1f3a94;
+  background: var(--azul);
   color: white;
   font-weight: 600;
   cursor: pointer;
@@ -262,12 +244,12 @@ body.modal-abierto {
 }
 
 .btn-confirmar-modal:hover {
-  background-color: #162b70;
+  background-color: var(--azul-oscuro);
 }
 
 .btn-peligro-modal {
-  padding: 10px 18px;
-  border-radius: 8px;
+  padding: 0.625rem 1.125rem;
+  border-radius: 0.5rem;
   border: none;
   background: #dc2626;
   color: white;
@@ -280,15 +262,9 @@ body.modal-abierto {
   background-color: #b91c1c;
 }
 
-@media (max-width: 950px) {
-  .carreras-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
 @media (max-width: 600px) {
   .carreras-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -296,18 +272,19 @@ body.modal-abierto {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
-  gap: 16px;
+  gap: 0.625rem;
+  margin-bottom: var(--espacio-seccion);
   flex-wrap: wrap;
 }
 .btn-regresar {
   background: #6c757d;
   color: white;
-  padding: 8px 16px;
-  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
   text-decoration: none;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 0.375rem;
   font-size: 0.9rem;
   white-space: nowrap;
   transition: background-color 0.2s;
@@ -318,9 +295,9 @@ body.modal-abierto {
 }
 .modal-exito { text-align: center; }
 .modal-exito-icono {
-  width: 64px;
-  height: 64px;
-  margin: 0 auto 16px;
+  width: 4rem;
+  height: 4rem;
+  margin: 0 auto 1rem;
   border-radius: 50%;
   background: #dcfce7;
   color: #16a34a;
@@ -329,7 +306,7 @@ body.modal-abierto {
   justify-content: center;
 }
 .modal-botones-centro { justify-content: center; }
-.modal-botones-centro .btn-confirmar-modal { min-width: 140px; }
+.modal-botones-centro .btn-confirmar-modal { min-width: 8.75rem; }
 
 .modal-exito-icono--error {
   background: #fee2e2;

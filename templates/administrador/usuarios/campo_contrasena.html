@@ -1,0 +1,13 @@
+<div class="campo-usuario campo-usuario--completo">
+    <label class="form-label" for="{{ campo_id }}">{{ etiqueta }}</label>
+    <div class="input-group">
+        <input type="password" name="password" id="{{ campo_id }}" class="form-control"
+               minlength="8"{% if obligatorio %} maxlength="15" required{% endif %}
+               autocomplete="new-password" aria-describedby="{{ campo_id }}_ayuda">
+        <button type="button" class="btn btn-secundario" data-mostrar-password="{{ campo_id }}"
+                aria-controls="{{ campo_id }}" aria-pressed="false" aria-label="Mostrar contraseña">
+            <i class="fa-solid fa-eye" aria-hidden="true"></i>
+        </button>
+    </div>
+    <p class="form-text" id="{{ campo_id }}_ayuda">{{ ayuda }}</p>
+</div>

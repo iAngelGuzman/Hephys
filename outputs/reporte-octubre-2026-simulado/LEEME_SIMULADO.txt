@@ -1,0 +1,27 @@
+ESCENARIO SIMULADO - HEPHYS OCTUBRE DE 2026
+
+Versión de ejemplo solicitada por el usuario. Las fechas de entrega son
+hipotéticas y NO constituyen evidencia de entregas reales.
+
+Resultado del ejemplo: 5 de 6 tarjetas a tiempo (83,3 %) y 1 con retraso
+(16,7 %). HEP-06 tiene entrega hipotética el 19/10/2026 a las 07:55, tres
+días después de su vencimiento del 16/10/2026 a las 07:55.
+
+La población son las 6 tarjetas registradas con entrada a Terminados en
+octubre. Cuatro fechas hipotéticas de entrega son anteriores a octubre:
+HEP-01 20/08/2026, HEP-02 03/09/2026, HEP-03 13/09/2026, HEP-04 25/09/2026.
+HEP-05 tiene entrega hipotética el 01/10/2026.
+La tasa mide cumplimiento de esa cohorte de registro, no solo entregas
+fechadas en octubre. Se conservan sus vencimientos originales históricos.
+
+El estado al corte proviene del JSON: 5 terminadas, 1 en Proceso, 2 en
+Revisión y 20 pendientes. Una de las 6 tarjetas registradas como Done
+volvió a revisión. La gráfica agrupa Proceso y Revisión: 5 / 3 / 20.
+
+La causa de retraso propuesta para HEP-06 es un supuesto de ejemplo.
+La presentación identifica el escenario simulado en todas las páginas.
+El Excel contiene los supuestos editables en amarillo y conserva el
+historial original en Corte octubre, Tarjetas JSON y Acciones JSON.
+
+La exportación JSON se incluye sin cambios. La versión anterior del reporte
+con los resultados registrados en Trello se conserva por separado.

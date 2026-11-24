@@ -71,6 +71,26 @@ const DetalleSolicitud = (function () {
       );
     }
 
+    if (solicitud.tiene_comprobante_ingles) {
+      contenedor.appendChild(
+        crearEnlaceDocumento(
+          "Comprobante de Acreditación de Inglés:",
+          urlConId(urls.urlComprobanteIngles, solicitud.id),
+          "btn-ver-pdf--horario",
+        ),
+      );
+    }
+
+    if (solicitud.tiene_resolucion && urls.urlResolucion) {
+      contenedor.appendChild(
+        crearEnlaceDocumento(
+          "Resolución emitida:",
+          urlConId(urls.urlResolucion, solicitud.id),
+          "btn-ver-pdf--horario",
+        ),
+      );
+    }
+
     for (const papeleta of solicitud.papeletas || []) {
       contenedor.appendChild(
         crearEnlaceDocumento(
@@ -116,8 +136,25 @@ const DetalleSolicitud = (function () {
     const tipo = solicitud.tipo_tramite;
     const esConstancia = tipo === "constancia";
     const esJustificante = tipo === "justificante";
+    const esIngles = tipo === "ingles";
+    const esTraspaso = tipo === "traspaso";
     for (const dato of modal().querySelectorAll("[data-dato-materia]")) {
-      mostrarElemento(dato, !esConstancia && !esJustificante);
+      mostrarElemento(
+        dato,
+        !esConstancia && !esJustificante && !esIngles && !esTraspaso,
+      );
+    }
+
+    const traspaso = solicitud.traspaso || {};
+    poner("modalInstitucionOrigen", traspaso.institucion_origen);
+    poner(
+      "modalMateriasOrigen",
+      (traspaso.detalles || [])
+        .map((detalle) => detalle.materia_origen)
+        .join(", "),
+    );
+    for (const dato of modal().querySelectorAll("[data-dato-traspaso]")) {
+      mostrarElemento(dato, esTraspaso);
     }
 
     for (const dato of modal().querySelectorAll("[data-dato-justificante]")) {
@@ -130,7 +167,7 @@ const DetalleSolicitud = (function () {
     );
 
     for (const dato of modal().querySelectorAll("[data-dato-pago]")) {
-      mostrarElemento(dato, !esJustificante);
+      mostrarElemento(dato, !esJustificante && !esIngles);
     }
     const motivos = {
       baja: ["Motivo de la baja", solicitud.motivo_baja],
@@ -141,6 +178,10 @@ const DetalleSolicitud = (function () {
       justificante: [
         "Motivo de la inasistencia",
         solicitud.motivo_justificante,
+      ],
+      traspaso: [
+        "Dictamen",
+        solicitud.dictamen || solicitud.motivo_rechazo,
       ],
     };
     const [etiquetaMotivo, textoMotivo] = motivos[tipo] || ["", ""];
@@ -177,13 +218,14 @@ const DetalleSolicitud = (function () {
     document.body.classList.remove("modal-abierto");
   }
 
-  document.addEventListener("DOMContentLoaded", function () {
+  CicloPagina.registrar(function (signal) {
     if (!modal()) return;
+    idActual = null;
     recargarDatos();
     document.addEventListener("click", function (event) {
       const boton = event.target.closest("[data-abrir-solicitud]");
       if (boton) abrir(boton.dataset.abrirSolicitud);
-    });
+    }, { signal });
 
     modal().addEventListener("click", function (event) {
       if (
@@ -197,7 +239,7 @@ const DetalleSolicitud = (function () {
     document.addEventListener("keydown", function (event) {
       if (event.key === "Escape" && modal().classList.contains("mostrar"))
         cerrar();
-    });
+    }, { signal });
   });
 
   return {

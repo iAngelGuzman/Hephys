@@ -1,0 +1,21 @@
+<nav class="paginacion-tabla" id="paginacion-contenedor" aria-label="Páginas de resultados">
+    {% if pagina.has_other_pages %}
+    <ul class="pagination pagination-sm justify-content-end flex-wrap mb-0">
+        {% if pagina.has_previous %}
+        <li class="page-item"><a class="page-link" href="{% querystring consulta page=pagina.previous_page_number %}" aria-label="Página anterior">‹</a></li>
+        {% endif %}
+        {% for numero in rango %}
+            {% if numero == pagina.number %}
+            <li class="page-item active"><span class="page-link" aria-current="page">{{ numero }}</span></li>
+            {% elif numero == elipsis %}
+            <li class="page-item disabled"><span class="page-link">{{ numero }}</span></li>
+            {% else %}
+            <li class="page-item"><a class="page-link" href="{% querystring consulta page=numero %}" aria-label="Página {{ numero }}">{{ numero }}</a></li>
+            {% endif %}
+        {% endfor %}
+        {% if pagina.has_next %}
+        <li class="page-item"><a class="page-link" href="{% querystring consulta page=pagina.next_page_number %}" aria-label="Página siguiente">›</a></li>
+        {% endif %}
+    </ul>
+    {% endif %}
+</nav>

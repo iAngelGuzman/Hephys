@@ -1,7 +1,5 @@
 {% extends "base.html" %}
-{% load static %}
-
-{% block title %}Trámites{% endblock %}
+{% load static navegacion %}
 
 {% block extra_css %}
 <link
@@ -12,12 +10,17 @@
 
 {% block content %}
 <section class="tramites-page">
-  <h1>Trámites para configurar</h1>
-  <br />
+  <header class="catalogo-intro">
+    <div>
+      <h1>{% titulo_pagina %}</h1>
+      <p>Administra los periodos, la oferta educativa y los calendarios de evaluación.</p>
+    </div>
+  </header>
   <div class="tramites-grid">
 
     <article class="tramite-card">
-      <header class="card-header">Exámenes extraordinarios y titulo de suficiencia</header>
+      {% titulo_pagina 'administrador:configurar_examenes' as titulo_examenes %}
+      <header class="card-header"><i class="fa-solid fa-calendar-days me-3" aria-hidden="true"></i> {{ titulo_examenes }}</header>
       <div class="card-body">
         <p class="descripcion">
           Gestiona el calendario de exámenes.
@@ -26,12 +29,14 @@
       <a
         href="{% url 'administrador:configurar_examenes' %}"
         class="btn-solicitar"
+        aria-label="Abrir {{ titulo_examenes }}"
       >
-        Administrar
+        Abrir <i class="fa-solid fa-arrow-right ms-2" aria-hidden="true"></i>
       </a>
     </article>
     <article class="tramite-card">
-      <header class="card-header">Altas y bajas</header>
+      {% titulo_pagina 'administrador:configurar_altas_bajas' as titulo_periodos %}
+      <header class="card-header"><i class="fa-solid fa-arrow-right-arrow-left me-3" aria-hidden="true"></i> {{ titulo_periodos }}</header>
       <div class="card-body">
         <p class="descripcion">
           Revisa y gestiona las solicitudes de altas y bajas de experiencias
@@ -41,8 +46,9 @@
       <a
         href="{% url 'administrador:configurar_altas_bajas' %}"
         class="btn-solicitar"
+        aria-label="Abrir {{ titulo_periodos }}"
       >
-        Administrar
+        Abrir <i class="fa-solid fa-arrow-right ms-2" aria-hidden="true"></i>
       </a>
     </article>
 

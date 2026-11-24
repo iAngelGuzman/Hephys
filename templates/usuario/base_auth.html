@@ -1,0 +1,21 @@
+{% extends "base_documento.html" %}
+{% load static %}
+{% block estilos %}
+<link rel="stylesheet" href="{% static 'usuario/css/auth.css' %}" />
+{% endblock %}
+{% block layout_class %}hephys-auth{% endblock %}
+{% block body %}
+<div class="auth-campus" aria-hidden="true"></div>
+<div class="auth-panel">
+  <div class="auth-university">Universidad Veracruzana</div>
+  <main class="auth-main d-flex flex-column align-items-center overflow-y-auto" id="contenido-principal" tabindex="0">
+    <div class="auth-content w-100 flex-shrink-0">{% block content %}{% endblock %}</div>
+  </main>
+</div>
+{% include "componentes/pie_institucional.html" only %}
+{% endblock %}
+{% block scripts %}
+<script src="{% static 'usuario/js/mostrar_password.js' %}"></script>
+<script src="{% static 'usuario/js/errores_acceso.js' %}"></script>
+{% block extra_js %}{% endblock %}
+{% endblock %}

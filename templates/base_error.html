@@ -1,0 +1,14 @@
+{% extends "base_documento.html" %}
+
+{% block title %}{% block estado_error %}{% endblock %}{% endblock %}
+{% block layout_class %}hephys-error{% endblock %}
+{% block body %}
+<header class="error-cabecera">{% include "componentes/marca.html" only %}</header>
+<main class="error-contenido" id="contenido-principal">
+  <section class="error-panel">
+    {% block detalle_error %}{% endblock %}
+    <a class="btn btn-primary" href="{% url 'inicio_portal' %}">Volver al portal</a>
+  </section>
+</main>
+{% include "componentes/pie_institucional.html" only %}
+{% endblock %}

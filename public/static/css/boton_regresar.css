@@ -1,17 +1,17 @@
 .barra-regresar {
   display: flex;
   justify-content: flex-start; 
-  margin-bottom: 12px;
+  margin-bottom: 0.75rem;
 }
 .btn-regresar-seccion {
   background: #6c757d;
   color: #ffffff;
-  padding: 8px 16px;
-  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
   text-decoration: none;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 0.375rem;
   font-size: 0.9rem;
   font-weight: 500;
   line-height: 1.2;

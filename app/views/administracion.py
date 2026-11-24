@@ -2,15 +2,18 @@ import json
 import logging
 from datetime import date
 
-from django.db import transaction
+from django.db import IntegrityError, transaction
 from django.http import Http404, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
+from django.utils import timezone
 from django.utils.http import url_has_allowed_host_and_scheme
 from django.views.decorators.http import require_GET, require_POST
 from django.contrib import messages
+from django.contrib.auth import update_session_auth_hash
 from django.db.models import Q
 from django.core.paginator import Paginator
 from app.models.administrador import HorarioExamen
+from app.controllers.resoluciones import emitir_resolucion_ingles
 from app.controllers.constantes_administracion import CARRERA_CODES, CUPO_MAXIMO
 from app.models.estudiante import Estudiante
 from app.models.secretaria import Secretaria
@@ -20,16 +23,22 @@ from app.models.solicitud import (
     Solicitud,
 )
 from app.controllers.decoradores import rol_requerido
+from app.controllers.servicios_traspaso import (
+    TransicionTraspasoInvalida,
+    aprobar_traspaso_academica,
+    rechazar_traspaso_academica,
+)
 from app.models.usuario import User
 from app.views.forms.administrador import (
     CalendarioMatriculaForm,
     CrearSecretariaForm,
-    EditarSecretariaForm,
+    EditarUsuarioForm,
     PeriodoTramiteForm,
     SubirCalendarioExamenesForm,
     SubirOfertaPDFForm,
     primer_error,
 )
+from app.views.tablas import ordenar_tabla
 from app.controllers.servicios_administracion import (
     eliminar_calendario_matricula,
     guardar_periodo_tramite,
@@ -193,7 +202,7 @@ def gestion_cupos(request):
             return redirect(anterior)
         return redirect("administrador:gestion_cupos")
 
-    ofertas_list = ExperienciaEducativaOferta.objects.all().order_by("nrc")
+    ofertas_list = ExperienciaEducativaOferta.objects.select_related("experiencia_educativa")
 
     carrera_filtro = request.GET.get("carrera", "")
     if carrera_filtro:
@@ -210,6 +219,13 @@ def gestion_cupos(request):
             | Q(experiencia_educativa__carrera__icontains=busqueda)
         )
 
+    ofertas_list = ordenar_tabla(ofertas_list, request.GET, {
+        "nrc": ("nrc",),
+        "experiencia": ("experiencia_educativa__nombre",),
+        "carrera": ("experiencia_educativa__carrera",),
+        "docente": ("docente",),
+        "cupo": ("cupo",),
+    }, ("nrc",))
     paginator = Paginator(ofertas_list, 15)
     page_number = request.GET.get("page")
     ofertas = paginator.get_page(page_number)
@@ -325,21 +341,20 @@ def eliminar_horario_examenes(request):
     return redirect("administrador:configurar_examenes")
 
 
-def _secretarias_de_grupo():
-    """
-    Usuarios que se administran desde "Control de usuarios". Las vistas
-    solo pueden actuar sobre estos: nunca sobre alumnos ni sobre otros
-    administradores (incluido el propio usuario conectado).
-    """
-    return User.objects.filter(rol=User.Rol.SECRETARIA_GRUPO)
+def _usuarios_editables(usuario_actual):
+    usuarios = User.objects.all()
+    if not usuario_actual.is_superuser:
+        usuarios = usuarios.filter(is_superuser=False)
+    return usuarios
 
 
-@rol_requerido(User.Rol.ADMINISTRADOR)
-def control_usuarios(request):
-    usuarios_list = _secretarias_de_grupo().order_by(
-        "first_name", "last_name", "username"
-    )
-
+def _render_control_usuarios(request, **contexto):
+    usuarios_list = User.objects.select_related("perfil_estudiante")
+    rol = request.GET.get("rol", "")
+    if rol in User.Rol.values:
+        usuarios_list = usuarios_list.filter(rol=rol)
+    else:
+        rol = ""
     busqueda = request.GET.get("q", "").strip()
     if busqueda:
         usuarios_list = usuarios_list.filter(
@@ -349,6 +364,12 @@ def control_usuarios(request):
             | Q(email__icontains=busqueda)
         )
 
+    usuarios_list = ordenar_tabla(usuarios_list, request.GET, {
+        "nombre": ("first_name", "last_name"),
+        "usuario": ("username",),
+        "rol": ("rol",),
+        "estado": ("is_active",),
+    }, ("first_name", "last_name", "username"))
     paginator = Paginator(usuarios_list, 15)
     usuarios = paginator.get_page(request.GET.get("page"))
 
@@ -357,15 +378,28 @@ def control_usuarios(request):
         "administrador/control_usuarios.html",
         {
             "usuarios": usuarios,
+            "roles": User.Rol.choices,
+            "rol_seleccionado": rol,
             "busqueda_seleccionada": busqueda,
+            **contexto,
         },
     )
 
 
 @rol_requerido(User.Rol.ADMINISTRADOR)
+def control_usuarios(request):
+    return _render_control_usuarios(request)
+
+
+@rol_requerido(User.Rol.ADMINISTRADOR)
 @require_POST
+@transaction.atomic
 def cambiar_estado_usuario(request, user_id):
-    usuario = get_object_or_404(_secretarias_de_grupo(), id=user_id)
+    if user_id == request.user.pk:
+        messages.error(request, "No puedes desactivar la cuenta con la que iniciaste sesión.")
+        return redirect("administrador:control_usuarios")
+
+    usuario = get_object_or_404(_usuarios_editables(request.user).select_for_update(), id=user_id)
     usuario.is_active = not usuario.is_active
     usuario.save(update_fields=["is_active"])
 
@@ -387,21 +421,7 @@ def crear_secretaria(request):
             return JsonResponse({"success": False, "error": error_msg}, status=400)
 
         messages.error(request, error_msg)
-        usuarios_list = _secretarias_de_grupo().order_by(
-            "first_name", "last_name", "username"
-        )
-        paginator = Paginator(usuarios_list, 15)
-        usuarios = paginator.get_page(request.GET.get("page"))
-
-        return render(
-            request,
-            "administrador/control_usuarios.html",
-            {
-                "usuarios": usuarios,
-                "formCrear": form,
-                "abrir_modal_crear": True,
-            },
-        )
+        return _render_control_usuarios(request, formCrear=form, abrir_modal_crear=True)
 
     try:
         with transaction.atomic():
@@ -433,9 +453,10 @@ def crear_secretaria(request):
 
 @rol_requerido(User.Rol.ADMINISTRADOR)
 @require_POST
+@transaction.atomic
 def editar_usuario(request, user_id):
-    usuario = get_object_or_404(_secretarias_de_grupo(), id=user_id)
-    form = EditarSecretariaForm(request.POST, instance=usuario)
+    usuario = get_object_or_404(_usuarios_editables(request.user).select_for_update(), id=user_id)
+    form = EditarUsuarioForm(request.POST, instance=usuario)
 
     if not form.is_valid():
         error_msg = primer_error(form)
@@ -445,7 +466,14 @@ def editar_usuario(request, user_id):
         return redirect("administrador:control_usuarios")
 
     try:
-        usuario = form.save()
+        with transaction.atomic():
+            usuario = form.save()
+    except IntegrityError:
+        error_msg = "Alguno de los datos de la cuenta ya está en uso."
+        if request.headers.get("X-Requested-With") == "XMLHttpRequest":
+            return JsonResponse({"success": False, "error": error_msg}, status=409)
+        messages.error(request, error_msg)
+        return redirect("administrador:control_usuarios")
     except Exception:
         logger.exception("Error al actualizar el usuario %s", user_id)
         error_msg = (
@@ -455,6 +483,9 @@ def editar_usuario(request, user_id):
             return JsonResponse({"success": False, "error": error_msg}, status=500)
         messages.error(request, error_msg)
         return redirect("administrador:control_usuarios")
+
+    if usuario.pk == request.user.pk and form.cleaned_data.get("password"):
+        update_session_auth_hash(request, usuario)
 
     mensaje_exito = (
         f"El usuario '{usuario.username}' ha sido actualizado correctamente."
@@ -472,24 +503,59 @@ TRAMITES_REVISION_ACADEMICA = [
     Solicitud.TipoTramite.ALTA,
     Solicitud.TipoTramite.BAJA,
     Solicitud.TipoTramite.JUSTIFICANTE,
+    Solicitud.TipoTramite.TRASPASO,
 ]
-_PENDIENTES_ACADEMICA = Q(
-    estado=Solicitud.Estado.PENDIENTE_ACADEMICA,
-    tipo_tramite__in=TRAMITES_REVISION_ACADEMICA,
-) | Q(
-    estado=Solicitud.Estado.PENDIENTE_FIRMA,
-    tipo_tramite=Solicitud.TipoTramite.CONSTANCIA,
+_PENDIENTES_ACADEMICA = (
+    Q(
+        estado=Solicitud.Estado.PENDIENTE_ACADEMICA,
+        tipo_tramite__in=[
+            Solicitud.TipoTramite.ALTA,
+            Solicitud.TipoTramite.BAJA,
+            Solicitud.TipoTramite.JUSTIFICANTE,
+        ],
+    )
+    | Q(
+        estado=Solicitud.Estado.PENDIENTE_FIRMA,
+        tipo_tramite=Solicitud.TipoTramite.CONSTANCIA,
+    )
+    # El traspaso llega a Secretaría Académica solo después de que
+    # coordinación lo dictaminó (PENDIENTE_ACADEMICA -> PENDIENTE).
+    | Q(
+        estado=Solicitud.Estado.PENDIENTE,
+        tipo_tramite__in=[Solicitud.TipoTramite.TRASPASO, Solicitud.TipoTramite.INGLES],
+    )
 )
 
 
 def _pendiente_con_academica(solicitud):
     return (
         solicitud.estado == Solicitud.Estado.PENDIENTE_ACADEMICA
-        and solicitud.tipo_tramite in TRAMITES_REVISION_ACADEMICA
+        and solicitud.tipo_tramite
+        in [
+            Solicitud.TipoTramite.ALTA,
+            Solicitud.TipoTramite.BAJA,
+            Solicitud.TipoTramite.JUSTIFICANTE,
+        ]
     ) or (
         solicitud.estado == Solicitud.Estado.PENDIENTE_FIRMA
         and solicitud.tipo_tramite == Solicitud.TipoTramite.CONSTANCIA
+    ) or (
+        solicitud.estado == Solicitud.Estado.PENDIENTE
+        and solicitud.tipo_tramite in [Solicitud.TipoTramite.TRASPASO, Solicitud.TipoTramite.INGLES]
     )
+
+
+def _leer_dictamen(request):
+    """Lee el dictamen opcional del cuerpo JSON de una aprobación."""
+    if not request.body:
+        return ""
+    try:
+        datos = json.loads(request.body)
+    except (json.JSONDecodeError, UnicodeDecodeError):
+        return ""
+    if not isinstance(datos, dict):
+        return ""
+    return str(datos.get("dictamen", "")).strip()
 
 
 @rol_requerido(User.Rol.ADMINISTRADOR)
@@ -497,8 +563,8 @@ def _pendiente_con_academica(solicitud):
 def solicitudes_pendientes(request):
     pendientes = (
         Solicitud.objects.filter(_PENDIENTES_ACADEMICA)
-        .select_related("estudiante")
-        .prefetch_related("comprobantes")
+        .select_related("estudiante", "traspaso")
+        .prefetch_related("comprobantes", "traspaso__detalles")
         .order_by("fecha_solicitud")
     )
 
@@ -576,6 +642,10 @@ def _dias_autorizados(request, solicitud):
 @rol_requerido(User.Rol.ADMINISTRADOR)
 @require_POST
 def aprobar_solicitud(request, pk):
+    dictamen = _leer_dictamen(request) or (
+        "Aprobado por Secretaría Académica."
+    )
+    archivo_emitido = None
     try:
         with transaction.atomic():
             solicitud = get_object_or_404(Solicitud.objects.select_for_update(), id=pk)
@@ -589,12 +659,50 @@ def aprobar_solicitud(request, pk):
                     status=409,
                 )
 
+            if solicitud.tipo_tramite == Solicitud.TipoTramite.TRASPASO:
+                aprobar_traspaso_academica(solicitud.id, request.user, dictamen)
+                transaction.on_commit(
+                    lambda: messages.success(request, "La solicitud se aprobó correctamente.")
+                )
+                return JsonResponse(
+                    {
+                        "success": True,
+                        "nuevo_estado": Solicitud.Estado.ACEPTADA.label,
+                    }
+                )
+
+            if solicitud.tipo_tramite == Solicitud.TipoTramite.INGLES:
+                solicitud.estado = Solicitud.Estado.ACEPTADA
+                solicitud.revisor = request.user
+                solicitud.fecha_dictamen = timezone.now()
+                solicitud.dictamen = dictamen
+                emitir_resolucion_ingles(solicitud, request.user)
+                archivo_emitido = solicitud.documento_resolucion
+                solicitud.save(update_fields=["estado", "revisor", "fecha_dictamen", "dictamen",
+                                              "documento_resolucion", "hash_resolucion"])
+                messages.success(request, "La solicitud se aprobó correctamente.")
+                return JsonResponse({"success": True, "nuevo_estado": solicitud.get_estado_display()})
+
             if solicitud.tipo_tramite == Solicitud.TipoTramite.CONSTANCIA:
                 solicitud.estado = Solicitud.Estado.ACEPTADA
                 solicitud.observaciones = (
                     solicitud.observaciones or ""
                 ) + " | Firmada y sellada por Secretaría Académica."
-                solicitud.save(update_fields=["estado", "observaciones"])
+                solicitud.revisor = request.user
+                solicitud.fecha_dictamen = timezone.now()
+                solicitud.dictamen = dictamen
+                solicitud.save(
+                    update_fields=[
+                        "estado",
+                        "observaciones",
+                        "revisor",
+                        "fecha_dictamen",
+                        "dictamen",
+                    ]
+                )
+                transaction.on_commit(
+                    lambda: messages.success(request, "La constancia se aprobó correctamente.")
+                )
                 return JsonResponse(
                     {"success": True, "nuevo_estado": solicitud.get_estado_display()}
                 )
@@ -606,7 +714,16 @@ def aprobar_solicitud(request, pk):
                         {"success": False, "error": error_cupo}, status=400
                     )
 
-            campos = ["estado", "observaciones"]
+            campos = [
+                "estado",
+                "observaciones",
+                "revisor",
+                "fecha_dictamen",
+                "dictamen",
+            ]
+            solicitud.revisor = request.user
+            solicitud.fecha_dictamen = timezone.now()
+            solicitud.dictamen = dictamen
             if solicitud.tipo_tramite == Solicitud.TipoTramite.JUSTIFICANTE:
                 inicio, fin, error_dias = _dias_autorizados(request, solicitud)
                 if error_dias:
@@ -623,9 +740,15 @@ def aprobar_solicitud(request, pk):
             ) + " | Aprobado por Secretaría Académica."
             solicitud.save(update_fields=campos)
 
+    except TransicionTraspasoInvalida as error:
+        return JsonResponse(
+            {"success": False, "error": error.mensaje}, status=error.status
+        )
     except Http404:
         raise
     except Exception:
+        if archivo_emitido:
+            archivo_emitido.delete(save=False)
         logger.exception("Error inesperado al aprobar la solicitud académica %s", pk)
         return JsonResponse(
             {
@@ -635,6 +758,7 @@ def aprobar_solicitud(request, pk):
             status=500,
         )
 
+    messages.success(request, "La solicitud se turnó a Secretaría de grupo.")
     return JsonResponse(
         {"success": True, "nuevo_estado": solicitud.get_estado_display()}
     )
@@ -673,12 +797,36 @@ def rechazar_solicitud(request, pk):
                     status=409,
                 )
 
+            if solicitud.tipo_tramite == Solicitud.TipoTramite.TRASPASO:
+                rechazar_traspaso_academica(solicitud.id, request.user, motivo)
+                transaction.on_commit(
+                    lambda: messages.success(request, "La solicitud se rechazó correctamente.")
+                )
+                return JsonResponse({"success": True})
+
             solicitud.estado = Solicitud.Estado.RECHAZADA_ACADEMICA
             solicitud.observaciones = (
                 solicitud.observaciones or ""
             ) + f" | Rechazado por Secretaría Académica: {motivo}"
-            solicitud.save(update_fields=["estado", "observaciones"])
+            solicitud.motivo_rechazo = motivo
+            solicitud.dictamen = motivo
+            solicitud.revisor = request.user
+            solicitud.fecha_dictamen = timezone.now()
+            solicitud.save(
+                update_fields=[
+                    "estado",
+                    "observaciones",
+                    "motivo_rechazo",
+                    "dictamen",
+                    "revisor",
+                    "fecha_dictamen",
+                ]
+            )
 
+    except TransicionTraspasoInvalida as error:
+        return JsonResponse(
+            {"success": False, "error": error.mensaje}, status=error.status
+        )
     except Http404:
         raise
     except Exception:
@@ -691,6 +839,7 @@ def rechazar_solicitud(request, pk):
             status=500,
         )
 
+    messages.success(request, "La solicitud se rechazó correctamente.")
     return JsonResponse({"success": True})
 
 
@@ -702,16 +851,17 @@ def historial_solicitudes(request):
                 Q(tipo_tramite__in=TRAMITES_REVISION_ACADEMICA)
                 & ~Q(estado=Solicitud.Estado.PENDIENTE_ACADEMICA)
             )
+            | Q(tipo_tramite=Solicitud.TipoTramite.INGLES, estado=Solicitud.Estado.RECHAZADA)
             | Q(
-                tipo_tramite=Solicitud.TipoTramite.CONSTANCIA,
+                tipo_tramite__in=[Solicitud.TipoTramite.CONSTANCIA, Solicitud.TipoTramite.INGLES],
                 estado__in=[
                     Solicitud.Estado.ACEPTADA,
                     Solicitud.Estado.RECHAZADA_ACADEMICA,
                 ],
             )
         )
-        .select_related("estudiante")
-        .prefetch_related("comprobantes")
+        .select_related("estudiante", "traspaso")
+        .prefetch_related("comprobantes", "traspaso__detalles")
         .order_by("-fecha_solicitud")
     )
 

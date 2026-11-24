@@ -1,0 +1,6 @@
+<th scope="col"{% if activa %} aria-sort="{% if ascendente %}ascending{% else %}descending{% endif %}"{% endif %}>
+    <a class="tabla-ordenar" href="{% querystring consulta %}">
+        {{ etiqueta }}
+        <i class="fa-solid {% if not activa %}fa-sort{% elif ascendente %}fa-sort-up{% else %}fa-sort-down{% endif %}" aria-hidden="true"></i>
+    </a>
+</th>

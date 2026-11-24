@@ -18,6 +18,7 @@ todos los workers de gunicorn comparten las mismas cuentas.
 """
 
 from django.core.cache import cache
+from django.utils.crypto import salted_hmac
 
 MAXIMO_INTENTOS_POR_IP = 5
 MAXIMO_INTENTOS_POR_USUARIO = 20
@@ -67,3 +68,21 @@ def registrar_intento_fallido(request, identificador):
 
 def limpiar_intentos(request, identificador):
     cache.delete_many([clave for clave, _ in _claves(request, identificador)])
+
+
+def permitir_recuperacion(request, identificador, email):
+    huella_ip = salted_hmac("recuperacion-ip", _ip_cliente(request)).hexdigest()
+    clave_ip = f"recuperacion:ip:{huella_ip}"
+    ventana = MINUTOS_BLOQUEO * 60
+    cache.add(clave_ip, 0, timeout=ventana)
+    try:
+        intentos = cache.incr(clave_ip)
+    except ValueError:
+        cache.set(clave_ip, 1, timeout=ventana)
+        intentos = 1
+    if intentos > 10:
+        return False
+
+    identidad = f"{identificador.casefold()}\0{email.casefold()}"
+    huella = salted_hmac("recuperacion", identidad).hexdigest()
+    return cache.add(f"recuperacion:cuenta:{huella}", 1, timeout=60)

@@ -1,0 +1,10 @@
+{
+  "onTime": 5,
+  "late": 1,
+  "rate": 0.8333333333333334,
+  "lateDays": 3,
+  "sourceUnchanged": true,
+  "originalReportRate": 0,
+  "scenarioLabelOnAllSlides": true,
+  "package": "C:\\Users\\JoseANG3L\\Desktop\\UV\\Semestre 7\\Proyecto Integrador\\Hephys\\Pagina Web\\Hephys\\outputs\\reporte-octubre-2026-simulado\\HEPHYS_Entrega_Octubre_2026_Simulado.zip"
+}

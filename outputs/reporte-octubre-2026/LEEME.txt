@@ -1,0 +1,44 @@
+HEPHYS - REPORTE DE OCTUBRE DE 2026
+Presentado por José Ángel Guzmán Zavaleta
+
+Archivos de entrega
+- HEPHYS_Resultados_Octubre_2026_Entrega.pptx: presentación editable de 9 diapositivas.
+- HEPHYS_Analisis_Octubre_2026.xlsx: Excel utilizado, con cálculos y datos tabulados.
+- HEPHYS_Exportacion_2026-11-10.json: copia exacta de la exportación aportada.
+
+Periodo: del 1 de octubre de 2026 a las 00:00 al 1 de noviembre a las 00:00,
+con límite final exclusivo. Hora del centro de México, UTC-6.
+Los cambios posteriores al corte se revierten a partir de actions[].
+
+Universo de la gráfica: 28 tarjetas HEP. Se conservan las 44 tarjetas del JSON
+en el Excel, incluidas 16 tarjetas informativas, separadores y actividades
+heredadas sin código HEP. El plan completo incluye vencimientos de otros meses.
+
+Resultados: 5 terminadas, 1 en Proceso, 2 en Revisión y 20 pendientes.
+La gráfica de tres categorías agrupa Proceso y Revisión: 5 / 3 / 20.
+No existe una lista Testing. WIP estricto 1; al añadir revisión, 3.
+Velocidad: 6 tarjetas únicas entraron a Terminados mediante 10 movimientos.
+HEP-04 volvió a revisión, por eso permanecían 5 terminadas al corte.
+Cumplimiento registrado: 0 de 6 entradas a tiempo. La fecha comparada es el due
+vigente en la primera entrada a Terminados del mes, no el due actual.
+Las 5 conservadas en Terminados también registran retraso.
+
+El historial prueba movimientos registrados, no fechas reales de entrega.
+Las causas de los atrasos no constan en comentarios de octubre. El reporte
+distingue los hechos medibles de las hipótesis tomadas del PDF de septiembre.
+Hay 10 altas HEP y 0 nuevas tarjetas con etiquetas observadas de urgencia o
+cambio de requerimiento. Sin línea base aprobada no se puede afirmar que las
+10 altas fueran trabajo no planificado. Las etiquetas corresponden a la foto
+de exportación y no prueban todas sus altas o bajas históricas.
+
+El Excel tiene cinco hojas: Resumen, Corte octubre, Tarjetas JSON,
+Acciones JSON y Checklists JSON. Conserva 566 acciones, 36 listas de
+verificación y 126 ítems. El resumen y los cálculos del corte usan fórmulas.
+Los campos extensos de descripción y JSON conservan su texto completo.
+Para un nuevo corte hay que reprocesar el historial de la nueva exportación.
+
+El plan de noviembre es una propuesta fechada el 10/11/2026. No presenta los
+avances de noviembre como resultados de octubre ni modifica el tablero.
+
+SHA-256 del JSON original:
+c4f1c75d656ecae2e687c042fb7316d4de36de573c1025ccab2b8c90a6370617

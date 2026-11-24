@@ -1,0 +1,20 @@
+<div class="auth-field{% if ancho_completo %} auth-field--completo{% endif %}">
+  <label class="form-label" for="{{ campo.id_for_label }}">{{ campo.label }}</label>
+  {% if icono or contrasena %}
+  <div class="input-group">
+    {% if icono %}
+    <span class="input-group-text auth-field-icon" aria-hidden="true"><i class="fa-solid {{ icono }}"></i></span>
+    {% endif %}
+    {{ campo }}
+    {% if contrasena %}
+    {% include "usuario/componentes/mostrar_contrasena.html" with campo_id=campo.id_for_label only %}
+    {% endif %}
+  </div>
+  {% else %}
+  {{ campo }}
+  {% endif %}
+  {% if campo.help_text %}
+  <p class="form-text" id="{{ campo.auto_id }}_helptext">{{ campo.help_text }}</p>
+  {% endif %}
+  {% if not errores_fuera_del_campo %}{{ campo.errors }}{% endif %}
+</div>

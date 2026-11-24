@@ -9,10 +9,11 @@ Parámetros alineados con la documentación técnica del proyecto (Semana 8):
 
 * Driver: MySQL (``django.db.backends.mysql`` -> mysqlclient).
 * Juego de caracteres: ``utf8mb4`` (acentos, ñ y emojis sin corrupción).
-* Modo estricto: MySQL rechaza datos truncados o inválidos en lugar de
-  guardarlos a medias (equivalente a ``PDO::ATTR_ERRMODE`` estricto).
-* Emulación de consultas desactivada: Django/mysqlclient usan sentencias
-  preparadas nativas, lo que neutraliza la inyección SQL.
+* Modo estricto: MySQL rechaza datos truncados o inválidos según los modos
+  SQL configurados; el manejo de excepciones corresponde a Django.
+* Consultas parametrizadas mediante el ORM y mysqlclient, sin concatenar
+  datos externos en SQL. No se usa PDO ni su opción EMULATE_PREPARES y no se
+  afirma que todas las consultas se preparen de forma nativa en MySQL.
 * Credenciales solo en ``.env``: nunca en el código ni en git.
 
 Todas las variables se leen con python-decouple desde el archivo ``.env``.

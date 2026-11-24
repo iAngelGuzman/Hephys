@@ -1,3 +1,5 @@
+import hashlib
+from app.controllers.resoluciones import descifrar_resolucion
 import mimetypes
 import os
 
@@ -9,6 +11,7 @@ from django.shortcuts import get_object_or_404, render
 from app.models.solicitud import ComprobantePago, EstadoSolicitud, Solicitud
 from app.controllers.decoradores import rol_requerido
 from app.models.usuario import User
+from app.views.tablas import ordenar_tabla
 
 
 # Mis solicitudes muestra lo que sigue en trámite; el historial, lo que ya
@@ -29,9 +32,8 @@ def _lista_solicitudes_alumno(request, estados, es_historial):
     """Tabla de solicitudes del alumno con búsqueda, filtros y paginación."""
     solicitudes = (
         Solicitud.objects.filter(estudiante__user=request.user, estado__in=estados)
-        .select_related("estudiante")
-        .prefetch_related("comprobantes")
-        .order_by("-fecha_solicitud")
+        .select_related("estudiante", "comprobante_ingles", "traspaso")
+        .prefetch_related("comprobantes", "traspaso__detalles")
     )
 
     busqueda = request.GET.get("busqueda", "").strip()
@@ -51,6 +53,12 @@ def _lista_solicitudes_alumno(request, estados, es_historial):
     if estado:
         solicitudes = solicitudes.filter(estado=estado)
 
+    solicitudes = ordenar_tabla(solicitudes, request.GET, {
+        "folio": ("id",),
+        "tipo": ("tipo_tramite",),
+        "fecha": ("fecha_solicitud",),
+        "estado": ("estado",),
+    }, ("-fecha_solicitud",))
     paginator = Paginator(solicitudes, 10)
     page_number = request.GET.get("page")
     solicitudes_paginadas = paginator.get_page(page_number)
@@ -96,6 +104,10 @@ def _solicitudes_visibles(usuario):
         return solicitudes.filter(estudiante__user=usuario)
     if usuario.rol == User.Rol.SECRETARIA_GRUPO:
         return solicitudes.filter(estudiante__secretaria__user=usuario)
+    if usuario.rol == User.Rol.COORDINADOR:
+        # Coordinación solo consulta expedientes de Traspaso; no ve altas,
+        # bajas, justificantes ni constancias.
+        return solicitudes.filter(tipo_tramite=Solicitud.TipoTramite.TRASPASO)
     return solicitudes
 
 
@@ -185,4 +197,84 @@ def ver_documento_medico(request, solicitud_id):
         contenido, content_type=content_type or "application/octet-stream"
     )
     response["Content-Disposition"] = f'inline; filename="{nombre_archivo}"'
+    return response
+
+
+@rol_requerido(User.Rol.ALUMNO, User.Rol.SECRETARIA_GRUPO, User.Rol.ADMINISTRADOR)
+def ver_comprobante_ingles(request, solicitud_id):
+    """
+    Descarga protegida del comprobante de Acreditación de Inglés (HEP-09).
+
+    Solo se permite a quien puede ver la solicitud (dueño, secretaría de su
+    grupo o Secretaría Académica). Antes de responder se recalcula el hash
+    SHA-256 y se compara con el registrado; si no coincide, no se entrega.
+    """
+    solicitud = get_object_or_404(_solicitudes_visibles(request.user), pk=solicitud_id)
+
+    comprobante = getattr(solicitud, "comprobante_ingles", None)
+    if comprobante is None or not comprobante.archivo:
+        raise Http404("Esta solicitud no tiene un comprobante de Inglés adjunto.")
+
+    try:
+        with comprobante.archivo.open("rb") as archivo:
+            contenido = archivo.read()
+    except Exception:
+        raise Http404("El comprobante de Inglés ya no está disponible.")
+
+    if hashlib.sha256(contenido).hexdigest() != comprobante.hash_sha256:
+        raise Http404("El comprobante no coincide con el hash registrado.")
+
+    nombre_archivo = os.path.basename(comprobante.archivo.name)
+    response = HttpResponse(contenido, content_type="application/pdf")
+    response["Content-Disposition"] = f'inline; filename="{nombre_archivo}"'
+    response["Cache-Control"] = "private, no-store"
+    response["X-Content-Type-Options"] = "nosniff"
+    return response
+
+
+@rol_requerido(
+    User.Rol.ALUMNO,
+    User.Rol.SECRETARIA_GRUPO,
+    User.Rol.COORDINADOR,
+    User.Rol.ADMINISTRADOR,
+)
+def ver_resolucion(request, solicitud_id):
+    """
+    Descarga protegida de la resolución final (HEP-10/HEP-13).
+
+    Solo se entrega a quien puede ver la solicitud: el alumno dueño, la
+    secretaría de su grupo, coordinación (solo traspasos) o Secretaría
+    Académica. Si existe hash registrado, se recalcula antes de responder.
+    """
+    solicitud = get_object_or_404(
+        _solicitudes_visibles(request.user), pk=solicitud_id
+    )
+
+    if not solicitud.documento_resolucion:
+        raise Http404("Esta solicitud todavía no tiene una resolución emitida.")
+
+    try:
+        with solicitud.documento_resolucion.open("rb") as archivo:
+            contenido = archivo.read()
+        if solicitud.documento_resolucion.name.endswith(".enc"):
+            contenido = descifrar_resolucion(contenido, solicitud.pk)
+    except Exception:
+        raise Http404("La resolución ya no está disponible.")
+
+    if solicitud.tipo_tramite == Solicitud.TipoTramite.INGLES and not solicitud.hash_resolucion:
+        raise Http404("La resolución de Inglés carece de huella de integridad.")
+    if (
+        solicitud.hash_resolucion
+        and hashlib.sha256(contenido).hexdigest()
+        != solicitud.hash_resolucion
+    ):
+        raise Http404("La resolución no coincide con el hash registrado.")
+
+    nombre_archivo = os.path.basename(
+        solicitud.documento_resolucion.name.removesuffix(".enc")
+    )
+    response = HttpResponse(contenido, content_type="application/pdf")
+    response["Content-Disposition"] = f'inline; filename="{nombre_archivo}"'
+    response["Cache-Control"] = "private, no-store"
+    response["X-Content-Type-Options"] = "nosniff"
     return response

@@ -1,87 +1,46 @@
-{% load static %}
+{% extends "usuario/base_auth.html" %}
+{% load navegacion static %}
 
-<!doctype html>
-<html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Inicio de Sesión</title>
+{% block body_class %}auth-login{% endblock %}
 
-    <link rel="stylesheet" href="{% static 'usuario/css/login.css' %}" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
-  </head>
-
-  <body>
-    <div class="background"></div>
-
-    <div class="login-container">
-      <div class="login-card">
-        <img
-          src="{% static 'usuario/images/HephysSinPluma.png' %}"
-          alt="Logo"
-          class="logo"
-        />
-
-        <h1>Inicio de Sesión</h1>
-        <br />
-
-        <form method="POST">
-          {% csrf_token %}
-
-          <div class="input-group">
-            <label>Matrícula/Usuario</label>
-            <input
-              type="text"
-              name="matricula"
-              placeholder="S21000000"
-              required
-            />
-          </div>
-
-          <div class="input-group campo-password">
-            <label>Contraseña</label>
-            <input type="password" name="password" id="id_password" required />
-            <button type="button" class="btn-toggle-password" data-mostrar-password="id_password" aria-label="Mostrar contraseña">
-              <i class="bi bi-eye"></i>
-            </button>
-          </div>
-
-          <button type="submit">Iniciar Sesión</button>
-        </form>
-
-        <div class="seccion-crear-cuenta">
-          <p class="texto-sin-cuenta">
-            ¿No tienes una cuenta?
-          </p>
-          <a
-            href="{% url 'usuario:registrar_alumno' %}"
-            class="btn-secundario"
-          >
-            Crear cuenta
-          </a>
-        </div>
-
-        <span class="footer-text">Universidad Veracruzana</span>
-      </div>
-    </div>
-
-    {% if messages %}
-    <div class="modal-overlay" id="errorModal">
-      <div class="modal-error">
-        <div class="icono-error">✕</div>
-
-        <h2>Error</h2>
-
-        {% for message in messages %}
-        <p>{{ message }}</p>
-        {% endfor %}
-
-        <button type="button" id="btnCerrarError">Aceptar</button>
-      </div>
-    </div>
+{% block content %}
+<header class="auth-login-intro mb-3">
+  <img class="auth-login-brand" src="{% static 'usuario/images/hephys-pergamino.svg' %}"
+       width="340" height="233" alt="Hephys. Todos tus trámites, en un solo sistema">
+  <h1>{% titulo_pagina %}</h1>
+  {% if error_acceso or messages %}
+  <div class="mt-2">
+    {% if error_acceso %}
+    <p class="auth-error-text" role="alert" tabindex="-1" data-errores-acceso id="error-acceso">{{ error_acceso }}</p>
+    {% else %}
+    {% include "componentes/mensajes.html" with messages=messages acceso=True only %}
     {% endif %}
+  </div>
+  {% endif %}
+</header>
 
-    <script src="{% static 'usuario/js/mostrar_password.js' %}"></script>
-    <script src="{% static 'usuario/js/login.js' %}"></script>
-  </body>
-</html>
+<form method="post" class="auth-form{% if credenciales_invalidas %} auth-form--credenciales-invalidas{% endif %}" novalidate>
+  {% csrf_token %}
+  {% include "usuario/componentes/campo_formulario.html" with campo=form.matricula icono="fa-user" errores_fuera_del_campo=True only %}
+  {% include "usuario/componentes/campo_formulario.html" with campo=form.password icono="fa-lock" contrasena=True errores_fuera_del_campo=True only %}
+  <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 small">
+    <div class="form-check d-inline-flex align-items-center gap-2 ps-0 m-0">
+      {{ form.recordar_usuario }}
+      <label class="form-check-label" for="{{ form.recordar_usuario.id_for_label }}">{{ form.recordar_usuario.label }}</label>
+    </div>
+    <a class="fw-semibold" href="{% url 'usuario:recuperar_contrasena' %}">Olvidé mi contraseña</a>
+  </div>
+  <button type="submit" class="btn btn-primary auth-submit">
+    {% titulo_pagina %}
+  </button>
+</form>
+
+<div class="auth-switch">
+  <span>¿Aún no tienes cuenta?</span>
+  <a href="{% url 'usuario:registrar_alumno' %}">{% titulo_pagina 'usuario:registrar_alumno' %}</a>
+</div>
+<p class="auth-support">
+  <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+  <span>Si necesitas ayuda para acceder, acude a tu secretaría de grupo.</span>
+</p>
+{% endblock %}

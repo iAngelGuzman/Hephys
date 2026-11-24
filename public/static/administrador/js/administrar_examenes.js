@@ -1,5 +1,5 @@
 
-document.addEventListener("DOMContentLoaded", function () {
+CicloPagina.registrar(function (signal) {
   const modalSubida = document.getElementById("modal-confirmar-subida");
   const modalEliminar = document.getElementById("modal-confirmar-eliminar");
   const modalPublicado = document.getElementById("modal-horario-subido");
@@ -91,7 +91,7 @@ document.addEventListener("DOMContentLoaded", function () {
   document.addEventListener("keydown", function (event) {
     if (event.key === "Escape" && modalAviso.classList.contains("mostrar"))
       cerrar(modalAviso);
-  });
+  }, { signal });
 
   document
     .getElementById("btn-confirmar-eliminar")
@@ -123,7 +123,7 @@ document.addEventListener("DOMContentLoaded", function () {
         modalPublicado.classList.contains("mostrar")
       )
         cerrar(modalPublicado);
-    });
+    }, { signal });
 
     abrir(modalPublicado);
     botonAceptar.focus();

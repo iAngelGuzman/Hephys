@@ -18,6 +18,14 @@
       ¿Deseas aprobar la solicitud?
     </p>
 
+    <div class="dias-autorizados oculto" id="seccionDictamen">
+      <p class="dias-autorizados__titulo">Dictamen</p>
+      <label>
+        Contenido del dictamen
+        <textarea id="dictamenAprobacion" rows="3" maxlength="1000" placeholder="Describe el criterio de la aprobación."></textarea>
+      </label>
+    </div>
+
     {% if autoriza_dias %}
     <div class="dias-autorizados oculto" id="seccionDiasAutorizados">
       <p class="dias-autorizados__titulo">Días que autorizas para el justificante</p>

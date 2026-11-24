@@ -1,0 +1,6 @@
+{% for elemento in elementos %}
+<a href="{{ elemento.url }}" class="menu-item d-flex align-items-center text-decoration-none{% if elemento.activo %} activo{% endif %}"{% if elemento.actual %} aria-current="page"{% elif elemento.activo %} aria-current="location"{% endif %}>
+  <i class="fa-solid {{ elemento.icono }}" aria-hidden="true"></i>
+  <span>{{ elemento.etiqueta }}</span>
+</a>
+{% endfor %}

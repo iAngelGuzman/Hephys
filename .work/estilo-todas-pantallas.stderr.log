@@ -1,0 +1,216 @@
+[15/Nov/2026 19:48:20] "GET /login/ HTTP/1.1" 200 3294
+[15/Nov/2026 19:49:03] "GET /administrador/historial/ HTTP/1.1" 200 12738
+[15/Nov/2026 19:49:03] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[15/Nov/2026 19:49:03] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[15/Nov/2026 19:49:03] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[15/Nov/2026 19:49:03] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[15/Nov/2026 19:49:03] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[15/Nov/2026 19:49:03] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[15/Nov/2026 19:49:03] "GET /static/css/base.css HTTP/1.1" 200 3345
+[15/Nov/2026 19:49:03] "GET /static/vendor/datatables/dataTables.bootstrap5.min.css HTTP/1.1" 304 0
+[15/Nov/2026 19:49:03] "GET /static/solicitud/css/lista_solicitudes.css HTTP/1.1" 200 12390
+[15/Nov/2026 19:49:03] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[15/Nov/2026 19:49:03] "GET /static/js/ciclo_pagina.js HTTP/1.1" 304 0
+[15/Nov/2026 19:49:03] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[15/Nov/2026 19:49:03] "GET /static/css/institucional.css HTTP/1.1" 200 16865
+[15/Nov/2026 19:49:03] "GET /static/solicitud/js/detalle_solicitud.js HTTP/1.1" 304 0
+[15/Nov/2026 19:49:03] "GET /static/vendor/datatables/dataTables.min.js HTTP/1.1" 304 0
+[15/Nov/2026 19:49:03] "GET /static/vendor/datatables/dataTables.bootstrap5.min.js HTTP/1.1" 304 0
+[15/Nov/2026 19:49:03] "GET /static/js/tablas_interactivas.js HTTP/1.1" 304 0
+[15/Nov/2026 19:49:03] "GET /static/js/navegacion_portal.js HTTP/1.1" 304 0
+[15/Nov/2026 19:49:03] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[15/Nov/2026 19:49:04] "GET /administrador/ HTTP/1.1" 200 3482
+[15/Nov/2026 19:49:04] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 200 6052
+[15/Nov/2026 19:49:04] "GET /administrador/configurar-examenes/ HTTP/1.1" 200 9743
+[15/Nov/2026 19:49:04] "GET /static/administrador/css/gestionar_examenes.css HTTP/1.1" 200 5754
+[15/Nov/2026 19:49:04] "GET /static/administrador/js/administrar_examenes.js HTTP/1.1" 304 0
+[15/Nov/2026 19:49:22] "GET /admin/ HTTP/1.1" 200 14909
+[15/Nov/2026 19:49:22] "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 3538
+[15/Nov/2026 19:49:22] "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+[15/Nov/2026 19:49:22] "GET /static/css/admin_institucional.css HTTP/1.1" 200 584
+[15/Nov/2026 19:49:22] "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+[15/Nov/2026 19:49:22] "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+[15/Nov/2026 19:49:22] "GET /static/admin/css/base.css HTTP/1.1" 200 23100
+[15/Nov/2026 19:49:22] "GET /static/admin/css/responsive.css HTTP/1.1" 200 16273
+[15/Nov/2026 19:49:22] "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+[15/Nov/2026 19:49:22] "GET /static/css/base.css HTTP/1.1" 304 0
+[15/Nov/2026 19:49:23] "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 593
+[15/Nov/2026 19:49:23] "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 200 928
+[15/Nov/2026 19:49:23] "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 978
+Forbidden (Permission denied): /solicitudes/traspaso/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /solicitudes/traspaso/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[15/Nov/2026 19:49:23] "GET /solicitudes/traspaso/ HTTP/1.1" 403 1304
+[15/Nov/2026 19:49:23] "GET /static/css/base.css HTTP/1.1" 304 0
+[15/Nov/2026 19:49:23] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[15/Nov/2026 19:49:23] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[15/Nov/2026 19:49:23] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[15/Nov/2026 19:49:23] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[15/Nov/2026 19:49:23] "GET /static/js/ciclo_pagina.js HTTP/1.1" 304 0
+[15/Nov/2026 19:59:46] "GET /administrador/ HTTP/1.1" 200 7196
+[15/Nov/2026 19:59:46] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[15/Nov/2026 19:59:46] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[15/Nov/2026 19:59:46] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[15/Nov/2026 19:59:46] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[15/Nov/2026 19:59:46] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[15/Nov/2026 19:59:46] "GET /static/css/base.css HTTP/1.1" 200 3345
+[15/Nov/2026 19:59:46] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[15/Nov/2026 19:59:46] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[15/Nov/2026 19:59:46] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 200 6052
+[15/Nov/2026 19:59:46] "GET /static/js/ciclo_pagina.js HTTP/1.1" 304 0
+[15/Nov/2026 19:59:46] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[15/Nov/2026 19:59:46] "GET /static/js/navegacion_portal.js HTTP/1.1" 304 0
+[15/Nov/2026 19:59:46] "GET /static/css/institucional.css HTTP/1.1" 200 16865
+[15/Nov/2026 20:01:51] "GET /administrador/configurar-examenes/ HTTP/1.1" 200 13457
+[15/Nov/2026 20:01:51] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[15/Nov/2026 20:01:51] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[15/Nov/2026 20:01:51] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[15/Nov/2026 20:01:51] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[15/Nov/2026 20:01:51] "GET /static/css/base.css HTTP/1.1" 304 0
+[15/Nov/2026 20:01:51] "GET /static/css/sidebar.css HTTP/1.1" 200 2756
+[15/Nov/2026 20:01:51] "GET /static/administrador/css/gestionar_examenes.css HTTP/1.1" 304 0
+[15/Nov/2026 20:01:51] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[15/Nov/2026 20:01:51] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[15/Nov/2026 20:01:51] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[15/Nov/2026 20:01:51] "GET /static/js/ciclo_pagina.js HTTP/1.1" 304 0
+[15/Nov/2026 20:01:51] "GET /static/administrador/js/administrar_examenes.js HTTP/1.1" 304 0
+[15/Nov/2026 20:01:51] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[15/Nov/2026 20:01:51] "GET /static/js/navegacion_portal.js HTTP/1.1" 304 0
+[15/Nov/2026 20:01:51] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[15/Nov/2026 20:04:48] "GET /administrador/ HTTP/1.1" 200 7196
+[15/Nov/2026 20:04:48] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[15/Nov/2026 20:04:48] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[15/Nov/2026 20:04:48] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[15/Nov/2026 20:04:48] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[15/Nov/2026 20:04:48] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[15/Nov/2026 20:04:48] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 304 0
+[15/Nov/2026 20:04:48] "GET /static/css/base.css HTTP/1.1" 304 0
+[15/Nov/2026 20:04:48] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[15/Nov/2026 20:04:48] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[15/Nov/2026 20:04:48] "GET /static/js/ciclo_pagina.js HTTP/1.1" 304 0
+[15/Nov/2026 20:04:48] "GET /static/css/sidebar.css HTTP/1.1" 200 2756
+[15/Nov/2026 20:04:48] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[15/Nov/2026 20:04:48] "GET /static/js/navegacion_portal.js HTTP/1.1" 304 0
+[15/Nov/2026 20:06:32] "GET /administrador/configurar-examenes/ HTTP/1.1" 200 13457
+[15/Nov/2026 20:06:32] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[15/Nov/2026 20:06:32] "GET /static/css/base.css HTTP/1.1" 304 0
+[15/Nov/2026 20:06:32] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[15/Nov/2026 20:06:32] "GET /static/css/sidebar.css HTTP/1.1" 200 2756
+[15/Nov/2026 20:06:32] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[15/Nov/2026 20:06:32] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[15/Nov/2026 20:06:32] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[15/Nov/2026 20:06:32] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[15/Nov/2026 20:06:32] "GET /static/administrador/css/gestionar_examenes.css HTTP/1.1" 304 0
+[15/Nov/2026 20:06:32] "GET /static/js/ciclo_pagina.js HTTP/1.1" 304 0
+[15/Nov/2026 20:06:32] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[15/Nov/2026 20:06:32] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[15/Nov/2026 20:06:32] "GET /static/js/navegacion_portal.js HTTP/1.1" 304 0
+[15/Nov/2026 20:06:32] "GET /static/administrador/js/administrar_examenes.js HTTP/1.1" 304 0
+[15/Nov/2026 20:06:32] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[15/Nov/2026 20:21:45] "GET /administrador/ HTTP/1.1" 200 7196
+[15/Nov/2026 20:21:46] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[15/Nov/2026 20:21:46] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[15/Nov/2026 20:21:46] "GET /static/css/base.css HTTP/1.1" 304 0
+[15/Nov/2026 20:21:46] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[15/Nov/2026 20:21:46] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[15/Nov/2026 20:21:46] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[15/Nov/2026 20:21:46] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 304 0
+[15/Nov/2026 20:21:46] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[15/Nov/2026 20:21:46] "GET /static/js/ciclo_pagina.js HTTP/1.1" 304 0
+[15/Nov/2026 20:21:46] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[15/Nov/2026 20:21:46] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[15/Nov/2026 20:21:46] "GET /static/js/navegacion_portal.js HTTP/1.1" 304 0
+[15/Nov/2026 20:21:46] "GET /static/css/sidebar.css HTTP/1.1" 200 2756
+[15/Nov/2026 20:21:51] "GET /administrador/usuarios/ HTTP/1.1" 200 21468
+[15/Nov/2026 20:21:51] "GET /static/js/solo_letras.js HTTP/1.1" 304 0
+[15/Nov/2026 20:21:51] "GET /static/administrador/css/gestion_cupos.css HTTP/1.1" 200 7253
+[15/Nov/2026 20:21:51] "GET /static/usuario/js/mostrar_password.js HTTP/1.1" 304 0
+[15/Nov/2026 20:21:51] "GET /static/administrador/css/formularios_usuarios.css HTTP/1.1" 304 0
+[15/Nov/2026 20:21:51] "GET /static/administrador/js/control_usuarios.js HTTP/1.1" 304 0
+[15/Nov/2026 20:21:53] "GET /administrador/pendientes/ HTTP/1.1" 200 14173
+[15/Nov/2026 20:21:53] "GET /static/solicitud/js/detalle_solicitud.js HTTP/1.1" 304 0
+[15/Nov/2026 20:21:53] "GET /static/solicitud/css/lista_solicitudes.css HTTP/1.1" 200 12390
+[15/Nov/2026 20:21:53] "GET /static/vendor/datatables/dataTables.min.js HTTP/1.1" 304 0
+[15/Nov/2026 20:21:53] "GET /static/vendor/datatables/dataTables.bootstrap5.min.css HTTP/1.1" 304 0
+[15/Nov/2026 20:21:53] "GET /static/vendor/datatables/dataTables.bootstrap5.min.js HTTP/1.1" 304 0
+[15/Nov/2026 20:21:53] "GET /static/js/tablas_interactivas.js HTTP/1.1" 304 0
+[15/Nov/2026 20:21:53] "GET /static/solicitud/js/acciones_solicitud.js HTTP/1.1" 304 0
+[15/Nov/2026 20:21:54] "GET /administrador/historial/ HTTP/1.1" 200 9024
+[15/Nov/2026 20:21:55] "GET /administrador/ HTTP/1.1" 200 3482
+[15/Nov/2026 20:21:57] "GET / HTTP/1.1" 302 0
+[15/Nov/2026 20:21:57] "GET /login/ HTTP/1.1" 302 0
+[15/Nov/2026 20:21:57] "GET /administrador/ HTTP/1.1" 200 3482
+[15/Nov/2026 20:22:10] "GET /administrador/usuarios/ HTTP/1.1" 200 21468
+[15/Nov/2026 20:22:12] "GET /administrador/pendientes/ HTTP/1.1" 200 14173
+[15/Nov/2026 20:22:13] "GET /administrador/historial/ HTTP/1.1" 200 9024
+[15/Nov/2026 20:22:15] "GET /administrador/pendientes/ HTTP/1.1" 200 14173
+[15/Nov/2026 20:22:16] "GET /administrador/usuarios/ HTTP/1.1" 200 21468
+[15/Nov/2026 20:22:17] "GET /administrador/ HTTP/1.1" 200 3482
+[15/Nov/2026 20:22:20] "GET /administrador/usuarios/ HTTP/1.1" 200 21468
+[15/Nov/2026 20:22:23] "GET /administrador/pendientes/ HTTP/1.1" 200 14173
+[15/Nov/2026 20:22:25] "GET /administrador/historial/ HTTP/1.1" 200 9024
+[15/Nov/2026 20:22:30] "GET /administrador/ HTTP/1.1" 200 3482
+[15/Nov/2026 20:22:35] "GET /administrador/usuarios/ HTTP/1.1" 200 21468
+[15/Nov/2026 20:22:55] "POST /administrador/usuarios/editar/1/ HTTP/1.1" 200 17
+[15/Nov/2026 20:22:55] "GET /administrador/usuarios/ HTTP/1.1" 200 21655
+[15/Nov/2026 20:23:04] "GET /administrador/usuarios/ HTTP/1.1" 200 25242
+[15/Nov/2026 20:23:05] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[15/Nov/2026 20:23:05] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[15/Nov/2026 20:23:05] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[15/Nov/2026 20:23:05] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[15/Nov/2026 20:23:05] "GET /static/css/base.css HTTP/1.1" 304 0
+[15/Nov/2026 20:23:05] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[15/Nov/2026 20:23:05] "GET /static/administrador/css/gestion_cupos.css HTTP/1.1" 304 0
+[15/Nov/2026 20:23:05] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[15/Nov/2026 20:23:05] "GET /static/administrador/css/formularios_usuarios.css HTTP/1.1" 304 0
+[15/Nov/2026 20:23:05] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[15/Nov/2026 20:23:05] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[15/Nov/2026 20:23:05] "GET /static/js/ciclo_pagina.js HTTP/1.1" 304 0
+[15/Nov/2026 20:23:05] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[15/Nov/2026 20:23:05] "GET /static/js/solo_letras.js HTTP/1.1" 304 0
+[15/Nov/2026 20:23:05] "GET /static/usuario/js/mostrar_password.js HTTP/1.1" 304 0
+[15/Nov/2026 20:23:05] "GET /static/js/navegacion_portal.js HTTP/1.1" 304 0
+[15/Nov/2026 20:23:05] "GET /static/administrador/js/control_usuarios.js HTTP/1.1" 304 0
+[15/Nov/2026 20:23:10] "GET /administrador/usuarios/ HTTP/1.1" 200 25242
+[15/Nov/2026 20:23:11] "GET /static/css/base.css HTTP/1.1" 304 0
+[15/Nov/2026 20:23:11] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[15/Nov/2026 20:23:11] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[15/Nov/2026 20:23:11] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[15/Nov/2026 20:23:11] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[15/Nov/2026 20:23:11] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[15/Nov/2026 20:23:11] "GET /static/administrador/css/gestion_cupos.css HTTP/1.1" 304 0
+[15/Nov/2026 20:23:11] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[15/Nov/2026 20:23:11] "GET /static/administrador/css/formularios_usuarios.css HTTP/1.1" 304 0
+[15/Nov/2026 20:23:11] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[15/Nov/2026 20:23:11] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[15/Nov/2026 20:23:11] "GET /static/js/ciclo_pagina.js HTTP/1.1" 304 0
+[15/Nov/2026 20:23:11] "GET /static/js/solo_letras.js HTTP/1.1" 304 0
+[15/Nov/2026 20:23:11] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[15/Nov/2026 20:23:11] "GET /static/usuario/js/mostrar_password.js HTTP/1.1" 304 0
+[15/Nov/2026 20:23:11] "GET /static/administrador/js/control_usuarios.js HTTP/1.1" 304 0
+[15/Nov/2026 20:23:11] "GET /static/js/navegacion_portal.js HTTP/1.1" 304 0

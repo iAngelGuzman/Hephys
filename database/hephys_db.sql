@@ -172,6 +172,25 @@ CREATE TABLE `comprobantes_pago` (
   CONSTRAINT `comprobantes_pago_solicitud_id_312295d9_fk_tramites_id` FOREIGN KEY (`solicitud_id`) REFERENCES `tramites` (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
+-- Bloque agregado a mano para reflejar app.0004 (HEP-09). Regenerar este
+-- archivo con mysqldump cuando MySQL 8 esté disponible.
+DROP TABLE IF EXISTS `comprobantes_ingles`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `comprobantes_ingles` (
+  `id` bigint NOT NULL AUTO_INCREMENT,
+  `archivo` varchar(100) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `nombre_original` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `hash_sha256` varchar(64) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `tamano_bytes` int unsigned NOT NULL,
+  `fecha_subida` datetime(6) NOT NULL,
+  `solicitud_id` bigint NOT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `solicitud_id` (`solicitud_id`),
+  CONSTRAINT `comprobantes_ingles_solicitud_id_fk_tramites_id` FOREIGN KEY (`solicitud_id`) REFERENCES `tramites` (`id`),
+  CONSTRAINT `comprobantes_ingles_chk_1` CHECK ((`tamano_bytes` >= 0))
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
 DROP TABLE IF EXISTS `django_admin_log`;
 /*!40101 SET @saved_cs_client     = @@character_set_client */;
 /*!50503 SET character_set_client = utf8mb4 */;

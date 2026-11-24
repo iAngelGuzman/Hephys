@@ -1,0 +1,809 @@
+/* Capa institucional compartida; se carga después de los estilos de cada módulo. */
+@view-transition {
+  navigation:auto;
+}
+
+/* Cambia de página sin fundidos ni movimientos de la barra y el menú. */
+::view-transition-group(root),
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation:none;
+}
+
+html:has(> .hephys-app) {
+  scrollbar-gutter:stable;
+}
+
+:root {
+  --bs-primary:var(--azul);
+  --bs-primary-rgb:var(--azul-rgb);
+  --bs-link-color:var(--azul);
+  --bs-link-hover-color:var(--azul-oscuro);
+  --bs-border-color:#e1e8f0;
+  --bs-body-font-family:"Segoe UI",system-ui,sans-serif;
+  --bs-body-color:#24374c;
+  --bs-body-bg:#f3f6fa;
+}
+
+.hephys-app {
+  min-height:100dvh;
+  background:var(--fondo);
+  font-size:0.875rem;
+  line-height:1.55;
+}
+
+.hephys-app a {
+  transition:color .15s,background .15s;
+}
+
+.hephys-app .contenido {
+  flex:1;
+  margin-top:var(--topbar-height);
+  margin-left:var(--sidebar-width);
+  padding:var(--espacio-seccion) var(--espacio-contenido);
+  min-width:0;
+  min-height:0;
+  outline:none;
+}
+
+.contexto-pagina {
+  margin-bottom:var(--espacio-seccion);
+  color:#738295;
+  font-size:0.6875rem;
+}
+
+.ruta-institucional i {
+  font-size:0.4375rem;
+}
+
+.ruta-institucional a {
+  color:#225e95;
+  text-underline-offset:0.125rem;
+}
+
+.ruta-institucional [aria-current="page"] {
+  color:#375570;
+  font-weight:600;
+}
+
+.hephys-app .pie-institucional {
+  margin-left:var(--sidebar-width);
+}
+
+.skip-link {
+  position:fixed;
+  left:1.25rem;
+  top:-6.25rem;
+  z-index:2000;
+  background:#fff;
+  color:var(--azul);
+  padding:0.75rem 1.25rem;
+  box-shadow:var(--sombra);
+}
+
+.skip-link:focus {
+  top:0.625rem;
+}
+
+a:focus-visible,button:focus-visible {
+  outline:0.1875rem solid #5ea7e0;
+  outline-offset:0.25rem;
+}
+
+.hephys-app .contenido h1 {
+  color:#1c3b5c;
+  font-size:1.625rem;
+  font-weight:700;
+  text-align:left;
+  letter-spacing:-0.04375rem;
+  line-height:1.25;
+  margin:0 0 0.5625rem;
+}
+
+.hephys-app .contenido h2 {
+  color:#234b73;
+  font-size:1.125rem;
+  font-weight:650;
+  letter-spacing:-0.01875rem;
+}
+
+.hephys-app .contenido h3 {
+  color:#294a6d;
+  font-size:1.0625rem;
+  font-weight:600;
+}
+
+.hephys-app .subtitulo-lista,.hephys-app .subtitulo {
+  color:#718095;
+  font-size:0.8125rem;
+  text-align:left;
+  line-height:1.65;
+}
+
+.hephys-app .subtitulo-lista a {
+  color:var(--azul);
+}
+
+.hephys-app .contenedor {
+  width:100%;
+  margin:0;
+  background:#fff;
+  border:1px solid var(--borde);
+  border-radius:0.75rem;
+  padding:var(--espacio-panel);
+  box-shadow:var(--sombra);
+  min-width:0;
+}
+
+.hephys-app .tramites-page {
+  width:100%;
+  max-width:none;
+  margin:0;
+  padding:0;
+}
+
+.hephys-app .tramites-page>br {
+  display:none;
+}
+
+.hephys-app .tramites-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  justify-content:stretch;
+  gap:var(--espacio-grid);
+}
+
+.hephys-app .tramite-card {
+  min-width:0;
+  border:1px solid var(--borde);
+  border-radius:0.6875rem;
+  background:#fff;
+  box-shadow:0 0.125rem 0.25rem #163b6005;
+  overflow:hidden;
+}
+
+.hephys-app .tramite-card:hover {
+  border-color:#a9c1da;
+  box-shadow:0 0.5rem 1.5rem #1735540d;
+}
+
+.hephys-app .tramite-card .card-header {
+  background:#edf3f9;
+  color:#234d75;
+  min-height:auto;
+  padding:0.75rem var(--espacio-panel);
+  border:0;
+  font-size:1.0625rem;
+  font-weight:650;
+  text-align:left;
+  justify-content:flex-start;
+}
+
+.hephys-app .tramite-card .card-body {
+  padding:var(--espacio-panel);
+  min-width:0;
+}
+
+.hephys-app .tramite-card .card-body>form {
+  width:100%;
+}
+
+.hephys-app .descripcion {
+  font-size:0.8125rem;
+  line-height:1.7;
+  text-align:left;
+  hyphens:none;
+  color:#718095;
+}
+
+.hephys-app .tramite-card .descripcion {
+  margin:0;
+}
+
+.catalogo-intro {
+  margin-bottom:var(--espacio-seccion);
+}
+
+.catalogo-intro p {
+  font-size:0.8125rem;
+  color:#748298;
+  margin:0;
+}
+
+.hephys-app .busqueda {
+  position:relative;
+  width:min(100%,21.875rem);
+  margin:0;
+}
+
+.busqueda>i {
+  position:absolute;
+  left:0.875rem;
+  top:0.9375rem;
+  font-size:0.8125rem;
+  color:#7b8ea3;
+}
+
+.hephys-app .busqueda input {
+  height:2.6875rem;
+  min-width:0;
+  width:100%;
+  padding:0.625rem 0.875rem 0.625rem 2.375rem;
+  box-shadow:none;
+  border:1px solid #e1e8ef;
+  border-radius:0.4375rem;
+  background:#f8fafc;
+  font-size:0.75rem;
+}
+
+.busqueda input::placeholder {
+  color:#8996a6;
+}
+
+.hephys-app .catalogo-grid {
+  grid-template-columns:repeat(3,minmax(0,1fr));
+}
+
+.servicio-card {
+  padding:var(--espacio-panel);
+  display:flex;
+  flex-direction:column;
+}
+
+.servicio-identidad {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:0.625rem;
+}
+
+.servicio-icono {
+  height:2.5rem;
+  width:2.5rem;
+  display:grid;
+  place-items:center;
+  border-radius:0.625rem;
+  background:#edf4fc;
+  color:#2a649b;
+  font-size:1.1875rem;
+}
+
+.servicio-numero {
+  font-size:0.6875rem;
+  color:#a1afbd;
+  font-weight:500;
+}
+
+.hephys-app .servicio-card h2 {
+  font-size:1rem;
+  line-height:1.45;
+  margin-bottom:0.375rem;
+  color:#233e5b;
+  letter-spacing:-0.009375rem;
+}
+
+.servicio-card p {
+  margin-bottom:0.625rem;
+  flex:1;
+}
+
+.servicio-accion {
+  border-top:1px solid #edf1f5;
+  padding-top:0.625rem;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:0.625rem;
+}
+
+.servicio-accion a {
+  display:flex;
+  align-items:center;
+  gap:0.5625rem;
+  text-decoration:none;
+  font-weight:650;
+  font-size:0.75rem;
+  color:#205c94;
+}
+
+.servicio-accion a:hover {
+  color:#12365c;
+}
+
+.servicio-accion a i {
+  font-size:0.625rem;
+}
+
+.servicio-accion button {
+  padding:0;
+  border:0;
+  background:none;
+  color:#8a98a9;
+  font-size:0.75rem;
+  text-align:left;
+}
+
+.servicio-disponible {
+  font-size:0.5625rem;
+  font-weight:600;
+  padding:0.1875rem 0.4375rem;
+  border-radius:0.25rem;
+  color:#427594;
+  background:#eef6fa;
+}
+
+.servicio-proximo {
+  color:#8a98a9;
+  background:#f2f4f7;
+}
+
+.hephys-app .sin-resultados {
+  width:100%;
+  margin:var(--espacio-seccion) 0;
+  color:#718095;
+  text-align:center;
+}
+
+.hephys-app .tramite-card.tramite-oculto {
+  display:none;
+}
+
+.hephys-app .btn-primary,.hephys-app .btn-primario,.hephys-app .btn-solicitar,.hephys-app .btn-nuevo-usuario,.hephys-app .btn-confirmar-modal {
+  background:var(--azul);
+  border-color:var(--azul);
+  color:#fff;
+  box-shadow:none;
+  border-radius:0.4375rem;
+  font-size:0.8125rem;
+  font-weight:600;
+  min-height:2.5625rem;
+}
+
+.hephys-app .btn-primary:hover,.hephys-app .btn-primario:hover,.hephys-app .btn-solicitar:hover {
+  background:var(--azul-oscuro);
+  border-color:var(--azul-oscuro);
+  color:#fff;
+  box-shadow:0 0.25rem 0.625rem rgba(var(--azul-rgb), .1);
+}
+
+.hephys-app .btn-solicitar {
+  width:auto;
+  height:auto;
+  margin:0 var(--espacio-panel) var(--espacio-panel);
+  padding:0.6875rem 1.25rem;
+}
+
+.hephys-app .btn-solicitar--flex,.hephys-app .btn-solicitar--ancho-completo {
+  margin:0;
+}
+
+.hephys-app .btn-secundario,.hephys-app .btn-regresar,.hephys-app .btn-limpiar {
+  background:#eef3f8;
+  border:1px solid #dce5ef;
+  color:#355c81;
+  box-shadow:none;
+  border-radius:0.4375rem;
+  font-size:0.75rem;
+  text-decoration:none;
+}
+
+.hephys-app .btn-abrir {
+  border:1px solid #d8e5f2;
+  background:#eff5fb;
+  color:#265f94;
+  box-shadow:none;
+  border-radius:0.375rem;
+  font-size:0.75rem;
+  text-decoration:none;
+  padding:0.5rem 0.8125rem;
+  display:inline-flex;
+  align-items:center;
+  gap:0.4375rem;
+  white-space:nowrap;
+}
+
+.hephys-app .btn-abrir:hover {
+  background:var(--azul);
+  color:white;
+}
+
+.hephys-app .btn-rechazar {
+  background:#fff2f2;
+  color:#ad3745;
+  border-color:#f2d9dc;
+}
+
+.hephys-app .btn-aprobar {
+  background:var(--azul);
+  color:white;
+  border-color:var(--azul);
+}
+
+.hephys-app .filtros,.hephys-app .fila-filtros-cupos {
+  gap:0.75rem;
+}
+
+.hephys-app input:not([type=checkbox]):not([type=radio]):not([type=hidden]),.hephys-app select,.hephys-app textarea {
+  font-family:inherit;
+  max-width:100%;
+  font-size:0.8125rem;
+  border-color:#d9e3ed;
+  border-radius:0.4375rem;
+  color:#334c65;
+  background-color:#fff;
+}
+
+.hephys-app input:focus,.hephys-app select:focus,.hephys-app textarea:focus {
+  outline:none;
+  border-color:#78a4ca;
+  box-shadow:0 0 0 0.1875rem #dcecf966;
+}
+
+.hephys-app .campo label,.hephys-app .form-label,.hephys-app .etiqueta-campo {
+  color:#4d637a;
+  font-size:0.75rem;
+  font-weight:600;
+}
+
+.hephys-app .filtros input,.hephys-app .filtros select {
+  height:2.5rem;
+  font-size:0.75rem;
+}
+
+.hephys-app .filtros .campo {
+  flex:1 1 10.625rem;
+  min-width:0;
+}
+
+.hephys-app .filtros .campo input,.hephys-app .filtros .campo select {
+  width:100%;
+}
+
+.hephys-app .btn-limpiar {
+  margin-left:0;
+  min-height:2.5rem;
+}
+
+.hephys-app .tabla {
+  width:100%;
+  border:1px solid #e6edf4;
+  border-radius:0.5rem;
+  overflow:auto;
+}
+
+.hephys-app .tabla-interactiva--activa {
+  border:0;
+  overflow:visible;
+}
+
+.tabla-interactiva--activa .dt-container > .row {
+  --bs-gutter-x:0;
+}
+
+.tabla-interactiva--activa .dt-layout-table > .dt-layout-full {
+  border:1px solid #e6edf4;
+  border-radius:0.5rem;
+  overflow-x:auto;
+}
+
+.tabla-interactiva .dt-paging .pagination {
+  flex-wrap:wrap;
+}
+
+.hephys-app .tabla-ordenar {
+  display:inline-flex;
+  align-items:center;
+  gap:0.4375rem;
+  color:inherit;
+  text-decoration:none;
+}
+
+.hephys-app .tabla-ordenar:hover {
+  text-decoration:underline;
+  color:var(--azul);
+}
+
+.paginacion-tabla .pagination {
+  margin-top:var(--espacio-seccion);
+}
+
+.hephys-app table {
+  margin-bottom:0;
+  border-color:#e8edf3;
+}
+
+.hephys-app thead,.hephys-app thead th,.hephys-app .contenedor thead,.hephys-app .contenedor thead th {
+  background:#edf3f9!important;
+  color:#45617e!important;
+  border-bottom:1px solid #dce6ef;
+  font-size:0.6875rem;
+  font-weight:650;
+  white-space:nowrap;
+  padding:0.625rem 0.75rem;
+}
+
+.hephys-app tbody td {
+  padding:0.5625rem 0.75rem;
+  font-size:0.75rem;
+  color:#52657a;
+  vertical-align:middle;
+  border-color:#eaf0f5;
+}
+
+.hephys-app tbody tr:hover {
+  background:#f7fafd;
+}
+
+.hephys-app .badge {
+  font-size:0.625rem;
+  border-radius:0.3125rem;
+  font-weight:600;
+  white-space:normal;
+  line-height:1.4;
+}
+
+.hephys-app .paginacion .activo {
+  background:var(--azul);
+}
+
+.hephys-app .pagination {
+  --bs-pagination-color:var(--azul);
+  --bs-pagination-hover-color:var(--azul-oscuro);
+  --bs-pagination-active-bg:var(--azul);
+  --bs-pagination-active-border-color:var(--azul);
+}
+
+.hephys-app .footer-tabla {
+  gap:0.875rem;
+  flex-wrap:wrap;
+}
+
+.hephys-app .simbologia-titulo {
+  font-size:0.6875rem;
+}
+
+.hephys-app .simbologia-items {
+  font-size:0.625rem;
+  color:#718398;
+}
+
+.hephys-app .tramite-form {
+  width:100%;
+  margin:0 auto;
+  max-width:62.5rem;
+  padding:var(--espacio-panel);
+  border:1px solid var(--borde);
+  border-radius:0.75rem;
+  box-shadow:var(--sombra);
+}
+
+.hephys-app .tramite-form>p {
+  font-size:0.8125rem;
+  max-width:40.625rem;
+}
+
+.hephys-app .tramite-form .campo {
+  display:block;
+}
+
+.hephys-app .tramite-form input[type=file] {
+  padding:0.625rem;
+  border:1px dashed #9fbdd7;
+  background:#f6faff;
+}
+
+.hephys-app .tramite-form textarea {
+  min-height:6.875rem;
+}
+
+.hephys-app .section-subir-oferta,.hephys-app .seccion-examenes {
+  margin:0 auto;
+  width:100%;
+  padding:0;
+  max-width:68.75rem;
+}
+
+.hephys-app .card-formulario-oferta,.hephys-app .card-examenes,.hephys-app .seccion-formulario,.hephys-app .bloque-traspaso {
+  border:1px solid var(--borde);
+  border-radius:0.6875rem;
+  box-shadow:var(--sombra);
+  background:#fff;
+}
+
+.hephys-app .mensajes {
+  max-width:none;
+  margin:0;
+  padding:0;
+}
+
+.hephys-app .mensaje {
+  font-size:0.8125rem;
+}
+
+.hephys-app .modal-overlay {
+  z-index:1060;
+  margin:0;
+  background:rgba(12,35,59,.48);
+  padding:1.125rem;
+}
+
+.hephys-app .modal-contenido {
+  max-height:90dvh;
+  overflow-y:auto;
+  border:1px solid #d8e3ed;
+  border-radius:0.75rem;
+  box-shadow:0 1.5rem 5rem #102f5640;
+}
+
+.hephys-app .modal-header {
+  background:#f5f8fc;
+  color:#234b73;
+  border-bottom:1px solid #e5edf5;
+}
+
+.hephys-app .modal-header h2 {
+  font-size:1.125rem;
+}
+
+.hephys-app .modal-seccion h3 {
+  font-size:0.875rem;
+}
+
+.hephys-app .modal-grid .dato {
+  min-width:0;
+}
+
+.hephys-app .modal-grid strong {
+  overflow-wrap:anywhere;
+}
+
+.hephys-app .modal-footer {
+  border-top:1px solid #e5edf5;
+  background:#fbfcfe;
+}
+
+.hephys-app .boton-regresar {
+  color:var(--azul);
+}
+
+.hephys-app .fila-botones {
+  flex-wrap:wrap;
+}
+
+.hephys-app .tabla-detalles {
+  overflow:auto;
+}
+
+.hephys-app .simbologia-tramites {
+  margin:0.75rem 0;
+}
+
+.hephys-app .stepper .active {
+  background:var(--azul);
+}
+
+@media(min-width:1600px) {
+  .hephys-app .contenido {
+    padding-right:1.75rem;
+    padding-left:1.75rem;
+  }
+}
+
+@media(max-width:1199.98px) {
+  .hephys-app .catalogo-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+
+@media(max-width:991.98px) {
+  .hephys-app .contenido,
+  .hephys-app .pie-institucional {
+    margin-left:0;
+  }
+  .sidebar-intro strong {
+    font-size:0.875rem;
+  }
+  .hephys-app .modal-contenido {
+    margin:0;
+  }
+  .hephys-app .tramites-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+
+@media(max-width:575.98px) {
+  .hephys-app .contenido {
+    --espacio-contenido:0.75rem;
+    --espacio-panel:0.875rem;
+    --espacio-seccion:0.75rem;
+    --espacio-grid:0.75rem;
+  }
+  .contexto-pagina {
+    font-size:0.625rem;
+  }
+  .hephys-app .contenido h1 {
+    font-size:1.5rem;
+  }
+  .hephys-app .busqueda {
+    width:100%;
+  }
+  .hephys-app .tramites-grid,.hephys-app .catalogo-grid {
+    grid-template-columns:minmax(0,1fr);
+  }
+  .hephys-app .tramite-form .acciones {
+    flex-wrap:wrap;
+  }
+  .hephys-app .tramite-form .acciones>* {
+    flex:1;
+  }
+  .hephys-app .fila-filtros-cupos,.hephys-app .fila-botones,.hephys-app .page-header-fila {
+    flex-wrap:wrap;
+  }
+  .hephys-app .buscador-cupos-wrapper {
+    min-width:0;
+    width:100%;
+  }
+  .hephys-app .paginacion {
+    flex-wrap:wrap;
+  }
+  .hephys-app .modal-grid {
+    grid-template-columns:1fr;
+  }
+  .hephys-app .modal-contenido {
+    width:100%;
+  }
+  .hephys-app .acciones-formulario {
+    flex-wrap:wrap;
+  }
+  .hephys-app .filtros .campo {
+    flex:0 0 auto;
+    min-height:0;
+    width:100%;
+  }
+}
+
+.hephys-app .tramite-card .btn-solicitar {
+  gap:0.375rem;
+}
+
+.hephys-app .datos-grid .dato {
+  overflow-wrap:anywhere;
+}
+
+.hephys-app .btn-success,
+.hephys-app .btn-primary-sq {
+  background:var(--azul);
+  border-color:var(--azul);
+  color:#fff;
+  border-radius:0.4375rem;
+  font-size:0.8125rem;
+  font-weight:600;
+}
+
+.hephys-app .btn-success:hover,
+.hephys-app .btn-primary-sq:hover {
+  background:var(--azul-oscuro);
+  border-color:var(--azul-oscuro);
+}
+
+.hephys-app .modal-cerrar {
+  color:#55738f;
+  background:transparent;
+}
+
+.hephys-app .modal-cerrar:hover {
+  color:var(--azul);
+  background:#e4edf6;
+}
+
+.hephys-app .modal-body label {
+  font-size:0.8125rem;
+  color:#4d637a;
+  font-weight:600;
+}
+
+.hephys-app .btn-ver-pdf {
+  background:#edf4fb;
+  color:#265f94;
+  border:1px solid #d8e5f2;
+}

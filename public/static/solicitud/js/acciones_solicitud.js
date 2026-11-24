@@ -1,10 +1,12 @@
 
-document.addEventListener("DOMContentLoaded", function () {
+CicloPagina.registrar(function (signal) {
   const modalAprobar = document.getElementById("modalConfirmacion");
   const modalRechazar = document.getElementById("modalConfirmacionRechazo");
   if (!modalAprobar || !modalRechazar) return;
 
   const alertaMotivo = document.getElementById("alertaMotivoVacio");
+  const seccionDictamen = document.getElementById("seccionDictamen");
+  const dictamenAprobacion = document.getElementById("dictamenAprobacion");
   const seccionDias = document.getElementById("seccionDiasAutorizados");
   const diasDesde = document.getElementById("diasAutorizadosDesde");
   const diasHasta = document.getElementById("diasAutorizadosHasta");
@@ -88,6 +90,16 @@ document.addEventListener("DOMContentLoaded", function () {
         : null;
     textoConfirmacion.textContent = textos ? textos[0] : TEXTO_GENERAL;
     botonConfirmar.textContent = textos ? textos[1] : BOTON_GENERAL;
+
+    const requiereDictamen = Boolean(
+      solicitud && ["ingles", "traspaso"].includes(solicitud.tipo_tramite),
+    );
+    if (seccionDictamen) {
+      mostrarElemento(seccionDictamen, requiereDictamen);
+    }
+    if (requiereDictamen && dictamenAprobacion) {
+      dictamenAprobacion.value = "";
+    }
   }
 
   function prepararMotivosRechazo() {
@@ -119,13 +131,15 @@ document.addEventListener("DOMContentLoaded", function () {
     })
       .then(leerRespuestaJson)
       .then((data) => {
+        if (signal.aborted) return;
         if (data.success) {
-          location.reload();
+          NavegacionPortal.recargar();
         } else {
           alert(data.error || mensajeError);
         }
       })
       .catch((error) => {
+        if (signal.aborted) return;
         console.error("Error al enviar la acción:", error);
         alert(
           "No se pudo conectar con el servidor. Revisa tu conexión e inténtalo de nuevo.",
@@ -156,6 +170,13 @@ document.addEventListener("DOMContentLoaded", function () {
       if (pideDiasAutorizados()) {
         cuerpo = leerDiasAutorizados();
         if (!cuerpo) return;
+      } else if (
+        seccionDictamen &&
+        !seccionDictamen.classList.contains("oculto") &&
+        dictamenAprobacion &&
+        dictamenAprobacion.value.trim()
+      ) {
+        cuerpo = { dictamen: dictamenAprobacion.value.trim() };
       }
       enviar(
         modalAprobar.dataset.urlAprobar,

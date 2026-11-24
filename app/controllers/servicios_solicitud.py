@@ -1,3 +1,4 @@
+import hashlib
 import mimetypes
 import os
 import uuid
@@ -20,7 +21,7 @@ from .excepciones_solicitud import (
 )
 from app.views.forms.solicitud import ComprobantePagoForm
 from .lectores_pdf import extraer_materias_altas_bajas, extraer_materias_horario_examen
-from app.models.solicitud import ComprobantePago, Solicitud
+from app.models.solicitud import ComprobanteIngles, ComprobantePago, Solicitud
 
 CARPETAS_ARCHIVOS = {
     "horarios": settings.CARPETA_PAPELES_HORARIOS,
@@ -389,5 +390,63 @@ def crear_solicitud_justificante(estudiante, form):
         archivo.seek(0)
         solicitud.documento_medico.save(archivo.name, archivo, save=False)
         solicitud.save()
+
+    return solicitud
+
+
+def crear_solicitud_ingles(estudiante, form):
+    """
+    Crea la solicitud de Acreditación de Inglés con su comprobante PDF.
+
+    El archivo se guarda con nombre UUID en ``storage/secure_uploads`` y se
+    registra su hash SHA-256. La solicitud y el comprobante se crean dentro de
+    ``transaction.atomic()``; si algo falla, se elimina el archivo para no
+    dejar huérfanos. Solo se permite una solicitud de Inglés en trámite a la
+    vez.
+    """
+    archivo = form.cleaned_data["comprobante"]
+    archivo.seek(0)
+    contenido = archivo.read()
+    hash_sha256 = hashlib.sha256(contenido).hexdigest()
+    comprobante = None
+
+    try:
+        with transaction.atomic():
+            estudiante = _bloquear_estudiante(estudiante)
+
+            if Solicitud.objects.filter(
+                estudiante=estudiante,
+                tipo_tramite=Solicitud.TipoTramite.INGLES,
+                estado__in=reglas.ESTADOS_EN_TRAMITE,
+            ).exists():
+                raise TramiteNoPermitidoError(
+                    "Ya tienes una solicitud de Acreditación de Inglés en "
+                    "revisión. Espera a que se resuelva antes de enviar otra."
+                )
+
+            solicitud = Solicitud.objects.create(
+                estudiante=estudiante,
+                tipo_tramite=Solicitud.TipoTramite.INGLES,
+                estado=Solicitud.Estado.PENDIENTE,
+                observaciones=form.cleaned_data.get("observaciones") or None,
+            )
+
+            comprobante = ComprobanteIngles(
+                solicitud=solicitud,
+                nombre_original=archivo.name,
+                hash_sha256=hash_sha256,
+                tamano_bytes=len(contenido),
+            )
+            nombre_uuid = f"{uuid.uuid4().hex}.pdf"
+            comprobante.archivo.save(
+                nombre_uuid,
+                ContentFile(contenido),
+                save=False,
+            )
+            comprobante.save()
+    except Exception:
+        if comprobante is not None and comprobante.archivo:
+            comprobante.archivo.delete(save=False)
+        raise
 
     return solicitud

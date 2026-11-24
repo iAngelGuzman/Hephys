@@ -1,4 +1,61 @@
-from django.test import TestCase
+from django.test import SimpleTestCase, TestCase
+
+
+class NavegacionCompartidaTests(SimpleTestCase):
+    def test_menu_se_renderiza_sin_descubrimiento_automatico_de_librerias(self):
+        """El motor conoce el menú por configuración, sin escanear la app."""
+        from types import SimpleNamespace
+
+        from django.conf import settings
+        from django.template import Context, Engine
+        from django.urls import resolve, reverse
+
+        from app.models.usuario import User
+
+        configuracion = settings.TEMPLATES[0]
+        motor = Engine(
+            dirs=configuracion["DIRS"],
+            app_dirs=False,
+            libraries=configuracion["OPTIONS"].get("libraries", {}),
+        )
+        ruta = reverse("solicitud:lista_tramites")
+        contexto = Context({
+            "user": User(username="alumno", rol=User.Rol.ALUMNO),
+            "request": SimpleNamespace(resolver_match=resolve(ruta)),
+        })
+        html = motor.get_template("sidebar.html").render(contexto)
+
+        self.assertIn(f'href="{ruta}"', html)
+        self.assertIn('aria-current="page"', html)
+        self.assertIn("Mis solicitudes", html)
+        self.assertNotIn("Control de usuarios", html)
+
+    def test_ruta_superior_en_submenu_anidado(self):
+        from django.template.loader import render_to_string
+        from django.test import RequestFactory
+        from django.urls import resolve, reverse
+
+        from app.models.usuario import User
+
+        ruta = reverse("administrador:gestion_cupos")
+        request = RequestFactory().get(ruta)
+        request.user = User(username="academica", rol=User.Rol.ADMINISTRADOR)
+        request.resolver_match = resolve(ruta)
+
+        contenido = render_to_string("base.html", request=request)
+        _, ruta_superior = contenido.split('aria-label="Ubicación">', 1)
+        ruta_superior, _ = ruta_superior.split("</nav>", 1)
+
+        esperados = [
+            f'href="{reverse("inicio_portal")}"',
+            f'href="{reverse("administrador:dashboard")}"',
+            f'href="{reverse("administrador:configurar_altas_bajas")}"',
+            '<span aria-current="page">Gestión de cupos</span>',
+        ]
+        posiciones = [ruta_superior.index(fragmento) for fragmento in esperados]
+        self.assertEqual(posiciones, sorted(posiciones))
+        self.assertEqual(ruta_superior.count('aria-current="page"'), 1)
+        self.assertRegex(contenido, r'class="menu-item [^"]*\bactivo\b[^"]*" aria-current="location"')
 
 
 class PlantillasTests(TestCase):

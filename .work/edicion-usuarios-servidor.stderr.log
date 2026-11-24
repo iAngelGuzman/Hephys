@@ -1,0 +1,362 @@
+[14/Nov/2026 22:08:50] "GET /health HTTP/1.1" 200 34
+[14/Nov/2026 22:09:00] "GET /administrador/usuarios/?q=&rol= HTTP/1.1" 200 22414
+[14/Nov/2026 22:09:00] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 22:09:00] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 22:09:00] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 22:09:00] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 22:09:00] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 22:09:00] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 22:09:00] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 22:09:00] "GET /static/js/solo_letras.js HTTP/1.1" 304 0
+[14/Nov/2026 22:09:00] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 22:09:00] "GET /static/administrador/js/control_usuarios.js HTTP/1.1" 200 7594
+[14/Nov/2026 22:09:00] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 22:09:01] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 22:09:01] "GET /static/administrador/css/gestion_cupos.css HTTP/1.1" 304 0
+[14/Nov/2026 22:09:01] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 22:09:09] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:09:09] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:09:39] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:09:39] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:10:09] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:10:09] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:10:39] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:10:39] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:11:09] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:11:09] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:11:39] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:11:39] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:12:09] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:12:09] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:12:39] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:12:39] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:13:05] "GET /administrador/ HTTP/1.1" 200 6813
+[14/Nov/2026 22:13:05] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:05] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:05] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:05] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:05] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:05] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:05] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:05] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 22:13:05] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:05] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:05] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 22:13:05] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 22:13:08] "GET /administrador/configurar-examenes/ HTTP/1.1" 200 13074
+[14/Nov/2026 22:13:08] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:08] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:08] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:08] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:08] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:08] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:08] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:08] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:08] "GET /static/administrador/css/gestionar_examenes.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:08] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 22:13:08] "GET /static/administrador/js/administrar_examenes.js HTTP/1.1" 304 0
+[14/Nov/2026 22:13:08] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 22:13:08] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 22:13:09] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:13:09] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:13:11] "GET /administrador/ HTTP/1.1" 200 6813
+[14/Nov/2026 22:13:11] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:11] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:11] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:11] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:11] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:11] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:11] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:11] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:11] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:11] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 22:13:11] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 22:13:11] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 22:13:12] "GET / HTTP/1.1" 302 0
+[14/Nov/2026 22:13:12] "GET /login/ HTTP/1.1" 302 0
+[14/Nov/2026 22:13:12] "GET /administrador/ HTTP/1.1" 200 6813
+[14/Nov/2026 22:13:12] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:12] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:12] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:12] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:12] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:12] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:12] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:12] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 22:13:12] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:12] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 22:13:12] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:13] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 22:13:18] "GET /administrador/usuarios/ HTTP/1.1" 200 22414
+[14/Nov/2026 22:13:18] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:18] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:18] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:18] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:18] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:18] "GET /static/administrador/css/gestion_cupos.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:18] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:18] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:18] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 22:13:19] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 22:13:19] "GET /static/js/solo_letras.js HTTP/1.1" 304 0
+[14/Nov/2026 22:13:19] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 22:13:19] "GET /static/administrador/js/control_usuarios.js HTTP/1.1" 304 0
+[14/Nov/2026 22:13:19] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 22:13:39] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:13:39] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:14:09] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:14:09] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:14:39] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:14:39] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:15:09] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:15:09] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:15:39] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:15:39] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:16:09] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:16:09] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:16:39] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:16:39] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:17:09] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:17:09] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:17:39] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:17:39] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:18:09] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:18:09] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:18:39] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:18:39] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:19:09] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:19:09] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:19:39] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:19:39] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:20:09] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:20:09] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:20:39] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:20:39] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:21:09] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:21:09] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:21:39] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:21:39] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:22:09] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:22:09] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:22:39] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:22:39] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:23:09] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:23:09] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:23:39] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:23:39] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:24:09] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:24:09] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:24:39] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:24:39] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:25:09] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:25:09] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:25:39] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:25:40] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:26:10] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:26:10] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:26:40] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:26:40] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:27:10] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:27:10] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:27:40] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:27:40] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:28:10] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:28:10] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:28:40] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:28:40] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:29:10] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:29:10] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:29:40] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:29:40] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:30:10] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:30:10] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:30:40] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:30:40] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:31:10] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:31:10] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:31:40] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:31:40] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:32:10] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:32:10] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:32:40] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:32:40] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:33:10] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:33:10] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:33:40] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:33:40] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:34:10] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:34:10] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:34:40] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:34:40] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:35:10] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:35:10] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:35:40] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:35:40] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:36:10] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:36:10] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:36:40] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:36:40] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:37:10] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:37:10] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:37:40] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:37:40] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:38:10] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:38:10] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:38:40] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:38:40] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:39:10] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:39:10] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:39:40] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:39:40] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:40:10] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:40:10] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:40:40] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:40:40] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:41:10] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:41:10] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:41:40] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:41:40] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:42:10] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:42:10] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:42:40] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:42:40] "GET /v1/models HTTP/1.1" 404 4257
+[14/Nov/2026 22:43:10] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 22:43:10] "GET /v1/models HTTP/1.1" 404 4257

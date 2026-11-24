@@ -31,6 +31,7 @@ TABLAS_DOCUMENTADAS = {
     "tramites",
     "bitacora_transaccional",
     "comprobantes_pago",
+    "comprobantes_ingles",
 }
 
 TABLAS_ELIMINADAS = {
@@ -90,8 +91,10 @@ class EstructuraDeCarpetasTests(SimpleTestCase):
         self.assertTrue(hasattr(models, "Solicitud"))
         self.assertTrue(hasattr(models, "BitacoraTransaccional"))
         self.assertTrue(hasattr(models, "ComprobantePago"))
+        self.assertTrue(hasattr(models, "ComprobanteIngles"))
         # Lógica de negocio
         self.assertTrue(hasattr(controllers, "crear_solicitud_constancia"))
+        self.assertTrue(hasattr(controllers, "crear_solicitud_ingles"))
         self.assertTrue(hasattr(controllers, "validar_bajas"))
         self.assertTrue(hasattr(controllers, "registrar_movimiento"))
         # Interfaz

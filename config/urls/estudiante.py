@@ -17,4 +17,14 @@ urlpatterns = [
         views.ver_documento_medico,
         name="ver_documento_medico",
     ),
+    path(
+        "ver-comprobante-ingles/<int:solicitud_id>/",
+        views.ver_comprobante_ingles,
+        name="ver_comprobante_ingles",
+    ),
+    path(
+        "ver-resolucion/<int:solicitud_id>/",
+        views.ver_resolucion,
+        name="ver_resolucion",
+    ),
 ]

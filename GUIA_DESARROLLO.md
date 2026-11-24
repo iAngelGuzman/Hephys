@@ -11,7 +11,8 @@ no se desordene. Primero instala el proyecto siguiendo el [README](README.md).
 **Ya funciona:**
 
 - Inicio de sesión con límite de intentos, registro de alumnos y cierre de sesión.
-- Acceso por rol: alumno, secretaria de grupo y Secretaría Académica.
+- Acceso por rol: alumno, secretaria de grupo, coordinación y Secretaría Académica.
+- Panel de coordinación: equivalencias de Traspaso, rechazo o envío a Secretaría Académica, con dictamen y bitácora.
 - Panel de la Secretaría Académica: periodos de altas y bajas por matrícula,
   oferta educativa (se sube en PDF), calendario de exámenes, cupos y alta de
   secretarias.
@@ -20,8 +21,11 @@ no se desordene. Primero instala el proyecto siguiendo el [README](README.md).
 - Del lado del alumno: la pantalla **Trámites Escolares** (las tarjetas con
   buscador), "Mis solicitudes" y el historial.
 
-**Lo que falta (tu trabajo):** las pantallas de cada trámite. Hoy cada tarjeta
-tiene su botón **Solicitar**, pero el botón todavía no lleva a ningún lado. Los cuatro trámites son:
+**Lo que falta (tu trabajo):** las pantallas de los cuatro trámites heredados.
+Las tarjetas de **Acreditación de Inglés** (HEP-09/HEP-10) y **Traspaso de
+Asignaturas** (HEP-12/HEP-13/HEP-15) ya tienen flujo completo; las otras cuatro
+tarjetas todavía tienen un botón **Solicitar** que no lleva a ningún lado. Los
+cuatro flujos heredados son:
 
 | Trámite | Tipo en `Solicitud.TipoTramite` | Quién revisa |
 |---|---|---|
@@ -30,8 +34,21 @@ tiene su botón **Solicitar**, pero el botón todavía no lleva a ningún lado. 
 | Examen extraordinario / título de suficiencia | `extraordinario`, `suficiencia` | Secretaria de grupo |
 | Altas / bajas de experiencias educativas | `alta`, `baja` | Secretaría Académica → secretaria de grupo |
 
-**Lo que ya existe y puedes reutilizar.** La lógica de negocio de los trámites
-se dejó en el proyecto; solo se quitaron las vistas, URLs y plantillas.
+> **Alcance del tablero.** Además de estos cuatro flujos, el tablero incluye
+> dos módulos nuevos: Acreditación de Inglés (HEP-09 y HEP-10) y Traspaso de
+> Asignaturas (HEP-12, HEP-13 y HEP-15). Inglés incluye carga segura y panel de
+> validación; Traspaso incluye modelos, migraciones, coordinación y resolución
+> final. La verificación de los cuatro roles, persistencia y bitácora de
+> HEP-08 está en [`docs/HEP-08.md`](docs/HEP-08.md). El estado de los checklists
+> de Trello y la implementación se registran por separado en `TABLERO.md`.
+> El procedimiento de revisión de Inglés y la evidencia de sus pruebas están
+> en [HEP-10](docs/HEP-10.md).
+>
+> La correspondencia tarjeta por tarjeta está en [`TABLERO.md`](TABLERO.md).
+
+**Lo que ya existe y puedes reutilizar.** La lógica de negocio de los cuatro
+flujos heredados se dejó en el proyecto; solo se quitaron sus vistas, URLs y
+plantillas.
 
 - `app/models/solicitud.py`: el modelo `Solicitud` ya tiene todos los campos y
   estados (fechas de inasistencia, motivo de constancia, motivo de baja,
@@ -230,8 +247,8 @@ una secretaria y un alumno con sesión iniciada. Prueba por lo menos:
 - que una solicitud válida se crea y una inválida muestra el error.
 
 Hay una prueba, `test_no_se_puede_entrar_a_los_tramites`, que verifica que
-los botones no lleven a ningún trámite. **Actualízala** cuando actives el
-primero.
+solo Inglés tenga un enlace real y que las demás tarjetas no lleven a ningún
+trámite. **Actualízala** cada vez que actives un flujo nuevo.
 
 ---
 
@@ -339,3 +356,25 @@ Revisa siempre `git status` antes de `git add .`: si aparece `.env` o algo de
 | `NoReverseMatch` | Usaste en `{% url %}` o `redirect()` un nombre de URL que no existe en `urls.py`. |
 | 403 al entrar a una página | El usuario no tiene el rol que pide `@rol_requerido`. |
 | No aparece el CSS en producción | Corre `python manage.py collectstatic`. |
+
+---
+
+## 7. Tablero y documentación
+
+El plan de trabajo vive en Trello (<https://trello.com/b/xavq6Elk>) y su
+correspondencia con el código está en [`TABLERO.md`](TABLERO.md). Antes de mover
+una tarjeta a **Terminados**, comprueba que exista una prueba, un archivo o un
+commit que demuestre el criterio de aceptación.
+
+Reglas para no desincronizar el proyecto:
+
+1. Si agregas un módulo (por ejemplo el panel de Inglés o Traspaso), crea
+   primero el modelo y la migración; después actualiza `database/README.md`,
+   `README.md` y `TABLERO.md`.
+2. No documentes como implementado lo que solo está planeado. La base recibida
+   y las aportaciones propias se describen por separado.
+3. No crees tablas vacías "para que existan": el esquema solo contiene tablas
+   que usa un flujo real.
+4. Mantén separados los estados **entregado**, **en revisión** y **aprobado**.
+5. Si una tarjeta cambia de lista, actualiza su fila en `TABLERO.md` en el mismo
+   cambio.

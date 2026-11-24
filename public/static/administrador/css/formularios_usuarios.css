@@ -1,0 +1,159 @@
+.dialogo-usuarios {
+  position: fixed;
+  inset: 0;
+  width: min(38.75rem, calc(100% - 1.5rem));
+  max-width: none;
+  height: fit-content;
+  max-height: calc(100dvh - 1.5rem);
+  margin: auto;
+  padding: 0;
+  border: 1px solid #d8e3ed;
+  border-radius: 0.75rem;
+  background: var(--blanco);
+  color: var(--texto);
+  box-shadow: 0 1.25rem 3.5rem #102f563d;
+  overflow: hidden;
+}
+
+.dialogo-usuarios::backdrop {
+  background: #0c233b80;
+}
+
+.dialogo-usuarios--confirmacion {
+  width: min(26.25rem, calc(100% - 1.5rem));
+}
+
+.formulario-usuario {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100dvh - 1.625rem);
+}
+
+.dialogo-usuarios__encabezado {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1.125rem;
+  background: #edf3f9;
+  border-bottom: 1px solid var(--borde);
+}
+
+.dialogo-usuarios__encabezado h2 {
+  margin: 0;
+  line-height: 1.35;
+}
+
+.dialogo-usuarios__encabezado .btn-close {
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+}
+
+.dialogo-usuarios__icono {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  background: #ddeafb;
+  color: var(--azul);
+  border-radius: 0.5rem;
+}
+
+.dialogo-usuarios__contexto {
+  font-size: 0.75rem;
+  color: #4d637a;
+  overflow-wrap: anywhere;
+  margin: 0.125rem 0 0;
+}
+
+.dialogo-usuarios__cuerpo {
+  min-height: 0;
+  overflow-y: auto;
+  padding: 1rem 1.125rem;
+}
+
+.dialogo-usuarios__error:empty {
+  display: none;
+}
+
+.dialogo-usuarios__error .mensaje {
+  margin: 0 0 0.75rem;
+}
+
+.grupo-usuario + .grupo-usuario {
+  border-top: 1px solid var(--borde);
+  margin-top: 0.875rem;
+  padding-top: 0.75rem;
+}
+
+.grupo-usuario legend {
+  float: none;
+  font-size: 0.8125rem;
+  font-weight: 650;
+  color: #234b73;
+  margin-bottom: 0.5rem;
+}
+
+.campos-usuario {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.625rem 0.75rem;
+}
+
+.campo-usuario--completo,
+.formulario-usuario.es-estudiante .campo-usuario--nombres {
+  grid-column: 1 / -1;
+}
+
+.campo-usuario .form-label {
+  margin-bottom: 0.25rem;
+}
+
+.campo-usuario .form-control {
+  min-height: 2.5rem;
+  padding: 0.5rem 0.625rem;
+}
+
+.campo-usuario .form-text {
+  margin: 0.25rem 0 0;
+  font-size: 0.6875rem;
+  color: #53697f;
+}
+
+.campo-usuario .input-group .btn {
+  justify-content: center;
+  min-width: 2.75rem;
+  padding-inline: 0.625rem;
+}
+
+.dialogo-usuarios__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  padding: 0.625rem 1.125rem;
+  background: #f8fafd;
+  border-top: 1px solid var(--borde);
+}
+
+.dialogo-usuarios__acciones .btn {
+  min-height: 2.5625rem;
+  justify-content: center;
+}
+
+@media (max-width: 575.98px) {
+  .dialogo-usuarios__encabezado,
+  .dialogo-usuarios__cuerpo,
+  .dialogo-usuarios__acciones {
+    padding-inline: 0.875rem;
+  }
+
+  .campos-usuario {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .dialogo-usuarios__acciones .btn {
+    flex: 1 0 auto;
+  }
+}

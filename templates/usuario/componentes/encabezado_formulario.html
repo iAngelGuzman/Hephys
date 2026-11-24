@@ -1,0 +1,8 @@
+{% load navegacion %}
+<header class="auth-form-intro">
+  <span class="auth-form-icon" aria-hidden="true"><i class="fa-solid {{ icono }}"></i></span>
+  <div>
+    <h1>{% titulo_pagina %}</h1>
+    {% if instrucciones %}<p>{{ instrucciones }}</p>{% endif %}
+  </div>
+</header>

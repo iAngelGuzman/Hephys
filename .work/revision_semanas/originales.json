@@ -1,0 +1,3706 @@
+{
+  "Casos de Abuso.docx": [
+    {
+      "i": 0,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICAPROYECTOCASOS DE ABUSOTRABAJO RECEPCIONALHEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEIPRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGELMATRÍCULAS23021478DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWAREDOCENTEDR. GOMEZ ROMERO RAMONREGIÓNXALAPA, VERACRUZ7 AL 18 DE SEPTIEMBRE DE 2026UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICAPROYECTOCASOS DE ABUSOTRABAJO RECEPCIONALHEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEIPRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGELMATRÍCULAS23021478DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWAREDOCENTEDR. GOMEZ ROMERO RAMONREGIÓNXALAPA, VERACRUZ7 AL 18 DE SEPTIEMBRE DE 2026"
+    },
+    {
+      "i": 1,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICA"
+    },
+    {
+      "i": 2,
+      "text": ""
+    },
+    {
+      "i": 3,
+      "text": "PROYECTOCASOS DE ABUSO"
+    },
+    {
+      "i": 4,
+      "text": ""
+    },
+    {
+      "i": 5,
+      "text": "TRABAJO RECEPCIONAL"
+    },
+    {
+      "i": 6,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI"
+    },
+    {
+      "i": 7,
+      "text": ""
+    },
+    {
+      "i": 8,
+      "text": "PRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGEL"
+    },
+    {
+      "i": 9,
+      "text": ""
+    },
+    {
+      "i": 10,
+      "text": "MATRÍCULAS23021478"
+    },
+    {
+      "i": 11,
+      "text": ""
+    },
+    {
+      "i": 12,
+      "text": "DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZ"
+    },
+    {
+      "i": 13,
+      "text": ""
+    },
+    {
+      "i": 14,
+      "text": "ASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWARE"
+    },
+    {
+      "i": 15,
+      "text": ""
+    },
+    {
+      "i": 16,
+      "text": "DOCENTEDR. GOMEZ ROMERO RAMON"
+    },
+    {
+      "i": 17,
+      "text": ""
+    },
+    {
+      "i": 18,
+      "text": "REGIÓNXALAPA, VERACRUZ"
+    },
+    {
+      "i": 19,
+      "text": ""
+    },
+    {
+      "i": 20,
+      "text": "7 AL 18 DE SEPTIEMBRE DE 2026"
+    },
+    {
+      "i": 21,
+      "text": ""
+    },
+    {
+      "i": 22,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICA"
+    },
+    {
+      "i": 23,
+      "text": ""
+    },
+    {
+      "i": 24,
+      "text": "PROYECTOCASOS DE ABUSO"
+    },
+    {
+      "i": 25,
+      "text": ""
+    },
+    {
+      "i": 26,
+      "text": "TRABAJO RECEPCIONAL"
+    },
+    {
+      "i": 27,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI"
+    },
+    {
+      "i": 28,
+      "text": ""
+    },
+    {
+      "i": 29,
+      "text": "PRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGEL"
+    },
+    {
+      "i": 30,
+      "text": ""
+    },
+    {
+      "i": 31,
+      "text": "MATRÍCULAS23021478"
+    },
+    {
+      "i": 32,
+      "text": ""
+    },
+    {
+      "i": 33,
+      "text": "DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZ"
+    },
+    {
+      "i": 34,
+      "text": ""
+    },
+    {
+      "i": 35,
+      "text": "ASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWARE"
+    },
+    {
+      "i": 36,
+      "text": ""
+    },
+    {
+      "i": 37,
+      "text": "DOCENTEDR. GOMEZ ROMERO RAMON"
+    },
+    {
+      "i": 38,
+      "text": ""
+    },
+    {
+      "i": 39,
+      "text": "REGIÓNXALAPA, VERACRUZ"
+    },
+    {
+      "i": 40,
+      "text": ""
+    },
+    {
+      "i": 41,
+      "text": "7 AL 18 DE SEPTIEMBRE DE 2026"
+    },
+    {
+      "i": 42,
+      "text": ""
+    },
+    {
+      "i": 43,
+      "text": ""
+    },
+    {
+      "i": 44,
+      "text": "Contenido"
+    },
+    {
+      "i": 45,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI1"
+    },
+    {
+      "i": 46,
+      "text": "1. Módulo de Acreditación de Inglés3"
+    },
+    {
+      "i": 47,
+      "text": "CA-01: Falsificación y Alteración de Constancias Externas3"
+    },
+    {
+      "i": 48,
+      "text": "Descripción del Ataque:3"
+    },
+    {
+      "i": 49,
+      "text": "Contramedida Técnica:3"
+    },
+    {
+      "i": 50,
+      "text": "CA-02: Suplantación o Reutilización de Folios de Certificación3"
+    },
+    {
+      "i": 51,
+      "text": "Descripción del Ataque:3"
+    },
+    {
+      "i": 52,
+      "text": "Contramedida Técnica:3"
+    },
+    {
+      "i": 53,
+      "text": "2. Módulo de Traspaso de Asignaturas3"
+    },
+    {
+      "i": 54,
+      "text": "CA-03: Manipulación de Equivalencias y Créditos3"
+    },
+    {
+      "i": 55,
+      "text": "Descripción del Ataque:3"
+    },
+    {
+      "i": 56,
+      "text": "Contramedida Técnica:3"
+    },
+    {
+      "i": 57,
+      "text": "CA-04: Explotación de Referencias Directas Inseguras3"
+    },
+    {
+      "i": 58,
+      "text": "Descripción del Ataque:3"
+    },
+    {
+      "i": 59,
+      "text": "Contramedida Técnica:4"
+    },
+    {
+      "i": 60,
+      "text": "3. Caso de Abusos a Nivel General y de Sesión4"
+    },
+    {
+      "i": 61,
+      "text": "CA-05: Escalamiento de Privilegios por Manipulación de Roles4"
+    },
+    {
+      "i": 62,
+      "text": "Descripción del Ataque:4"
+    },
+    {
+      "i": 63,
+      "text": "Contramedida Técnica:4"
+    },
+    {
+      "i": 64,
+      "text": ""
+    },
+    {
+      "i": 65,
+      "text": ""
+    },
+    {
+      "i": 66,
+      "text": "1. Módulo de Acreditación de Inglés"
+    },
+    {
+      "i": 67,
+      "text": "CA-01: Falsificación y Alteración de Constancias Externas"
+    },
+    {
+      "i": 68,
+      "text": "Descripción del Ataque:"
+    },
+    {
+      "i": 69,
+      "text": "Un estudiante malintencionado intenta subir un archivo con extensión modificada (ej. un archivo ejecutable renombrado como .pdf) o una constancia falsificada de un centro de idiomas no reconocido."
+    },
+    {
+      "i": 70,
+      "text": "Contramedida Técnica:"
+    },
+    {
+      "i": 71,
+      "text": "Validación binaria estricta en el backend para verificar el tipo real del archivo y almacenamiento aislado con nombres generados por UUID y hash SHA-256."
+    },
+    {
+      "i": 72,
+      "text": "CA-02: Suplantación o Reutilización de Folios de Certificación"
+    },
+    {
+      "i": 73,
+      "text": "Descripción del Ataque:"
+    },
+    {
+      "i": 74,
+      "text": "Un alumno intenta registrar una constancia de acreditación de inglés que ya fue utilizada anteriormente por otro compañero en un periodo escolar pasado."
+    },
+    {
+      "i": 75,
+      "text": "Contramedida Técnica:"
+    },
+    {
+      "i": 76,
+      "text": "Restricción única en base de datos mediante índices unicos en los números de folio/certificado y validación relacional previa por parte del secretario operador."
+    },
+    {
+      "i": 77,
+      "text": "2. Módulo de Traspaso de Asignaturas"
+    },
+    {
+      "i": 78,
+      "text": "CA-03: Manipulación de Equivalencias y Créditos"
+    },
+    {
+      "i": 79,
+      "text": "Descripción del Ataque:"
+    },
+    {
+      "i": 80,
+      "text": "El estudiante altera los parámetros de la solicitud directamente en la interfaz o intercepta la petición HTTP para modificar el valor crediticio o las calificaciones equivalentes a su favor."
+    },
+    {
+      "i": 81,
+      "text": "Contramedida Técnica:"
+    },
+    {
+      "i": 82,
+      "text": "Uso de transacciones ACID en MySQL (InnoDB) y validación estricta en el servidor de los catálogos oficiales de asignaturas, ignorando cualquier valor manipulado en la petición del cliente."
+    },
+    {
+      "i": 83,
+      "text": ""
+    },
+    {
+      "i": 84,
+      "text": ""
+    },
+    {
+      "i": 85,
+      "text": ""
+    },
+    {
+      "i": 86,
+      "text": "CA-04: Acceso desde Referencias Directas"
+    },
+    {
+      "i": 87,
+      "text": "Descripción del Ataque:"
+    },
+    {
+      "i": 88,
+      "text": "Un estudiante intenta acceder mediante la URL a los detalles, kárdex o documentos de traspaso de otro compañero cambiando el parámetro numérico del ID del trámite en el navegador (ej. /tramite/view?id=45 por id=46)."
+    },
+    {
+      "i": 89,
+      "text": "Contramedida Técnica:"
+    },
+    {
+      "i": 90,
+      "text": "Implementación del Middleware de Control de Acceso Basado en Roles (RBAC) y verificación obligatoria de propiedad en el controlador (app/controllers/), asegurando que el ID del usuario autenticado en la sesión coincida con el propietario del trámite consultado."
+    },
+    {
+      "i": 91,
+      "text": "3. Caso de Abusos a Nivel General y de Sesión"
+    },
+    {
+      "i": 92,
+      "text": "CA-05: Escalamiento de Privilegios por Manipulación de Roles"
+    },
+    {
+      "i": 93,
+      "text": "Descripción del Ataque:"
+    },
+    {
+      "i": 94,
+      "text": "Un usuario con rol de Estudiante intenta inyectar o modificar cookies/tokens almacenados para asumir el rol de Secretario o Coordinador y aprobar sus propios trámites."
+    },
+    {
+      "i": 95,
+      "text": "Contramedida Técnica:"
+    },
+    {
+      "i": 96,
+      "text": "Gestión de sesiones seguras en el servidor y validación de permisos centralizada en el backend antes de renderizar vistas administrativas o ejecutar consultas de actualización de estatus."
+    }
+  ],
+  "Historia de Usuario.docx": [
+    {
+      "i": 0,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICAPROYECTOHISTORIA DE USUARIOTRABAJO RECEPCIONALHEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEIPRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGELMATRÍCULAS23021478DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWAREDOCENTEDR. GOMEZ ROMERO RAMONREGIÓNXALAPA, VERACRUZ7 AL 18 DE SEPTIEMBRE DE 2026UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICAPROYECTOHISTORIA DE USUARIOTRABAJO RECEPCIONALHEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEIPRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGELMATRÍCULAS23021478DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWAREDOCENTEDR. GOMEZ ROMERO RAMONREGIÓNXALAPA, VERACRUZ7 AL 18 DE SEPTIEMBRE DE 2026"
+    },
+    {
+      "i": 1,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICA"
+    },
+    {
+      "i": 2,
+      "text": ""
+    },
+    {
+      "i": 3,
+      "text": "PROYECTOHISTORIA DE USUARIO"
+    },
+    {
+      "i": 4,
+      "text": ""
+    },
+    {
+      "i": 5,
+      "text": "TRABAJO RECEPCIONAL"
+    },
+    {
+      "i": 6,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI"
+    },
+    {
+      "i": 7,
+      "text": ""
+    },
+    {
+      "i": 8,
+      "text": "PRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGEL"
+    },
+    {
+      "i": 9,
+      "text": ""
+    },
+    {
+      "i": 10,
+      "text": "MATRÍCULAS23021478"
+    },
+    {
+      "i": 11,
+      "text": ""
+    },
+    {
+      "i": 12,
+      "text": "DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZ"
+    },
+    {
+      "i": 13,
+      "text": ""
+    },
+    {
+      "i": 14,
+      "text": "ASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWARE"
+    },
+    {
+      "i": 15,
+      "text": ""
+    },
+    {
+      "i": 16,
+      "text": "DOCENTEDR. GOMEZ ROMERO RAMON"
+    },
+    {
+      "i": 17,
+      "text": ""
+    },
+    {
+      "i": 18,
+      "text": "REGIÓNXALAPA, VERACRUZ"
+    },
+    {
+      "i": 19,
+      "text": ""
+    },
+    {
+      "i": 20,
+      "text": "7 AL 18 DE SEPTIEMBRE DE 2026"
+    },
+    {
+      "i": 21,
+      "text": ""
+    },
+    {
+      "i": 22,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICA"
+    },
+    {
+      "i": 23,
+      "text": ""
+    },
+    {
+      "i": 24,
+      "text": "PROYECTOHISTORIA DE USUARIO"
+    },
+    {
+      "i": 25,
+      "text": ""
+    },
+    {
+      "i": 26,
+      "text": "TRABAJO RECEPCIONAL"
+    },
+    {
+      "i": 27,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI"
+    },
+    {
+      "i": 28,
+      "text": ""
+    },
+    {
+      "i": 29,
+      "text": "PRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGEL"
+    },
+    {
+      "i": 30,
+      "text": ""
+    },
+    {
+      "i": 31,
+      "text": "MATRÍCULAS23021478"
+    },
+    {
+      "i": 32,
+      "text": ""
+    },
+    {
+      "i": 33,
+      "text": "DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZ"
+    },
+    {
+      "i": 34,
+      "text": ""
+    },
+    {
+      "i": 35,
+      "text": "ASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWARE"
+    },
+    {
+      "i": 36,
+      "text": ""
+    },
+    {
+      "i": 37,
+      "text": "DOCENTEDR. GOMEZ ROMERO RAMON"
+    },
+    {
+      "i": 38,
+      "text": ""
+    },
+    {
+      "i": 39,
+      "text": "REGIÓNXALAPA, VERACRUZ"
+    },
+    {
+      "i": 40,
+      "text": ""
+    },
+    {
+      "i": 41,
+      "text": "7 AL 18 DE SEPTIEMBRE DE 2026"
+    },
+    {
+      "i": 42,
+      "text": ""
+    },
+    {
+      "i": 43,
+      "text": ""
+    },
+    {
+      "i": 44,
+      "text": "Contenido"
+    },
+    {
+      "i": 45,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI1"
+    },
+    {
+      "i": 46,
+      "text": "1. Acceso General4"
+    },
+    {
+      "i": 47,
+      "text": "HU-01. Acceder al sistema4"
+    },
+    {
+      "i": 48,
+      "text": "Criterios de aceptación:4"
+    },
+    {
+      "i": 49,
+      "text": "HU-02. Cerrar sesión4"
+    },
+    {
+      "i": 50,
+      "text": "Criterios de aceptación:4"
+    },
+    {
+      "i": 51,
+      "text": "2. ESTUDIANTES5"
+    },
+    {
+      "i": 52,
+      "text": "HU-03. Consultar catálogo de trámites5"
+    },
+    {
+      "i": 53,
+      "text": "Criterios de aceptación:5"
+    },
+    {
+      "i": 54,
+      "text": "HU-04. Buscar un trámite5"
+    },
+    {
+      "i": 55,
+      "text": "Criterios de aceptación:5"
+    },
+    {
+      "i": 56,
+      "text": "HU-05. Consultar requisitos de un trámite5"
+    },
+    {
+      "i": 57,
+      "text": "Criterios de aceptación:5"
+    },
+    {
+      "i": 58,
+      "text": "HU-06. Capturar datos generales de solicitud5"
+    },
+    {
+      "i": 59,
+      "text": "Criterios de aceptación:5"
+    },
+    {
+      "i": 60,
+      "text": "HU-07. Adjuntar documentos requeridos6"
+    },
+    {
+      "i": 61,
+      "text": "Criterios de aceptación:6"
+    },
+    {
+      "i": 62,
+      "text": "HU-08. Registrar información de acreditación de inglés6"
+    },
+    {
+      "i": 63,
+      "text": "Criterios de aceptación:6"
+    },
+    {
+      "i": 64,
+      "text": "HU-09. Registrar equivalencias para traspaso6"
+    },
+    {
+      "i": 65,
+      "text": "Criterios de aceptación:6"
+    },
+    {
+      "i": 66,
+      "text": "HU-10. Enviar una solicitud6"
+    },
+    {
+      "i": 67,
+      "text": "Criterios de aceptación:6"
+    },
+    {
+      "i": 68,
+      "text": "HU-11. Consultar el folio asignado7"
+    },
+    {
+      "i": 69,
+      "text": "Criterios de aceptación:7"
+    },
+    {
+      "i": 70,
+      "text": "HU-12. Consultar mis solicitudes7"
+    },
+    {
+      "i": 71,
+      "text": "Criterios de aceptación:7"
+    },
+    {
+      "i": 72,
+      "text": "HU-13. Consultar el estado de una solicitud7"
+    },
+    {
+      "i": 73,
+      "text": "Criterios de aceptación:7"
+    },
+    {
+      "i": 74,
+      "text": "HU-14. Consultar historial de una solicitud7"
+    },
+    {
+      "i": 75,
+      "text": "Criterios de aceptación:7"
+    },
+    {
+      "i": 76,
+      "text": "HU-15. Descargar el documento de resolución8"
+    },
+    {
+      "i": 77,
+      "text": "Criterios de aceptación:8"
+    },
+    {
+      "i": 78,
+      "text": "3. SECRETARÍA9"
+    },
+    {
+      "i": 79,
+      "text": "HU-16. Consultar solicitudes por revisar9"
+    },
+    {
+      "i": 80,
+      "text": "Criterios de aceptación:9"
+    },
+    {
+      "i": 81,
+      "text": "HU-17. Consultar expediente de solicitud9"
+    },
+    {
+      "i": 82,
+      "text": "Criterios de aceptación:9"
+    },
+    {
+      "i": 83,
+      "text": "HU-18. Registrar observaciones de revisión9"
+    },
+    {
+      "i": 84,
+      "text": "Criterios de aceptación:9"
+    },
+    {
+      "i": 85,
+      "text": "HU-19. Remitir expediente a coordinación9"
+    },
+    {
+      "i": 86,
+      "text": "Criterios de aceptación:9"
+    },
+    {
+      "i": 87,
+      "text": "4. COORDINACIÓN10"
+    },
+    {
+      "i": 88,
+      "text": "HU-20. Aprobar una solicitud10"
+    },
+    {
+      "i": 89,
+      "text": "Criterios de aceptación:10"
+    },
+    {
+      "i": 90,
+      "text": "HU-21. Rechazar una solicitud10"
+    },
+    {
+      "i": 91,
+      "text": "Criterios de aceptación:10"
+    },
+    {
+      "i": 92,
+      "text": "5. ADMINISTRACIÓN11"
+    },
+    {
+      "i": 93,
+      "text": "HU-22. Consultar usuarios registrados11"
+    },
+    {
+      "i": 94,
+      "text": "Criterios de aceptación:11"
+    },
+    {
+      "i": 95,
+      "text": "HU-23. Cambiar el perfil de una cuenta11"
+    },
+    {
+      "i": 96,
+      "text": "Criterios de aceptación:11"
+    },
+    {
+      "i": 97,
+      "text": "HU-24. Cambiar el estado de una cuenta11"
+    },
+    {
+      "i": 98,
+      "text": "Criterios de aceptación:11"
+    },
+    {
+      "i": 99,
+      "text": "HU-25. Consultar registros de actividad11"
+    },
+    {
+      "i": 100,
+      "text": "Criterios de aceptación:11"
+    },
+    {
+      "i": 101,
+      "text": ""
+    },
+    {
+      "i": 102,
+      "text": "1. Acceso General"
+    },
+    {
+      "i": 103,
+      "text": "HU-01. Acceder al sistema"
+    },
+    {
+      "i": 104,
+      "text": "Como usuario registrado, quiero iniciar sesión con mis credenciales para acceder a las funciones correspondientes a mi perfil."
+    },
+    {
+      "i": 105,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 106,
+      "text": "Dado que mi cuenta está habilitada, cuando ingreso credenciales válidas, entonces accedo a mi página de inicio."
+    },
+    {
+      "i": 107,
+      "text": "Dado que las credenciales son incorrectas, cuando intento ingresar, entonces veo un mensaje de error y puedo corregirlas."
+    },
+    {
+      "i": 108,
+      "text": "HU-02. Cerrar sesión"
+    },
+    {
+      "i": 109,
+      "text": "Como usuario autenticado, quiero cerrar mi sesión para impedir que otra persona utilice mi cuenta en el dispositivo."
+    },
+    {
+      "i": 110,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 111,
+      "text": "Dado que tengo una sesión activa, cuando selecciono “Cerrar sesión”, entonces vuelvo a la pantalla de acceso."
+    },
+    {
+      "i": 112,
+      "text": "Dado que cerré sesión, cuando intento volver a una pantalla privada, entonces se me solicita iniciar sesión."
+    },
+    {
+      "i": 113,
+      "text": ""
+    },
+    {
+      "i": 114,
+      "text": "2. ESTUDIANTES"
+    },
+    {
+      "i": 115,
+      "text": "HU-03. Consultar catálogo de trámites"
+    },
+    {
+      "i": 116,
+      "text": "Como estudiante, quiero ver los trámites escolares disponibles para identificar cuál se relaciona con mi necesidad."
+    },
+    {
+      "i": 117,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 118,
+      "text": "Dado que hay trámites publicados, cuando abro el catálogo, entonces veo su nombre y descripción breve."
+    },
+    {
+      "i": 119,
+      "text": "Dado que un trámite está deshabilitado para nuevas solicitudes, cuando consulto el catálogo, entonces no puedo iniciarlo."
+    },
+    {
+      "i": 120,
+      "text": "HU-04. Buscar un trámite"
+    },
+    {
+      "i": 121,
+      "text": "Como estudiante, quiero buscar trámites por nombre para encontrar rápidamente el que necesito."
+    },
+    {
+      "i": 122,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 123,
+      "text": "Dado que escribo un término coincidente, cuando realizo la búsqueda, entonces veo solo los trámites relacionados."
+    },
+    {
+      "i": 124,
+      "text": "Dado que no existen coincidencias, cuando realizo la búsqueda, entonces veo un mensaje de “Sin resultados”."
+    },
+    {
+      "i": 125,
+      "text": "HU-05. Consultar requisitos de un trámite"
+    },
+    {
+      "i": 126,
+      "text": "Como estudiante, quiero revisar los requisitos de un trámite antes de solicitarlo para saber qué información y documentos preparar."
+    },
+    {
+      "i": 127,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 128,
+      "text": "Dado que selecciono un trámite publicado, cuando abro su detalle, entonces veo sus requisitos y documentos solicitados."
+    },
+    {
+      "i": 129,
+      "text": "Dado que el trámite admite solicitudes, cuando termino la consulta, entonces puedo acceder a la opción para iniciarlo."
+    },
+    {
+      "i": 130,
+      "text": "HU-06. Capturar datos generales de solicitud"
+    },
+    {
+      "i": 131,
+      "text": "Como estudiante, quiero completar los datos requeridos de mi solicitud para proporcionar la información necesaria para su revisión."
+    },
+    {
+      "i": 132,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 133,
+      "text": "Dado que estoy en el formulario, cuando completo los campos obligatorios con datos válidos, entonces puedo continuar al siguiente paso."
+    },
+    {
+      "i": 134,
+      "text": "Dado que omito un campo requerido, cuando intento continuar, entonces es necesario corregir el campo."
+    },
+    {
+      "i": 135,
+      "text": "HU-07. Adjuntar documentos requeridos"
+    },
+    {
+      "i": 136,
+      "text": "Como estudiante, quiero adjuntar documentos a mi solicitud para presentar los comprobantes que exige el trámite."
+    },
+    {
+      "i": 137,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 138,
+      "text": "Dado que selecciono un archivo permitido, cuando se completa la carga, entonces veo su nombre en el listado de adjuntos."
+    },
+    {
+      "i": 139,
+      "text": "Dado que el archivo no cumple el formato o tamaño indicado, cuando intento adjuntarlo, entonces se muestra la causa del rechazo."
+    },
+    {
+      "i": 140,
+      "text": "HU-08. Registrar información de acreditación de inglés"
+    },
+    {
+      "i": 141,
+      "text": "Como estudiante, quiero proporcionar el certificado correspondiente a la acreditación de inglés para solicitar la revisión de ese requisito académico."
+    },
+    {
+      "i": 142,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 143,
+      "text": "Dado que elijo acreditación de inglés, cuando abro el formulario, entonces veo la indicación de adjuntar mi certificado."
+    },
+    {
+      "i": 144,
+      "text": "Dado que falta el certificado obligatorio, cuando intento finalizar la captura, entonces el sistema identifica el documento pendiente."
+    },
+    {
+      "i": 145,
+      "text": "HU-09. Registrar equivalencias para traspaso"
+    },
+    {
+      "i": 146,
+      "text": "Como estudiante, quiero registrar asignaturas de origen y destino para solicitar la revisión de un traspaso de asignaturas."
+    },
+    {
+      "i": 147,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 148,
+      "text": "Dado que abro el trámite, cuando agrego una equivalencia, entonces puedo registrar la asignatura de origen y la propuesta de destino."
+    },
+    {
+      "i": 149,
+      "text": "Dado que dejo una equivalencia incompleta, cuando intento continuar, entonces se identifica la fila que debo completar."
+    },
+    {
+      "i": 150,
+      "text": "HU-10. Enviar una solicitud"
+    },
+    {
+      "i": 151,
+      "text": "Como estudiante, quiero enviar mi solicitud una vez revisada para que el personal correspondiente pueda atenderla."
+    },
+    {
+      "i": 152,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 153,
+      "text": "Dado que completé la información y los anexos obligatorios, cuando confirmo el envío, entonces recibo una confirmación de registro."
+    },
+    {
+      "i": 154,
+      "text": "Dado que falta un requisito obligatorio, cuando intento enviar, entonces la solicitud no se registra y se me informa qué falta."
+    },
+    {
+      "i": 155,
+      "text": "HU-11. Consultar el folio asignado"
+    },
+    {
+      "i": 156,
+      "text": "Como estudiante, quiero consultar el folio de una solicitud registrada para identificarla en comunicaciones y consultas posteriores."
+    },
+    {
+      "i": 157,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 158,
+      "text": "Dado que envié una solicitud, cuando aparece la confirmación, entonces puedo consultar su folio."
+    },
+    {
+      "i": 159,
+      "text": "Dado que abro el detalle de una solicitud propia, cuando se carga la información, entonces se muestra el mismo folio."
+    },
+    {
+      "i": 160,
+      "text": "HU-12. Consultar mis solicitudes"
+    },
+    {
+      "i": 161,
+      "text": "Como estudiante, quiero ver una lista de mis solicitudes para reconocer cuáles siguen en trámite."
+    },
+    {
+      "i": 162,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 163,
+      "text": "Dado que tengo solicitudes registradas, cuando abro “Mis solicitudes”, entonces veo su folio, trámite y estado."
+    },
+    {
+      "i": 164,
+      "text": "Dado que todavía no tengo solicitudes, cuando abro la sección, entonces veo un mensaje que indica que no hay registros."
+    },
+    {
+      "i": 165,
+      "text": "HU-13. Consultar el estado de una solicitud"
+    },
+    {
+      "i": 166,
+      "text": "Como estudiante, quiero consultar el estado actual de una solicitud para conocer en qué etapa se encuentra."
+    },
+    {
+      "i": 167,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 168,
+      "text": "Dado que selecciono una solicitud propia, cuando abro su detalle, entonces veo el estado vigente."
+    },
+    {
+      "i": 169,
+      "text": "Dado que el personal cambia el estado de la solicitud, cuando vuelvo a consultar el detalle, entonces veo el estado actualizado."
+    },
+    {
+      "i": 170,
+      "text": "HU-14. Consultar historial de una solicitud"
+    },
+    {
+      "i": 171,
+      "text": "Como estudiante, quiero consultar los movimientos de mi solicitud para comprender qué ha sucedido durante su atención."
+    },
+    {
+      "i": 172,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 173,
+      "text": "Dado que mi solicitud tiene movimientos visibles, cuando abro su historial, entonces veo las fechas y descripciones correspondientes."
+    },
+    {
+      "i": 174,
+      "text": "Dado que aún no existen movimientos adicionales, cuando abro el historial, entonces veo al menos el registro inicial."
+    },
+    {
+      "i": 175,
+      "text": "HU-15. Descargar el documento de resolución"
+    },
+    {
+      "i": 176,
+      "text": "Como estudiante, quiero descargar el documento final de mi trámite cuando esté disponible para conservar evidencia del resultado."
+    },
+    {
+      "i": 177,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 178,
+      "text": "Dado que existe un documento final autorizado para entrega, cuando selecciono “Descargar”, entonces obtengo el archivo correspondiente."
+    },
+    {
+      "i": 179,
+      "text": "Dado que todavía no existe documento final, cuando consulto la solicitud, entonces no se habilita una descarga inexistente."
+    },
+    {
+      "i": 180,
+      "text": ""
+    },
+    {
+      "i": 181,
+      "text": "3. SECRETARÍA"
+    },
+    {
+      "i": 182,
+      "text": "HU-16. Consultar solicitudes por revisar"
+    },
+    {
+      "i": 183,
+      "text": "Como personal de secretaría, quiero ver las solicitudes pendientes de revisión para identificar cuáles debo atender."
+    },
+    {
+      "i": 184,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 185,
+      "text": "Dado que existen solicitudes de mi ámbito de atención, cuando abro la bandeja, entonces veo folio, tipo de trámite y fecha."
+    },
+    {
+      "i": 186,
+      "text": "Dado que la bandeja no tiene solicitudes pendientes, cuando la consulto, entonces veo un mensaje de lista vacía."
+    },
+    {
+      "i": 187,
+      "text": "HU-17. Consultar expediente de solicitud"
+    },
+    {
+      "i": 188,
+      "text": "Como personal de secretaría, quiero consultar los datos y archivos de un expediente para comprobar la información presentada."
+    },
+    {
+      "i": 189,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 190,
+      "text": "Dado que selecciono una solicitud que puedo atender, cuando abro el expediente, entonces veo sus datos y anexos."
+    },
+    {
+      "i": 191,
+      "text": "Dado que un anexo está disponible, cuando selecciono “Ver documento”, entonces puedo consultarlo."
+    },
+    {
+      "i": 192,
+      "text": "HU-18. Registrar observaciones de revisión"
+    },
+    {
+      "i": 193,
+      "text": "Como personal de secretaría, quiero registrar observaciones sobre un expediente para dejar constancia de los aspectos detectados durante la revisión."
+    },
+    {
+      "i": 194,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 195,
+      "text": "Dado que puedo revisar el expediente, cuando escribo y guardo una observación, entonces esta aparece asociada a la solicitud."
+    },
+    {
+      "i": 196,
+      "text": "Dado que intento guardar una observación obligatoria vacía, cuando confirmo, entonces se solicita completar el texto."
+    },
+    {
+      "i": 197,
+      "text": "HU-19. Remitir expediente a coordinación"
+    },
+    {
+      "i": 198,
+      "text": "Como personal de secretaría, quiero remitir una solicitud revisada a coordinación académica para que continúe el proceso de resolución."
+    },
+    {
+      "i": 199,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 200,
+      "text": "Dado que la solicitud está lista para remitir, cuando confirmo la acción, entonces aparece en la bandeja de coordinación."
+    },
+    {
+      "i": 201,
+      "text": "Dado que faltan condiciones para la remisión, cuando intento confirmarla, entonces recibo una explicación de lo pendiente."
+    },
+    {
+      "i": 202,
+      "text": "4. COORDINACIÓN"
+    },
+    {
+      "i": 203,
+      "text": "HU-20. Aprobar una solicitud"
+    },
+    {
+      "i": 204,
+      "text": "Como personal autorizado de coordinación, quiero aprobar una solicitud que cumple los requisitos para comunicar una resolución favorable."
+    },
+    {
+      "i": 205,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 206,
+      "text": "Dado que tengo un expediente apto para resolver, cuando selecciono “Aprobar” y confirmo, entonces su resultado queda registrado."
+    },
+    {
+      "i": 207,
+      "text": "Dado que la solicitud ya está resuelta, cuando vuelvo al expediente, entonces puedo consultar la resolución registrada."
+    },
+    {
+      "i": 208,
+      "text": "HU-21. Rechazar una solicitud"
+    },
+    {
+      "i": 209,
+      "text": "Como personal autorizado de coordinación, quiero rechazar una solicitud que no procede y registrar su motivo para comunicar una resolución fundamentada."
+    },
+    {
+      "i": 210,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 211,
+      "text": "Dado que tengo un expediente apto para resolver, cuando selecciono “Rechazar” e ingreso el motivo, entonces queda registrado el resultado."
+    },
+    {
+      "i": 212,
+      "text": "Dado que no capturo el motivo obligatorio, cuando intento confirmar el rechazo, entonces se me solicita completarlo."
+    },
+    {
+      "i": 213,
+      "text": ""
+    },
+    {
+      "i": 214,
+      "text": "5. ADMINISTRACIÓN"
+    },
+    {
+      "i": 215,
+      "text": "HU-22. Consultar usuarios registrados"
+    },
+    {
+      "i": 216,
+      "text": "Como administrador, quiero buscar y consultar cuentas registradas para localizar a la persona cuya configuración debo revisar."
+    },
+    {
+      "i": 217,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 218,
+      "text": "Dado que existe una cuenta coincidente, cuando la busco, entonces veo sus datos básicos, rol y estado."
+    },
+    {
+      "i": 219,
+      "text": "Dado que no existe la cuenta buscada, cuando realizo la búsqueda, entonces recibo un aviso sin resultados."
+    },
+    {
+      "i": 220,
+      "text": "HU-23. Cambiar el perfil de una cuenta"
+    },
+    {
+      "i": 221,
+      "text": "Como administrador, quiero modificar el perfil de una cuenta para adecuar sus funciones a las responsabilidades autorizadas."
+    },
+    {
+      "i": 222,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 223,
+      "text": "Dado que selecciono una cuenta, cuando asigno un perfil permitido y guardo, entonces veo el nuevo perfil."
+    },
+    {
+      "i": 224,
+      "text": "Dado que intento asignar un perfil no autorizado, cuando confirmo, entonces el cambio no se aplica."
+    },
+    {
+      "i": 225,
+      "text": "HU-24. Cambiar el estado de una cuenta"
+    },
+    {
+      "i": 226,
+      "text": "Como administrador, quiero habilitar o deshabilitar una cuenta para controlar su acceso cuando cambie su situación."
+    },
+    {
+      "i": 227,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 228,
+      "text": "Dado que selecciono una cuenta administrable, cuando modifico su estado y confirmo, entonces el listado muestra el estado actualizado."
+    },
+    {
+      "i": 229,
+      "text": "Dado que la acción no está permitida para esa cuenta, cuando intento guardarla, entonces se informa que no puede realizarse."
+    },
+    {
+      "i": 230,
+      "text": "HU-25. Consultar registros de actividad"
+    },
+    {
+      "i": 231,
+      "text": "Como usuario autorizado de auditoría, quiero consultar movimientos de las solicitudes para revisar qué acciones fueron realizadas y cuándo."
+    },
+    {
+      "i": 232,
+      "text": "Criterios de aceptación:"
+    },
+    {
+      "i": 233,
+      "text": "Dado que hay registros accesibles a mi perfil, cuando abro la consulta, entonces veo la fecha, acción y persona que la realizó."
+    },
+    {
+      "i": 234,
+      "text": "Dado que aplico un rango de fechas, cuando consulto los registros, entonces veo únicamente los movimientos coincidentes en el periodo."
+    },
+    {
+      "i": 235,
+      "text": ""
+    }
+  ],
+  "Semana 1 y 2.docx": [
+    {
+      "i": 0,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICAPROYECTOSEMANA 1 y 2TRABAJO RECEPCIONALHEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEIPRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGELMATRÍCULAS23021478DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWAREDOCENTEDR. GOMEZ ROMERO RAMONREGIÓNXALAPA, VERACRUZ10 AL 21 DE AGOSTO DE 2026UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICAPROYECTOSEMANA 1 y 2TRABAJO RECEPCIONALHEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEIPRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGELMATRÍCULAS23021478DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWAREDOCENTEDR. GOMEZ ROMERO RAMONREGIÓNXALAPA, VERACRUZ10 AL 21 DE AGOSTO DE 2026"
+    },
+    {
+      "i": 1,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICA"
+    },
+    {
+      "i": 2,
+      "text": ""
+    },
+    {
+      "i": 3,
+      "text": "PROYECTOSEMANA 1 y 2"
+    },
+    {
+      "i": 4,
+      "text": ""
+    },
+    {
+      "i": 5,
+      "text": "TRABAJO RECEPCIONAL"
+    },
+    {
+      "i": 6,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI"
+    },
+    {
+      "i": 7,
+      "text": ""
+    },
+    {
+      "i": 8,
+      "text": "PRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGEL"
+    },
+    {
+      "i": 9,
+      "text": ""
+    },
+    {
+      "i": 10,
+      "text": "MATRÍCULAS23021478"
+    },
+    {
+      "i": 11,
+      "text": ""
+    },
+    {
+      "i": 12,
+      "text": "DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZ"
+    },
+    {
+      "i": 13,
+      "text": ""
+    },
+    {
+      "i": 14,
+      "text": "ASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWARE"
+    },
+    {
+      "i": 15,
+      "text": ""
+    },
+    {
+      "i": 16,
+      "text": "DOCENTEDR. GOMEZ ROMERO RAMON"
+    },
+    {
+      "i": 17,
+      "text": ""
+    },
+    {
+      "i": 18,
+      "text": "REGIÓNXALAPA, VERACRUZ"
+    },
+    {
+      "i": 19,
+      "text": ""
+    },
+    {
+      "i": 20,
+      "text": "10 AL 21 DE AGOSTO DE 2026"
+    },
+    {
+      "i": 21,
+      "text": ""
+    },
+    {
+      "i": 22,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICA"
+    },
+    {
+      "i": 23,
+      "text": ""
+    },
+    {
+      "i": 24,
+      "text": "PROYECTOSEMANA 1 y 2"
+    },
+    {
+      "i": 25,
+      "text": ""
+    },
+    {
+      "i": 26,
+      "text": "TRABAJO RECEPCIONAL"
+    },
+    {
+      "i": 27,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI"
+    },
+    {
+      "i": 28,
+      "text": ""
+    },
+    {
+      "i": 29,
+      "text": "PRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGEL"
+    },
+    {
+      "i": 30,
+      "text": ""
+    },
+    {
+      "i": 31,
+      "text": "MATRÍCULAS23021478"
+    },
+    {
+      "i": 32,
+      "text": ""
+    },
+    {
+      "i": 33,
+      "text": "DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZ"
+    },
+    {
+      "i": 34,
+      "text": ""
+    },
+    {
+      "i": 35,
+      "text": "ASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWARE"
+    },
+    {
+      "i": 36,
+      "text": ""
+    },
+    {
+      "i": 37,
+      "text": "DOCENTEDR. GOMEZ ROMERO RAMON"
+    },
+    {
+      "i": 38,
+      "text": ""
+    },
+    {
+      "i": 39,
+      "text": "REGIÓNXALAPA, VERACRUZ"
+    },
+    {
+      "i": 40,
+      "text": ""
+    },
+    {
+      "i": 41,
+      "text": "10 AL 21 DE AGOSTO DE 2026"
+    },
+    {
+      "i": 42,
+      "text": ""
+    },
+    {
+      "i": 43,
+      "text": ""
+    },
+    {
+      "i": 44,
+      "text": "Contenido"
+    },
+    {
+      "i": 45,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI1"
+    },
+    {
+      "i": 46,
+      "text": "1. Objetivo de la Semana3"
+    },
+    {
+      "i": 47,
+      "text": "2. Desarrollo y Actividades Realizadas3"
+    },
+    {
+      "i": 48,
+      "text": "3. Resultados y Hallazgos Principales4"
+    },
+    {
+      "i": 49,
+      "text": "ANEXOS5"
+    },
+    {
+      "i": 50,
+      "text": ""
+    },
+    {
+      "i": 51,
+      "text": "1. Objetivo de la Semana"
+    },
+    {
+      "i": 52,
+      "text": "Revisar el trabajo recepcional previo y el código fuente del prototipo desarrollado por Natalia Cancino Vega (diciembre 2025), con el propósito de identificar brechas técnicas, metodológicas y de seguridad, obteniendo los requerimientos para un sistema hacia una arquitectura robusta."
+    },
+    {
+      "i": 53,
+      "text": "2. Desarrollo y Actividades Realizadas"
+    },
+    {
+      "i": 54,
+      "text": "Durante este periodo de dos semanas se llevaron a cabo las siguientes acciones:"
+    },
+    {
+      "i": 55,
+      "text": "Revisión de la Especificación de Requisitos de Software (ERS): Se revisaron los 42 requerimientos funcionales y los 18 casos de uso descritos en el trabajo anterior, seleccionando aquellos aplicables al flujo de trámites actual bajo criterios de ciberseguridad. (Ver Tabla 1)"
+    },
+    {
+      "i": 56,
+      "text": "Auditoría de persistencia y almacenamiento en cliente: Se analizó el diseño anterior basado en React, constatando que la persistencia dependía exclusivamente del almacenamiento local del navegador (localStorage), careciendo de transaccionalidad, integridad y aislamiento de datos. "
+    },
+    {
+      "i": 57,
+      "text": "Detección de vulnerabilidades de arquitectura: Se documentó la ausencia total de una capa de Backend, de una base de datos relacional y de controles de autenticación centralizados en servidor, lo que exponía el prototipo a riesgos críticos como la manipulación directa del estado en cliente y la falta de trazabilidad."
+    },
+    {
+      "i": 58,
+      "text": "Preparación del Entorno de Trabajo: Se estableció la estructura base del repositorio bajo una arquitectura limpia en capas, separando controladores, modelos de persistencia y vistas. (Ver Tabla 2)"
+    },
+    {
+      "i": 59,
+      "text": "Consolidación de la Matriz de Brechas (Gap Analysis): Se clasificaron los riesgos derivados de la manipulación de datos y la ausencia de validaciones en servidor. Asimismo, se estructuraron las bases conceptuales para migrar los registros simulados hacia un esquema normalizado en MySQL. (Ver Tabla 3) "
+    },
+    {
+      "i": 60,
+      "text": ""
+    },
+    {
+      "i": 61,
+      "text": "3. Resultados y Hallazgos Principales"
+    },
+    {
+      "i": 62,
+      "text": "Cierre del Diagnóstico Base: Se determinó que el prototipo anterior cumplió su cometido en la fase exploratoria de usabilidad (alcanzando una puntuación SUS de 86.5), pero carece de los cimientos técnicos indispensables para operar como un sistema de trámites oficial y seguro en la Facultad de Estadística e Informática (FEI). "
+    },
+    {
+      "i": 63,
+      "text": "Definición de Criterios de Seguridad Iniciales: Se establecieron los lineamientos normativos preliminares basados en el catálogo OWASP Top 10 y la norma ISO/IEC 27001 que regirán el diseño de la base de datos y la lógica de controladores en PHP. "
+    },
+    {
+      "i": 64,
+      "text": ""
+    },
+    {
+      "i": 65,
+      "text": ""
+    },
+    {
+      "i": 66,
+      "text": ""
+    },
+    {
+      "i": 67,
+      "text": "ANEXOS"
+    },
+    {
+      "i": 68,
+      "text": "Caso de uso"
+    },
+    {
+      "i": 69,
+      "text": "Descripción"
+    },
+    {
+      "i": 70,
+      "text": "Gestión y Consulta de Trámites Escolares"
+    },
+    {
+      "i": 71,
+      "text": "Corresponde al CU 06 (Consultar Trámites Escolares), donde el estudiante explora las opciones disponibles mediante tarjetas, filtros y buscadores."
+    },
+    {
+      "i": 72,
+      "text": "Solicitud de Trámites"
+    },
+    {
+      "i": 73,
+      "text": "Corresponde al CU 07 (Solicitar Trámites Escolares), que abarca la interacción con formularios dinámicos, la validación de campos obligatorios y la carga de archivos."
+    },
+    {
+      "i": 74,
+      "text": "Seguimiento de Estatus en Tiempo Real"
+    },
+    {
+      "i": 75,
+      "text": "Corresponde al CU 08 (Consultar Solicitudes) y CU 09 (Actualizar Estatus), implementando la línea de tiempo con los estados definidos en el proyecto (solicitado, revisión, autorizado, realizado, entregado)."
+    },
+    {
+      "i": 76,
+      "text": "Navegación e Interfaz General"
+    },
+    {
+      "i": 77,
+      "text": "Responde a los requerimientos de usabilidad y patrones de diseño centrados en el usuario (DCU) descritos en el Capítulo II y III, garantizando la orientación espacial del usuario mediante la barra lateral y los menús expandibles."
+    },
+    {
+      "i": 78,
+      "text": "Tabla 1. Casos de Uso"
+    },
+    {
+      "i": 79,
+      "text": ""
+    },
+    {
+      "i": 80,
+      "text": "Ubicación"
+    },
+    {
+      "i": 81,
+      "text": "Descripción"
+    },
+    {
+      "i": 82,
+      "text": "app/controllers"
+    },
+    {
+      "i": 83,
+      "text": "Agrupa la lógica de negocio para gestionar las peticiones de los trámites y coordinar las acciones entre la interfaz y la base de datos."
+    },
+    {
+      "i": 84,
+      "text": "app/models"
+    },
+    {
+      "i": 85,
+      "text": "Contiene las clases de persistencia encargadas de conectar con MySQL, ejecutar consultas seguras y realizar transacciones atómicas para los registros académicos"
+    },
+    {
+      "i": 86,
+      "text": "app/views"
+    },
+    {
+      "i": 87,
+      "text": "Maneja la interfaz de usuario con componentes adaptados y controles de validación visual."
+    },
+    {
+      "i": 88,
+      "text": "config"
+    },
+    {
+      "i": 89,
+      "text": "Centraliza los parámetros de configuración para la conexión a la base de datos MySQL y el enrutamiento general del sistema."
+    },
+    {
+      "i": 90,
+      "text": "storage/secure_uploads"
+    },
+    {
+      "i": 91,
+      "text": "Aisla y protege el almacenamiento de los comprobantes en formato PDF, evita accesos no autorizados a documentos oficiales y sensibles."
+    },
+    {
+      "i": 92,
+      "text": "public"
+    },
+    {
+      "i": 93,
+      "text": "Funciona como el directorio raíz, almacenando archivos de entrada principal y los recursos estáticos."
+    },
+    {
+      "i": 94,
+      "text": "tests"
+    },
+    {
+      "i": 95,
+      "text": "Permite mantener la calidad del software mediante pruebas automatizadas y la validación de requerimientos de seguridad."
+    },
+    {
+      "i": 96,
+      "text": "Tabla 2. Estructura Base"
+    },
+    {
+      "i": 97,
+      "text": ""
+    },
+    {
+      "i": 98,
+      "text": "Componente / Módulo"
+    },
+    {
+      "i": 99,
+      "text": "Estado en Prototipo Previo (Cancino, 2025)"
+    },
+    {
+      "i": 100,
+      "text": "Brecha / Limitación Detectada"
+    },
+    {
+      "i": 101,
+      "text": "Requerimiento"
+    },
+    {
+      "i": 102,
+      "text": "Manejo de Información"
+    },
+    {
+      "i": 103,
+      "text": "Simulación de datos almacenada en el localStorage del navegador."
+    },
+    {
+      "i": 104,
+      "text": "Vulnerable a manipulación de estado."
+    },
+    {
+      "i": 105,
+      "text": "Implementación de persistencia sólida mediante transacciones ACID en MySQL."
+    },
+    {
+      "i": 106,
+      "text": "Seguridad y Accesos"
+    },
+    {
+      "i": 107,
+      "text": "Gestión de rutas controlada enteramente desde el entorno de React."
+    },
+    {
+      "i": 108,
+      "text": "Posibilidad de saltarse restricciones de navegación y vulnerar privilegios de usuario."
+    },
+    {
+      "i": 109,
+      "text": "Aplicación estricta de un Middleware RBAC (Control de Acceso Basado en Roles) en el backend."
+    },
+    {
+      "i": 110,
+      "text": "Manejo de Archivos"
+    },
+    {
+      "i": 111,
+      "text": "Módulos ausentes o limitados a rutas estáticas de prueba."
+    },
+    {
+      "i": 112,
+      "text": "Peligro de cargas maliciosas y carencia de filtros formales para los documentos."
+    },
+    {
+      "i": 113,
+      "text": "Zona de almacenamiento protegida con validación obligatoria de formatos PDF y control de integridad."
+    },
+    {
+      "i": 114,
+      "text": "Auditoría y Seguimiento"
+    },
+    {
+      "i": 115,
+      "text": "Funcionalidad no contemplada."
+    },
+    {
+      "i": 116,
+      "text": "Cero visibilidad para rastrear modificaciones, tiempos o acciones del personal administrativo."
+    },
+    {
+      "i": 117,
+      "text": "Generación automática de bitácoras e historiales transaccionales por cada solicitud realizada."
+    },
+    {
+      "i": 118,
+      "text": "Tabla 3. Requerimientos Funcionales y de Seguridad"
+    }
+  ],
+  "Semana 12.docx": [
+    {
+      "i": 0,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICAPROYECTOSEMANA 12TRABAJO RECEPCIONALHEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEIPRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGELMATRÍCULAS23021478DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWAREDOCENTEDR. GOMEZ ROMERO RAMONREGIÓNXALAPA, VERACRUZ26 AL 30 DE OCTUBRE DE 2026UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICAPROYECTOSEMANA 12TRABAJO RECEPCIONALHEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEIPRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGELMATRÍCULAS23021478DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWAREDOCENTEDR. GOMEZ ROMERO RAMONREGIÓNXALAPA, VERACRUZ26 AL 30 DE OCTUBRE DE 2026"
+    },
+    {
+      "i": 1,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICA"
+    },
+    {
+      "i": 2,
+      "text": ""
+    },
+    {
+      "i": 3,
+      "text": "PROYECTOSEMANA 12"
+    },
+    {
+      "i": 4,
+      "text": ""
+    },
+    {
+      "i": 5,
+      "text": "TRABAJO RECEPCIONAL"
+    },
+    {
+      "i": 6,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI"
+    },
+    {
+      "i": 7,
+      "text": ""
+    },
+    {
+      "i": 8,
+      "text": "PRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGEL"
+    },
+    {
+      "i": 9,
+      "text": ""
+    },
+    {
+      "i": 10,
+      "text": "MATRÍCULAS23021478"
+    },
+    {
+      "i": 11,
+      "text": ""
+    },
+    {
+      "i": 12,
+      "text": "DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZ"
+    },
+    {
+      "i": 13,
+      "text": ""
+    },
+    {
+      "i": 14,
+      "text": "ASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWARE"
+    },
+    {
+      "i": 15,
+      "text": ""
+    },
+    {
+      "i": 16,
+      "text": "DOCENTEDR. GOMEZ ROMERO RAMON"
+    },
+    {
+      "i": 17,
+      "text": ""
+    },
+    {
+      "i": 18,
+      "text": "REGIÓNXALAPA, VERACRUZ"
+    },
+    {
+      "i": 19,
+      "text": ""
+    },
+    {
+      "i": 20,
+      "text": "26 AL 30 DE OCTUBRE DE 2026"
+    },
+    {
+      "i": 21,
+      "text": ""
+    },
+    {
+      "i": 22,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICA"
+    },
+    {
+      "i": 23,
+      "text": ""
+    },
+    {
+      "i": 24,
+      "text": "PROYECTOSEMANA 12"
+    },
+    {
+      "i": 25,
+      "text": ""
+    },
+    {
+      "i": 26,
+      "text": "TRABAJO RECEPCIONAL"
+    },
+    {
+      "i": 27,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI"
+    },
+    {
+      "i": 28,
+      "text": ""
+    },
+    {
+      "i": 29,
+      "text": "PRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGEL"
+    },
+    {
+      "i": 30,
+      "text": ""
+    },
+    {
+      "i": 31,
+      "text": "MATRÍCULAS23021478"
+    },
+    {
+      "i": 32,
+      "text": ""
+    },
+    {
+      "i": 33,
+      "text": "DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZ"
+    },
+    {
+      "i": 34,
+      "text": ""
+    },
+    {
+      "i": 35,
+      "text": "ASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWARE"
+    },
+    {
+      "i": 36,
+      "text": ""
+    },
+    {
+      "i": 37,
+      "text": "DOCENTEDR. GOMEZ ROMERO RAMON"
+    },
+    {
+      "i": 38,
+      "text": ""
+    },
+    {
+      "i": 39,
+      "text": "REGIÓNXALAPA, VERACRUZ"
+    },
+    {
+      "i": 40,
+      "text": ""
+    },
+    {
+      "i": 41,
+      "text": "26 AL 30 DE OCTUBRE DE 2026"
+    },
+    {
+      "i": 42,
+      "text": ""
+    },
+    {
+      "i": 43,
+      "text": ""
+    },
+    {
+      "i": 44,
+      "text": "Contenido"
+    },
+    {
+      "i": 45,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI1"
+    },
+    {
+      "i": 46,
+      "text": "1. Objetivo de la Semana3"
+    },
+    {
+      "i": 47,
+      "text": "2. Desarrollo y Actividades Realizadas3"
+    },
+    {
+      "i": 48,
+      "text": "3. Resultados y Hallazgos Principales4"
+    },
+    {
+      "i": 49,
+      "text": "Anexo5"
+    },
+    {
+      "i": 50,
+      "text": "Estructura de Tablas Principales5"
+    },
+    {
+      "i": 51,
+      "text": "Tabla: usuarios5"
+    },
+    {
+      "i": 52,
+      "text": "Tabla: tramites5"
+    },
+    {
+      "i": 53,
+      "text": "Tabla: detalle_traspasos (Específica para Traspaso de Asignaturas)5"
+    },
+    {
+      "i": 54,
+      "text": "Tabla: bitacora_transaccional (Trazabilidad y Auditoría ACID)6"
+    },
+    {
+      "i": 55,
+      "text": ""
+    },
+    {
+      "i": 56,
+      "text": "1. Objetivo de la Semana"
+    },
+    {
+      "i": 57,
+      "text": "Diseñar, configurar e implementar la arquitectura en PHP orientada a objetos, integrando la capa de persistencia segura mediante PDO (PHP Data Objects) y un Middleware de Control de Acceso Basado en Roles (RBAC) en la capa de controladores, para asegurar el aislamiento de privilegios y la correcta gestión de las peticiones en la plataforma HEPHYS."
+    },
+    {
+      "i": 58,
+      "text": "2. Desarrollo y Actividades Realizadas"
+    },
+    {
+      "i": 59,
+      "text": "Durante este periodo de dos semanas se llevaron a cabo las siguientes acciones:"
+    },
+    {
+      "i": 60,
+      "text": "Estructuración Modular por Capas: Se consolidó la separación de responsabilidades dentro del repositorio, distribuyendo los componentes entre la configuración de base de datos (config/), los modelos de persistencia (app/models/) y los controladores de lógica de negocio (app/controllers/). "
+    },
+    {
+      "i": 61,
+      "text": "Implementación de la Capa de Persistencia con PDO: Se desarrolló la conexión centralizada hacia MySQL utilizando sentencias preparadas (Prepared Statements) para prevenir ataques de inyección SQL y garantizar un manejo robusto de excepciones."
+    },
+    {
+      "i": 62,
+      "text": "Diseño e Integración del Middleware RBAC: Se programó una capa de intermediación (Middleware) en los controladores encargada de interceptar cada petición HTTP, verificar la sesión activa del usuario y validar si su rol asignado (estudiante, secretario, coordinador, administrador) cuenta con los permisos necesarios para acceder al recurso solicitado."
+    },
+    {
+      "i": 63,
+      "text": "3. Resultados y Hallazgos Principales"
+    },
+    {
+      "i": 64,
+      "text": "Superación del Modelo Previo: Se eliminó la dependencia de la gestión de rutas y estado en el cliente (React), trasladando la seguridad crítica al servidor para evitar escalamientos de privilegios."
+    },
+    {
+      "i": 65,
+      "text": "Centralización del Control de Seguridad: Se estandarizó la validación de credenciales, asegurando que cualquier intento de acceso anómalo o manipulación de rutas sea interceptado antes de ejecutar operaciones sobre la base de datos."
+    },
+    {
+      "i": 66,
+      "text": "Anexo"
+    },
+    {
+      "i": 67,
+      "text": "Estructura de Tablas Principales"
+    },
+    {
+      "i": 68,
+      "text": "Tabla: usuarios"
+    },
+    {
+      "i": 69,
+      "text": "Almacena la información institucional de los actores del sistema (estudiantes, secretarios y coordinadores), vinculada a sus roles para el control de acceso."
+    },
+    {
+      "i": 70,
+      "text": "id_usuario (INT, PK, Auto_Increment)"
+    },
+    {
+      "i": 71,
+      "text": "matricula_o_nomina (VARCHAR(20), UNIQUE)"
+    },
+    {
+      "i": 72,
+      "text": "nombre (VARCHAR(100))"
+    },
+    {
+      "i": 73,
+      "text": "correo (VARCHAR(100))"
+    },
+    {
+      "i": 74,
+      "text": "rol (ENUM('estudiante', 'secretario', 'coordinador'))"
+    },
+    {
+      "i": 75,
+      "text": "Tabla: tramites"
+    },
+    {
+      "i": 76,
+      "text": "Representa la solicitud general creada por el estudiante (núcleo del flujo operativo)."
+    },
+    {
+      "i": 77,
+      "text": "id_tramite (INT, PK, Auto_Increment)"
+    },
+    {
+      "i": 78,
+      "text": "id_usuario (INT, FK -> usuarios.id_usuario)"
+    },
+    {
+      "i": 79,
+      "text": "tipo_tramite (ENUM('ingles', 'traspaso', 'constancia', 'justificante'))"
+    },
+    {
+      "i": 80,
+      "text": "estatus (ENUM('Solicitado', 'En Revisión', 'Dictaminado', 'Autorizado', 'Rechazado'))"
+    },
+    {
+      "i": 81,
+      "text": "folio (VARCHAR(50), UNIQUE)"
+    },
+    {
+      "i": 82,
+      "text": "archivo_comprobante (VARCHAR(255))"
+    },
+    {
+      "i": 83,
+      "text": "fecha_creacion (TIMESTAMP, DEFAULT CURRENT_TIMESTAMP)"
+    },
+    {
+      "i": 84,
+      "text": "fecha_actualizacion (TIMESTAMP, ON UPDATE CURRENT_TIMESTAMP)"
+    },
+    {
+      "i": 85,
+      "text": "Tabla: detalle_traspasos (Específica para Traspaso de Asignaturas)"
+    },
+    {
+      "i": 86,
+      "text": "Almacena de forma normalizada el desglose de materias de origen y su propuesta de equivalencia en la retícula de la FEI."
+    },
+    {
+      "i": 87,
+      "text": "id_detalle (INT, PK, Auto_Increment)"
+    },
+    {
+      "i": 88,
+      "text": "id_tramite (INT, FK -> tramites.id_tramite, ON DELETE CASCADE)"
+    },
+    {
+      "i": 89,
+      "text": "materia_origen (VARCHAR(150))"
+    },
+    {
+      "i": 90,
+      "text": "institucion_origen (VARCHAR(150))"
+    },
+    {
+      "i": 91,
+      "text": "calificacion_origen (DECIMAL(5,2))"
+    },
+    {
+      "i": 92,
+      "text": "materia_equivalente_fei (VARCHAR(150))"
+    },
+    {
+      "i": 93,
+      "text": "creditos (INT)"
+    },
+    {
+      "i": 94,
+      "text": "Tabla: bitacora_transaccional (Trazabilidad y Auditoría ACID)"
+    },
+    {
+      "i": 95,
+      "text": "Registra cada cambio de estatus y acción administrativa para cumplir con la trazabilidad institucional."
+    },
+    {
+      "i": 96,
+      "text": "id_bitacora (INT, PK, Auto_Increment)"
+    },
+    {
+      "i": 97,
+      "text": "id_tramite (INT, FK -> tramites.id_tramite)"
+    },
+    {
+      "i": 98,
+      "text": "id_usuario_responsable (INT, FK -> usuarios.id_usuario)"
+    },
+    {
+      "i": 99,
+      "text": "estatus_anterior (VARCHAR(50))"
+    },
+    {
+      "i": 100,
+      "text": "estatus_nuevo (VARCHAR(50))"
+    },
+    {
+      "i": 101,
+      "text": "comentarios (TEXT)"
+    },
+    {
+      "i": 102,
+      "text": "fecha_movimiento (TIMESTAMP, DEFAULT CURRENT_TIMESTAMP)"
+    }
+  ],
+  "Semana 3 y 4.docx": [
+    {
+      "i": 0,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICAPROYECTOSEMANA 3 y 4TRABAJO RECEPCIONALHEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEIPRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGELMATRÍCULAS23021478DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWAREDOCENTEDR. GOMEZ ROMERO RAMONREGIÓNXALAPA, VERACRUZ24 DE AGOSTO AL 4 DE SEPTIEMBREDE 2026UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICAPROYECTOSEMANA 3 y 4TRABAJO RECEPCIONALHEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEIPRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGELMATRÍCULAS23021478DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWAREDOCENTEDR. GOMEZ ROMERO RAMONREGIÓNXALAPA, VERACRUZ24 DE AGOSTO AL 4 DE SEPTIEMBREDE 2026"
+    },
+    {
+      "i": 1,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICA"
+    },
+    {
+      "i": 2,
+      "text": ""
+    },
+    {
+      "i": 3,
+      "text": "PROYECTOSEMANA 3 y 4"
+    },
+    {
+      "i": 4,
+      "text": ""
+    },
+    {
+      "i": 5,
+      "text": "TRABAJO RECEPCIONAL"
+    },
+    {
+      "i": 6,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI"
+    },
+    {
+      "i": 7,
+      "text": ""
+    },
+    {
+      "i": 8,
+      "text": "PRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGEL"
+    },
+    {
+      "i": 9,
+      "text": ""
+    },
+    {
+      "i": 10,
+      "text": "MATRÍCULAS23021478"
+    },
+    {
+      "i": 11,
+      "text": ""
+    },
+    {
+      "i": 12,
+      "text": "DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZ"
+    },
+    {
+      "i": 13,
+      "text": ""
+    },
+    {
+      "i": 14,
+      "text": "ASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWARE"
+    },
+    {
+      "i": 15,
+      "text": ""
+    },
+    {
+      "i": 16,
+      "text": "DOCENTEDR. GOMEZ ROMERO RAMON"
+    },
+    {
+      "i": 17,
+      "text": ""
+    },
+    {
+      "i": 18,
+      "text": "REGIÓNXALAPA, VERACRUZ"
+    },
+    {
+      "i": 19,
+      "text": ""
+    },
+    {
+      "i": 20,
+      "text": "24 DE AGOSTO AL 4 DE SEPTIEMBRE"
+    },
+    {
+      "i": 21,
+      "text": "DE 2026"
+    },
+    {
+      "i": 22,
+      "text": ""
+    },
+    {
+      "i": 23,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICA"
+    },
+    {
+      "i": 24,
+      "text": ""
+    },
+    {
+      "i": 25,
+      "text": "PROYECTOSEMANA 3 y 4"
+    },
+    {
+      "i": 26,
+      "text": ""
+    },
+    {
+      "i": 27,
+      "text": "TRABAJO RECEPCIONAL"
+    },
+    {
+      "i": 28,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI"
+    },
+    {
+      "i": 29,
+      "text": ""
+    },
+    {
+      "i": 30,
+      "text": "PRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGEL"
+    },
+    {
+      "i": 31,
+      "text": ""
+    },
+    {
+      "i": 32,
+      "text": "MATRÍCULAS23021478"
+    },
+    {
+      "i": 33,
+      "text": ""
+    },
+    {
+      "i": 34,
+      "text": "DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZ"
+    },
+    {
+      "i": 35,
+      "text": ""
+    },
+    {
+      "i": 36,
+      "text": "ASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWARE"
+    },
+    {
+      "i": 37,
+      "text": ""
+    },
+    {
+      "i": 38,
+      "text": "DOCENTEDR. GOMEZ ROMERO RAMON"
+    },
+    {
+      "i": 39,
+      "text": ""
+    },
+    {
+      "i": 40,
+      "text": "REGIÓNXALAPA, VERACRUZ"
+    },
+    {
+      "i": 41,
+      "text": ""
+    },
+    {
+      "i": 42,
+      "text": "24 DE AGOSTO AL 4 DE SEPTIEMBRE"
+    },
+    {
+      "i": 43,
+      "text": "DE 2026"
+    },
+    {
+      "i": 44,
+      "text": ""
+    },
+    {
+      "i": 45,
+      "text": ""
+    },
+    {
+      "i": 46,
+      "text": "Contenido"
+    },
+    {
+      "i": 47,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI1"
+    },
+    {
+      "i": 48,
+      "text": "1. Objetivo de la Semana3"
+    },
+    {
+      "i": 49,
+      "text": "2. Desarrollo y Actividades Realizadas3"
+    },
+    {
+      "i": 50,
+      "text": "3. Resultados y Hallazgos Principales4"
+    },
+    {
+      "i": 51,
+      "text": "Anexo5"
+    },
+    {
+      "i": 52,
+      "text": "Mapeo de Flujo5"
+    },
+    {
+      "i": 53,
+      "text": "Paso 1: Autenticación y Control de Acceso5"
+    },
+    {
+      "i": 54,
+      "text": "Paso 2: Selección y Solicitud del Trámite en la Interfaz5"
+    },
+    {
+      "i": 55,
+      "text": "Paso 3: Carga Documental o Registro de Equivalencias5"
+    },
+    {
+      "i": 56,
+      "text": "Paso 4: Almacenamiento Seguro y Persistencia Transaccional5"
+    },
+    {
+      "i": 57,
+      "text": "Paso 5: Revisión y Validación por Secretaría Académica5"
+    },
+    {
+      "i": 58,
+      "text": "Paso 6: Validación Final y Autorización por Coordinación5"
+    },
+    {
+      "i": 59,
+      "text": "Paso 7: Emisión de Comprobante y Cierre del Trámite5"
+    },
+    {
+      "i": 60,
+      "text": ""
+    },
+    {
+      "i": 61,
+      "text": "1. Objetivo de la Semana"
+    },
+    {
+      "i": 62,
+      "text": "Diseñar y modelar los flujos de trabajo de los trámites correspondientes a la Acreditación de Inglés y el Traspaso de Asignaturas Aprobadas, estructurando las bases funcionales y de seguridad que darán soporte a la especificación de requerimientos de la plataforma en PHP y MySQL."
+    },
+    {
+      "i": 63,
+      "text": "2. Desarrollo y Actividades Realizadas"
+    },
+    {
+      "i": 64,
+      "text": "Durante este periodo de dos semanas se llevaron a cabo las siguientes acciones:"
+    },
+    {
+      "i": 65,
+      "text": "Mapeo de Flujos Operativos para Acreditación de Inglés: Se estructuró el diagrama de proceso para la validación de constancias externas y certificaciones (tales como EXAVER o CIX). Se definieron los puntos críticos de control donde el estudiante adjunta su comprobante digital y el secretario operador realiza el cotejo con las tablas de equivalencia institucional. "
+    },
+    {
+      "i": 66,
+      "text": "Mapeo de Flujos Operativos para Traspaso de Asignaturas: Se modeló el procedimiento de transferencia y equivalencia crediticia para materias cursadas en otros programas educativos o instituciones. Se establecieron las transiciones de estatus para la revisión del kardex de origen y el dictamen colegiado por parte de la coordinación académica."
+    },
+    {
+      "i": 67,
+      "text": ""
+    },
+    {
+      "i": 68,
+      "text": "3. Resultados y Hallazgos Principales"
+    },
+    {
+      "i": 69,
+      "text": "Estandarización de Procesos Académicos: Se eliminaron las ambigüedades operativas en los nuevos módulos, logrando documentar de forma precisa los estados que adoptará cada solicitud (Solicitado, En Revisión, Dictaminado, Autorizado o Rechazado)."
+    },
+    {
+      "i": 70,
+      "text": "Definición de Dependencias Documentales: Se determinaron los formatos y restricciones físicas y lógicas de los archivos que los usuarios deberán cargar en el sistema (como la restricción estricta de documentos PDF para comprobantes de inglés), sentando las bases técnicas para el desarrollo del almacenamiento seguro."
+    },
+    {
+      "i": 71,
+      "text": ""
+    },
+    {
+      "i": 72,
+      "text": "Anexo"
+    },
+    {
+      "i": 73,
+      "text": "Mapeo de Flujo"
+    },
+    {
+      "i": 74,
+      "text": "Paso 1: Autenticación y Control de Acceso"
+    },
+    {
+      "i": 75,
+      "text": "Descripción: El usuario accede a la plataforma e introduce sus credenciales institucionales."
+    },
+    {
+      "i": 76,
+      "text": "Paso 2: Selección y Solicitud del Trámite en la Interfaz"
+    },
+    {
+      "i": 77,
+      "text": "Descripción: El estudiante selecciona en su panel principal el tipo de trámite requerido: Acreditación de Inglés o Traspaso de Asignaturas."
+    },
+    {
+      "i": 78,
+      "text": "Paso 3: Carga Documental o Registro de Equivalencias"
+    },
+    {
+      "i": 79,
+      "text": "Para Inglés: El alumno adjunta su constancia o certificación oficial en formato PDF y rechaza cualquier formato no autorizado."
+    },
+    {
+      "i": 80,
+      "text": "Para Traspaso: El alumno ingresa el desglose de materias de origen y su equivalencia en la retícula de la FEI."
+    },
+    {
+      "i": 81,
+      "text": "Paso 4: Almacenamiento Seguro y Persistencia Transaccional"
+    },
+    {
+      "i": 82,
+      "text": "Para Inglés: El archivo es renombrado automáticamente con un identificador, se almacena y se genera su huella digital."
+    },
+    {
+      "i": 83,
+      "text": "Para Traspaso: Se ejecuta una transacción para asegurar que la inserción simultánea del trámite y su detalle de materias se realice correctamente."
+    },
+    {
+      "i": 84,
+      "text": "Paso 5: Revisión y Validación por Secretaría Académica"
+    },
+    {
+      "i": 85,
+      "text": "Descripción: El secretario o gestor escolar accede a su panel protegido para revisar las solicitudes pendientes."
+    },
+    {
+      "i": 86,
+      "text": "Paso 6: Validación Final y Autorización por Coordinación"
+    },
+    {
+      "i": 87,
+      "text": "Descripción: El coordinador académico evalúa el expediente validado por secretaría y emite la resolución definitiva (Aprobado o Rechazado)."
+    },
+    {
+      "i": 88,
+      "text": "Paso 7: Emisión de Comprobante y Cierre del Trámite"
+    },
+    {
+      "i": 89,
+      "text": "Descripción: Una vez autorizado el trámite, el sistema actualiza el estatus a AUTORIZADO y habilita la descarga de la constancia u oficio digital firmado para el estudiante, concluyendo el ciclo operativo."
+    },
+    {
+      "i": 90,
+      "text": ""
+    },
+    {
+      "i": 91,
+      "text": "Tiempos estimados de respuesta"
+    },
+    {
+      "i": 92,
+      "text": "Trámite"
+    },
+    {
+      "i": 93,
+      "text": "Fase de Revisión"
+    },
+    {
+      "i": 94,
+      "text": "Fase de Dictamen"
+    },
+    {
+      "i": 95,
+      "text": "Tiempo Total Estimado"
+    },
+    {
+      "i": 96,
+      "text": "Acreditación de Inglés"
+    },
+    {
+      "i": 97,
+      "text": "1 a 2 días hábiles"
+    },
+    {
+      "i": 98,
+      "text": "1 a 2 días hábiles"
+    },
+    {
+      "i": 99,
+      "text": "2 a 4 días hábiles"
+    },
+    {
+      "i": 100,
+      "text": "Traspaso de Asignaturas"
+    },
+    {
+      "i": 101,
+      "text": "2 a 3 días hábiles"
+    },
+    {
+      "i": 102,
+      "text": "3 a 5 días hábiles"
+    },
+    {
+      "i": 103,
+      "text": "5 a 8 días hábiles"
+    },
+    {
+      "i": 104,
+      "text": ""
+    },
+    {
+      "i": 105,
+      "text": "Causas principales de rechazo por trámite"
+    },
+    {
+      "i": 106,
+      "text": "Acreditación de Inglés"
+    },
+    {
+      "i": 107,
+      "text": "Documentación ilegible/incompleta: La constancia subida presenta baja resolución, recortes o falta de firmas/sellos oficiales del centro expedidor."
+    },
+    {
+      "i": 108,
+      "text": "Vigencia expirada: La certificación o examen presentado sobrepasa el periodo de vigencia permitido por la normativa institucional."
+    },
+    {
+      "i": 109,
+      "text": "Nivel o puntaje insuficiente: El puntaje o nivel obtenido en la evaluación externa no satisface el puntaje mínimo requerido en el mapa curricular del programa educativo."
+    },
+    {
+      "i": 110,
+      "text": "Institución no acreditada: La constancia proviene de un centro de idiomas no reconocido en la tabla de equivalencias oficial de la UV."
+    },
+    {
+      "i": 111,
+      "text": "Traspaso de Asignaturas Aprobadas"
+    },
+    {
+      "i": 112,
+      "text": "Incompatibilidad de contenidos/créditos: El programa de estudios (syllabus) de la materia de origen no cubre el porcentaje mínimo de coincidencia (ej. 75%-80%) con el programa temático de la FEI."
+    },
+    {
+      "i": 113,
+      "text": "Kárdex no oficial: El historial académico adjunto carece de sello institucional, firma digital o validación de la institución de origen."
+    },
+    {
+      "i": 114,
+      "text": "Calificación mínima no alcanzada: La asignatura fue acreditada con una calificación inferior a la nota mínima requerida para procesos de equivalencia/revalidación."
+    },
+    {
+      "i": 115,
+      "text": "Duplicidad o asignaturas previas: La materia solicitada ya fue cursada o acreditada previamente en la retícula actual del estudiante."
+    }
+  ],
+  "Semana 5 y 6.docx": [
+    {
+      "i": 0,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICAPROYECTOSEMANA 5 y 6TRABAJO RECEPCIONALHEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEIPRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGELMATRÍCULAS23021478DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWAREDOCENTEDR. GOMEZ ROMERO RAMONREGIÓNXALAPA, VERACRUZ7 AL 18 DE SEPTIEMBRE DE 2026UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICAPROYECTOSEMANA 5 y 6TRABAJO RECEPCIONALHEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEIPRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGELMATRÍCULAS23021478DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWAREDOCENTEDR. GOMEZ ROMERO RAMONREGIÓNXALAPA, VERACRUZ7 AL 18 DE SEPTIEMBRE DE 2026"
+    },
+    {
+      "i": 1,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICA"
+    },
+    {
+      "i": 2,
+      "text": ""
+    },
+    {
+      "i": 3,
+      "text": "PROYECTOSEMANA 5 y 6"
+    },
+    {
+      "i": 4,
+      "text": ""
+    },
+    {
+      "i": 5,
+      "text": "TRABAJO RECEPCIONAL"
+    },
+    {
+      "i": 6,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI"
+    },
+    {
+      "i": 7,
+      "text": ""
+    },
+    {
+      "i": 8,
+      "text": "PRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGEL"
+    },
+    {
+      "i": 9,
+      "text": ""
+    },
+    {
+      "i": 10,
+      "text": "MATRÍCULAS23021478"
+    },
+    {
+      "i": 11,
+      "text": ""
+    },
+    {
+      "i": 12,
+      "text": "DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZ"
+    },
+    {
+      "i": 13,
+      "text": ""
+    },
+    {
+      "i": 14,
+      "text": "ASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWARE"
+    },
+    {
+      "i": 15,
+      "text": ""
+    },
+    {
+      "i": 16,
+      "text": "DOCENTEDR. GOMEZ ROMERO RAMON"
+    },
+    {
+      "i": 17,
+      "text": ""
+    },
+    {
+      "i": 18,
+      "text": "REGIÓNXALAPA, VERACRUZ"
+    },
+    {
+      "i": 19,
+      "text": ""
+    },
+    {
+      "i": 20,
+      "text": "7 AL 18 DE SEPTIEMBRE DE 2026"
+    },
+    {
+      "i": 21,
+      "text": ""
+    },
+    {
+      "i": 22,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICA"
+    },
+    {
+      "i": 23,
+      "text": ""
+    },
+    {
+      "i": 24,
+      "text": "PROYECTOSEMANA 5 y 6"
+    },
+    {
+      "i": 25,
+      "text": ""
+    },
+    {
+      "i": 26,
+      "text": "TRABAJO RECEPCIONAL"
+    },
+    {
+      "i": 27,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI"
+    },
+    {
+      "i": 28,
+      "text": ""
+    },
+    {
+      "i": 29,
+      "text": "PRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGEL"
+    },
+    {
+      "i": 30,
+      "text": ""
+    },
+    {
+      "i": 31,
+      "text": "MATRÍCULAS23021478"
+    },
+    {
+      "i": 32,
+      "text": ""
+    },
+    {
+      "i": 33,
+      "text": "DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZ"
+    },
+    {
+      "i": 34,
+      "text": ""
+    },
+    {
+      "i": 35,
+      "text": "ASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWARE"
+    },
+    {
+      "i": 36,
+      "text": ""
+    },
+    {
+      "i": 37,
+      "text": "DOCENTEDR. GOMEZ ROMERO RAMON"
+    },
+    {
+      "i": 38,
+      "text": ""
+    },
+    {
+      "i": 39,
+      "text": "REGIÓNXALAPA, VERACRUZ"
+    },
+    {
+      "i": 40,
+      "text": ""
+    },
+    {
+      "i": 41,
+      "text": "7 AL 18 DE SEPTIEMBRE DE 2026"
+    },
+    {
+      "i": 42,
+      "text": ""
+    },
+    {
+      "i": 43,
+      "text": ""
+    },
+    {
+      "i": 44,
+      "text": "Contenido"
+    },
+    {
+      "i": 45,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI1"
+    },
+    {
+      "i": 46,
+      "text": "1. Objetivo de la Semana3"
+    },
+    {
+      "i": 47,
+      "text": "2. Desarrollo y Actividades Realizadas3"
+    },
+    {
+      "i": 48,
+      "text": "3. Resultados y Hallazgos Principales3"
+    },
+    {
+      "i": 49,
+      "text": ""
+    },
+    {
+      "i": 50,
+      "text": "1. Objetivo de la Semana"
+    },
+    {
+      "i": 51,
+      "text": "Diseñar y documentar formalmente las Historias de Usuario (HU) y los Casos de Abusos (Abuse Stories) para los módulos estratégicos de Acreditación de Inglés y Traspaso de Asignaturas de la plataforma HEPHYS, estableciendo los criterios de aceptación funcionales y las contramedidas de seguridad basadas en OWASP Top 10 e ISO/IEC 27001 para garantizar un desarrollo robusto y protegido por diseño."
+    },
+    {
+      "i": 52,
+      "text": "2. Desarrollo y Actividades Realizadas"
+    },
+    {
+      "i": 53,
+      "text": "Durante este periodo de dos semanas se llevaron a cabo las siguientes acciones:"
+    },
+    {
+      "i": 54,
+      "text": "Historias de Usuario (HU): Se estructuraron los requerimientos desde la perspectiva de los perfiles del sistema (Estudiante y Personal Administrativo), definiendo los flujos de creación, validación y seguimiento. (Ver Historia de Usuario)"
+    },
+    {
+      "i": 55,
+      "text": "Casos de Abuso (Amenazas y Riesgos): Se identificaron los vectores de ataque más críticos asociados a la manipulación de datos, subida de archivos y control de accesos, vinculando cada escenario con su respectiva solución a implementar. (Ver Casos de Abuso)"
+    },
+    {
+      "i": 56,
+      "text": "3. Resultados y Hallazgos Principales"
+    },
+    {
+      "i": 57,
+      "text": "Alineación con el Diseño Centrado en el Usuario (DCU): Se aseguró que los flujos de interacción descritos en las historias de usuario mantengan la simplicidad y claridad evaluadas positivamente en las pruebas de usabilidad del sistema."
+    },
+    {
+      "i": 58,
+      "text": "Mitigación de Vulnerabilidades (Security by Design): Se definieron los mecanismos de defensa en la arquitectura para neutralizar los casos de abuso detectados. "
+    }
+  ],
+  "Semana 8.docx": [
+    {
+      "i": 0,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICAPROYECTOSEMANA 8TRABAJO RECEPCIONALHEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEIPRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGELMATRÍCULAS23021478DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWAREDOCENTEDR. GOMEZ ROMERO RAMONREGIÓNXALAPA, VERACRUZ24 DE SEPTIEMBRE AL 2 DE OCTUBREDE 2026UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICAPROYECTOSEMANA 8TRABAJO RECEPCIONALHEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEIPRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGELMATRÍCULAS23021478DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWAREDOCENTEDR. GOMEZ ROMERO RAMONREGIÓNXALAPA, VERACRUZ24 DE SEPTIEMBRE AL 2 DE OCTUBREDE 2026"
+    },
+    {
+      "i": 1,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICA"
+    },
+    {
+      "i": 2,
+      "text": ""
+    },
+    {
+      "i": 3,
+      "text": "PROYECTOSEMANA 8"
+    },
+    {
+      "i": 4,
+      "text": ""
+    },
+    {
+      "i": 5,
+      "text": "TRABAJO RECEPCIONAL"
+    },
+    {
+      "i": 6,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI"
+    },
+    {
+      "i": 7,
+      "text": ""
+    },
+    {
+      "i": 8,
+      "text": "PRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGEL"
+    },
+    {
+      "i": 9,
+      "text": ""
+    },
+    {
+      "i": 10,
+      "text": "MATRÍCULAS23021478"
+    },
+    {
+      "i": 11,
+      "text": ""
+    },
+    {
+      "i": 12,
+      "text": "DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZ"
+    },
+    {
+      "i": 13,
+      "text": ""
+    },
+    {
+      "i": 14,
+      "text": "ASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWARE"
+    },
+    {
+      "i": 15,
+      "text": ""
+    },
+    {
+      "i": 16,
+      "text": "DOCENTEDR. GOMEZ ROMERO RAMON"
+    },
+    {
+      "i": 17,
+      "text": ""
+    },
+    {
+      "i": 18,
+      "text": "REGIÓNXALAPA, VERACRUZ"
+    },
+    {
+      "i": 19,
+      "text": ""
+    },
+    {
+      "i": 20,
+      "text": "24 DE SEPTIEMBRE AL 2 DE OCTUBRE"
+    },
+    {
+      "i": 21,
+      "text": "DE 2026"
+    },
+    {
+      "i": 22,
+      "text": ""
+    },
+    {
+      "i": 23,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICA"
+    },
+    {
+      "i": 24,
+      "text": ""
+    },
+    {
+      "i": 25,
+      "text": "PROYECTOSEMANA 8"
+    },
+    {
+      "i": 26,
+      "text": ""
+    },
+    {
+      "i": 27,
+      "text": "TRABAJO RECEPCIONAL"
+    },
+    {
+      "i": 28,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI"
+    },
+    {
+      "i": 29,
+      "text": ""
+    },
+    {
+      "i": 30,
+      "text": "PRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGEL"
+    },
+    {
+      "i": 31,
+      "text": ""
+    },
+    {
+      "i": 32,
+      "text": "MATRÍCULAS23021478"
+    },
+    {
+      "i": 33,
+      "text": ""
+    },
+    {
+      "i": 34,
+      "text": "DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZ"
+    },
+    {
+      "i": 35,
+      "text": ""
+    },
+    {
+      "i": 36,
+      "text": "ASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWARE"
+    },
+    {
+      "i": 37,
+      "text": ""
+    },
+    {
+      "i": 38,
+      "text": "DOCENTEDR. GOMEZ ROMERO RAMON"
+    },
+    {
+      "i": 39,
+      "text": ""
+    },
+    {
+      "i": 40,
+      "text": "REGIÓNXALAPA, VERACRUZ"
+    },
+    {
+      "i": 41,
+      "text": ""
+    },
+    {
+      "i": 42,
+      "text": "24 DE SEPTIEMBRE AL 2 DE OCTUBRE"
+    },
+    {
+      "i": 43,
+      "text": "DE 2026"
+    },
+    {
+      "i": 44,
+      "text": ""
+    },
+    {
+      "i": 45,
+      "text": ""
+    },
+    {
+      "i": 46,
+      "text": "Contenido"
+    },
+    {
+      "i": 47,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI1"
+    },
+    {
+      "i": 48,
+      "text": "1. Objetivo de la Semana3"
+    },
+    {
+      "i": 49,
+      "text": "2. Desarrollo y Actividades Realizadas3"
+    },
+    {
+      "i": 50,
+      "text": "3. Resultados y Hallazgos Principales4"
+    },
+    {
+      "i": 51,
+      "text": "Anexo5"
+    },
+    {
+      "i": 52,
+      "text": "Parámetros de Configuración del Servidor (PDO / MySQL)5"
+    },
+    {
+      "i": 53,
+      "text": "Requerimientos Técnicos de Base de Datos5"
+    },
+    {
+      "i": 54,
+      "text": ""
+    },
+    {
+      "i": 55,
+      "text": "1. Objetivo de la Semana"
+    },
+    {
+      "i": 56,
+      "text": "Diseñar, configurar y documentar los Requerimientos Técnicos y la Interfaz con la Base de Datos Institucional, estableciendo los parámetros de conectividad segura, el uso de objetos de abstracción de datos (PDO) y la persistencia transaccional en MySQL para garantizar la integridad y disponibilidad de la información en la plataforma HEPHYS."
+    },
+    {
+      "i": 57,
+      "text": "2. Desarrollo y Actividades Realizadas"
+    },
+    {
+      "i": 58,
+      "text": "Durante este periodo de dos semanas se llevaron a cabo las siguientes acciones:"
+    },
+    {
+      "i": 59,
+      "text": "Configuración del Módulo de Conexión (config/): Se estructuró el archivo centralizado de configuración de base de datos, implementando el patrón de conexión segura mediante PDO (PHP Data Objects) para asegurar el manejo de excepciones y la compatibilidad con MySQL."
+    },
+    {
+      "i": 60,
+      "text": "Implementación de Consultas Preparadas (Prepared Statements): Se definieron los lineamientos técnicos para evitar vulnerabilidades de inyección SQL (SQL Injection), obligando a que todas las consultas de inserción, actualización y consulta de trámites utilicen parámetros enlazados."
+    },
+    {
+      "i": 61,
+      "text": "Alineación con el Motor Transaccional InnoDB: Se configuró el soporte para transacciones ACID a nivel de base de datos, indispensable para operaciones complejas como el Traspaso de Asignaturas, donde se requiere la inserción simultánea y atómica del trámite principal y su detalle de materias."
+    },
+    {
+      "i": 62,
+      "text": "Aislamiento de Credenciales y Parámetros Sensibles: Se establecieron controles para mantener las credenciales de acceso al servidor de base de datos fuera del control de versiones público, protegiendo la infraestructura institucional."
+    },
+    {
+      "i": 63,
+      "text": "3. Resultados y Hallazgos Principales"
+    },
+    {
+      "i": 64,
+      "text": "Estandarización de la Persistencia: Se consolidó la separación entre la lógica de negocio (app/controllers/) y las clases de persistencia y consultas (app/models/), cumpliendo estrictamente con la arquitectura limpia en capas establecida para el proyecto."
+    },
+    {
+      "i": 65,
+      "text": "Robustez ante Fallos de Conexión: Se integraron bloques de control de excepciones (try-catch) para capturar errores de conectividad o transacciones interrumpidas, permitiendo ejecutar operaciones de reversión (Rollback) automáticas en MySQL."
+    },
+    {
+      "i": 66,
+      "text": "Anexo"
+    },
+    {
+      "i": 67,
+      "text": "Parámetros de Configuración del Servidor (PDO / MySQL)"
+    },
+    {
+      "i": 68,
+      "text": "Driver de Conexión: mysql:host=localhost;dbname=hephys_db;charset=utf8mb4"
+    },
+    {
+      "i": 69,
+      "text": "Modo de Errores: Configuración estricta de excepciones (PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION)."
+    },
+    {
+      "i": 70,
+      "text": "Emulación de Consultas: Desactivada (PDO::ATTR_EMULATE_PREPARES => false) para forzar la validación nativa de tipos por parte del motor de base de datos."
+    },
+    {
+      "i": 71,
+      "text": "Requerimientos Técnicos de Base de Datos"
+    },
+    {
+      "i": 72,
+      "text": "Componente Técnico"
+    },
+    {
+      "i": 73,
+      "text": "Requerimiento / Especificación"
+    },
+    {
+      "i": 74,
+      "text": "Propósito de Seguridad e Integridad"
+    },
+    {
+      "i": 75,
+      "text": "Capa de Conexión"
+    },
+    {
+      "i": 76,
+      "text": "Centralizada en la carpeta config/"
+    },
+    {
+      "i": 77,
+      "text": "Evitar la dispersión de credenciales y facilitar el mantenimiento de la infraestructura."
+    },
+    {
+      "i": 78,
+      "text": "Prevención de Inyecciones"
+    },
+    {
+      "i": 79,
+      "text": "Uso obligatorio de Prepared Statements en app/models/"
+    },
+    {
+      "i": 80,
+      "text": "Neutralizar intentos de manipulación de sintaxis SQL a través de formularios."
+    },
+    {
+      "i": 81,
+      "text": "Integridad Transaccional"
+    },
+    {
+      "i": 82,
+      "text": "Soporte para transacciones ACID mediante InnoDB."
+    },
+    {
+      "i": 83,
+      "text": "Garantizar que los registros relacionales (ej. trámites y sus detalles) no queden incompletos o huérfanos."
+    },
+    {
+      "i": 84,
+      "text": "Control de Concurrencia"
+    },
+    {
+      "i": 85,
+      "text": "Bloqueos de lectura/escritura gestionados por MySQL."
+    },
+    {
+      "i": 86,
+      "text": "Evitar conflictos cuando múltiples secretarios o estudiantes actualicen estatus simultáneamente."
+    },
+    {
+      "i": 87,
+      "text": ""
+    }
+  ],
+  "Semana 9 y 10.docx": [
+    {
+      "i": 0,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICAPROYECTOSEMANA 9 y 10TRABAJO RECEPCIONALHEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEIPRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGELMATRÍCULAS23021478DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWAREDOCENTEDR. GOMEZ ROMERO RAMONREGIÓNXALAPA, VERACRUZ5 AL 16 DE OCTUBRE DE 2026UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICAPROYECTOSEMANA 9 y 10TRABAJO RECEPCIONALHEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEIPRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGELMATRÍCULAS23021478DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWAREDOCENTEDR. GOMEZ ROMERO RAMONREGIÓNXALAPA, VERACRUZ5 AL 16 DE OCTUBRE DE 2026"
+    },
+    {
+      "i": 1,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICA"
+    },
+    {
+      "i": 2,
+      "text": ""
+    },
+    {
+      "i": 3,
+      "text": "PROYECTOSEMANA 9 y 10"
+    },
+    {
+      "i": 4,
+      "text": ""
+    },
+    {
+      "i": 5,
+      "text": "TRABAJO RECEPCIONAL"
+    },
+    {
+      "i": 6,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI"
+    },
+    {
+      "i": 7,
+      "text": ""
+    },
+    {
+      "i": 8,
+      "text": "PRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGEL"
+    },
+    {
+      "i": 9,
+      "text": ""
+    },
+    {
+      "i": 10,
+      "text": "MATRÍCULAS23021478"
+    },
+    {
+      "i": 11,
+      "text": ""
+    },
+    {
+      "i": 12,
+      "text": "DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZ"
+    },
+    {
+      "i": 13,
+      "text": ""
+    },
+    {
+      "i": 14,
+      "text": "ASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWARE"
+    },
+    {
+      "i": 15,
+      "text": ""
+    },
+    {
+      "i": 16,
+      "text": "DOCENTEDR. GOMEZ ROMERO RAMON"
+    },
+    {
+      "i": 17,
+      "text": ""
+    },
+    {
+      "i": 18,
+      "text": "REGIÓNXALAPA, VERACRUZ"
+    },
+    {
+      "i": 19,
+      "text": ""
+    },
+    {
+      "i": 20,
+      "text": "5 AL 16 DE OCTUBRE DE 2026"
+    },
+    {
+      "i": 21,
+      "text": ""
+    },
+    {
+      "i": 22,
+      "text": "UNIVERSIDAD VERACRUZANAFACULTAD DE ESTADÍSTICA E INFORMÁTICA"
+    },
+    {
+      "i": 23,
+      "text": ""
+    },
+    {
+      "i": 24,
+      "text": "PROYECTOSEMANA 9 y 10"
+    },
+    {
+      "i": 25,
+      "text": ""
+    },
+    {
+      "i": 26,
+      "text": "TRABAJO RECEPCIONAL"
+    },
+    {
+      "i": 27,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI"
+    },
+    {
+      "i": 28,
+      "text": ""
+    },
+    {
+      "i": 29,
+      "text": "PRESENTAGUZMÁN ZAVALETA JOSÉ ÁNGEL"
+    },
+    {
+      "i": 30,
+      "text": ""
+    },
+    {
+      "i": 31,
+      "text": "MATRÍCULAS23021478"
+    },
+    {
+      "i": 32,
+      "text": ""
+    },
+    {
+      "i": 33,
+      "text": "DIRECCIÓNMTRA. YANETH REYES ESTUDILLOMTRA. LORENA ALONSO RAMÍREZ"
+    },
+    {
+      "i": 34,
+      "text": ""
+    },
+    {
+      "i": 35,
+      "text": "ASIGNATURAPROYECTO INTEGRADOR DE SOFTWARE Y HARDWARE"
+    },
+    {
+      "i": 36,
+      "text": ""
+    },
+    {
+      "i": 37,
+      "text": "DOCENTEDR. GOMEZ ROMERO RAMON"
+    },
+    {
+      "i": 38,
+      "text": ""
+    },
+    {
+      "i": 39,
+      "text": "REGIÓNXALAPA, VERACRUZ"
+    },
+    {
+      "i": 40,
+      "text": ""
+    },
+    {
+      "i": 41,
+      "text": "5 AL 16 DE OCTUBRE DE 2026"
+    },
+    {
+      "i": 42,
+      "text": ""
+    },
+    {
+      "i": 43,
+      "text": ""
+    },
+    {
+      "i": 44,
+      "text": "Contenido"
+    },
+    {
+      "i": 45,
+      "text": "HEPHYS: SISTEMA WEB PARA LA GESTIÓN DE TRÁMITES ESCOLARES EN LA FEI1"
+    },
+    {
+      "i": 46,
+      "text": "1. Objetivo de la Semana3"
+    },
+    {
+      "i": 47,
+      "text": "2. Desarrollo y Actividades Realizadas3"
+    },
+    {
+      "i": 48,
+      "text": "3. Resultados y Hallazgos Principales4"
+    },
+    {
+      "i": 49,
+      "text": "Anexo5"
+    },
+    {
+      "i": 50,
+      "text": "Estructura de Tablas Principales5"
+    },
+    {
+      "i": 51,
+      "text": "Tabla: usuarios5"
+    },
+    {
+      "i": 52,
+      "text": "Tabla: tramites5"
+    },
+    {
+      "i": 53,
+      "text": "Tabla: detalle_traspasos (Específica para Traspaso de Asignaturas)5"
+    },
+    {
+      "i": 54,
+      "text": "Tabla: bitacora_transaccional (Trazabilidad y Auditoría ACID)6"
+    },
+    {
+      "i": 55,
+      "text": ""
+    },
+    {
+      "i": 56,
+      "text": "1. Objetivo de la Semana"
+    },
+    {
+      "i": 57,
+      "text": "Diseñar y documentar el Modelo Relacional en MySQL para la plataforma HEPHYS, estructurando las tablas correspondientes a usuarios, trámites, equivalencias y bitácoras transaccionales con soporte ACID, con el fin de garantizar la persistencia segura, la integridad referencial y la trazabilidad de las operaciones académicas."
+    },
+    {
+      "i": 58,
+      "text": "2. Desarrollo y Actividades Realizadas"
+    },
+    {
+      "i": 59,
+      "text": "Durante este periodo de dos semanas se llevaron a cabo las siguientes acciones:"
+    },
+    {
+      "i": 60,
+      "text": "Normalización del Esquema Relacional: Se diseñaron las tablas base en MySQL para separar la lógica de los usuarios, los trámites generales, los detalles específicos de traspasos y los registros de auditoría, evitando redundancias y anomalías en la actualización de datos."
+    },
+    {
+      "i": 61,
+      "text": "Integridad Transaccional (ACID): Se configuraron las relaciones mediante claves foráneas y restricciones de motor (InnoDB) para asegurar que los registros complejos se ejecuten de manera atómica. "
+    },
+    {
+      "i": 62,
+      "text": "Mecanismos de Trazabilidad y Control de Folios: Se integraron campos únicos para los folios de seguimiento y una tabla de bitácora transaccional para auditar cada cambio de estatus realizado por el personal autorizado."
+    },
+    {
+      "i": 63,
+      "text": ""
+    },
+    {
+      "i": 64,
+      "text": "3. Resultados y Hallazgos Principales"
+    },
+    {
+      "i": 65,
+      "text": "Consistencia de Datos Académicos: Se eliminó la dependencia de almacenamientos volátiles o del navegador (localStorage), consolidando una base de datos relacional robusta que protege la información institucional de la FEI."
+    },
+    {
+      "i": 66,
+      "text": "Soporte para Auditoría Institucional: Se estableció el registro automatizado de movimientos (logs), permitiendo conocer de forma exacta qué usuario, en qué fecha y bajo qué estatus procesó una solicitud."
+    },
+    {
+      "i": 67,
+      "text": "Anexo"
+    },
+    {
+      "i": 68,
+      "text": "Estructura de Tablas Principales"
+    },
+    {
+      "i": 69,
+      "text": "Tabla: usuarios"
+    },
+    {
+      "i": 70,
+      "text": "Almacena la información institucional de los actores del sistema (estudiantes, secretarios y coordinadores), vinculada a sus roles para el control de acceso."
+    },
+    {
+      "i": 71,
+      "text": "id_usuario (INT, PK, Auto_Increment)"
+    },
+    {
+      "i": 72,
+      "text": "matricula_o_nomina (VARCHAR(20), UNIQUE)"
+    },
+    {
+      "i": 73,
+      "text": "nombre (VARCHAR(100))"
+    },
+    {
+      "i": 74,
+      "text": "correo (VARCHAR(100))"
+    },
+    {
+      "i": 75,
+      "text": "rol (ENUM('estudiante', 'secretario', 'coordinador'))"
+    },
+    {
+      "i": 76,
+      "text": "Tabla: tramites"
+    },
+    {
+      "i": 77,
+      "text": "Representa la solicitud general creada por el estudiante (núcleo del flujo operativo)."
+    },
+    {
+      "i": 78,
+      "text": "id_tramite (INT, PK, Auto_Increment)"
+    },
+    {
+      "i": 79,
+      "text": "id_usuario (INT, FK -> usuarios.id_usuario)"
+    },
+    {
+      "i": 80,
+      "text": "tipo_tramite (ENUM('ingles', 'traspaso', 'constancia', 'justificante'))"
+    },
+    {
+      "i": 81,
+      "text": "estatus (ENUM('Solicitado', 'En Revisión', 'Dictaminado', 'Autorizado', 'Rechazado'))"
+    },
+    {
+      "i": 82,
+      "text": "folio (VARCHAR(50), UNIQUE)"
+    },
+    {
+      "i": 83,
+      "text": "archivo_comprobante (VARCHAR(255))"
+    },
+    {
+      "i": 84,
+      "text": "fecha_creacion (TIMESTAMP, DEFAULT CURRENT_TIMESTAMP)"
+    },
+    {
+      "i": 85,
+      "text": "fecha_actualizacion (TIMESTAMP, ON UPDATE CURRENT_TIMESTAMP)"
+    },
+    {
+      "i": 86,
+      "text": "Tabla: detalle_traspasos (Específica para Traspaso de Asignaturas)"
+    },
+    {
+      "i": 87,
+      "text": "Almacena de forma normalizada el desglose de materias de origen y su propuesta de equivalencia en la retícula de la FEI."
+    },
+    {
+      "i": 88,
+      "text": "id_detalle (INT, PK, Auto_Increment)"
+    },
+    {
+      "i": 89,
+      "text": "id_tramite (INT, FK -> tramites.id_tramite, ON DELETE CASCADE)"
+    },
+    {
+      "i": 90,
+      "text": "materia_origen (VARCHAR(150))"
+    },
+    {
+      "i": 91,
+      "text": "institucion_origen (VARCHAR(150))"
+    },
+    {
+      "i": 92,
+      "text": "calificacion_origen (DECIMAL(5,2))"
+    },
+    {
+      "i": 93,
+      "text": "materia_equivalente_fei (VARCHAR(150))"
+    },
+    {
+      "i": 94,
+      "text": "creditos (INT)"
+    },
+    {
+      "i": 95,
+      "text": "Tabla: bitacora_transaccional (Trazabilidad y Auditoría ACID)"
+    },
+    {
+      "i": 96,
+      "text": "Registra cada cambio de estatus y acción administrativa para cumplir con la trazabilidad institucional."
+    },
+    {
+      "i": 97,
+      "text": "id_bitacora (INT, PK, Auto_Increment)"
+    },
+    {
+      "i": 98,
+      "text": "id_tramite (INT, FK -> tramites.id_tramite)"
+    },
+    {
+      "i": 99,
+      "text": "id_usuario_responsable (INT, FK -> usuarios.id_usuario)"
+    },
+    {
+      "i": 100,
+      "text": "estatus_anterior (VARCHAR(50))"
+    },
+    {
+      "i": 101,
+      "text": "estatus_nuevo (VARCHAR(50))"
+    },
+    {
+      "i": 102,
+      "text": "comentarios (TEXT)"
+    },
+    {
+      "i": 103,
+      "text": "fecha_movimiento (TIMESTAMP, DEFAULT CURRENT_TIMESTAMP)"
+    }
+  ]
+}

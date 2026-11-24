@@ -1,52 +1,31 @@
-{% extends "base.html" %} {% load static %} {% block title %} Trámites Escolares
-{% endblock %} {% block extra_css %}
-
-<link
-  rel="stylesheet"
-  href="{% static 'solicitud/css/tramites.css' %}"
-/>
-{% endblock %} {% block content %}
+{% extends "base.html" %}
+{% load static navegacion %}
+{% block content %}
 <section class="tramites-page">
-  <h1>Trámites Escolares</h1>
-
+<header class="catalogo-intro d-flex flex-column flex-sm-row justify-content-between align-items-start gap-3">
+  <div>
+    <h1>{% titulo_pagina %}</h1>
+    <p>Encuentra el trámite que necesitas y da seguimiento a tus solicitudes.</p>
+  </div>
   <div class="busqueda">
-    <input
-      type="text"
-      id="buscador-tramites"
-      placeholder="Búsqueda por nombre"
-      autocomplete="off"
-    />
+    <label class="visually-hidden" for="buscador-tramites">Buscar un trámite</label>
+    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+    <input type="search" class="form-control" id="buscador-tramites" placeholder="Buscar un trámite…" autocomplete="off" />
   </div>
-  <br />
-
-  <div class="tramites-grid" id="tramites-grid">
-    {% for t in tramites %}
-
-    <article
-      class="tramite-card"
-      data-nombre="{{ t.titulo|lower }}"
-      data-descripcion="{{ t.descripcion|lower }}"
-    >
-      <header class="card-header">{{ t.titulo }}</header>
-
-      <div class="card-body">
-        <img src="{% static 'solicitud/img/'|add:t.icono %}" alt="{{ t.titulo }}" />
-
-        <p class="descripcion">{{ t.descripcion }}</p>
-      </div>
-
-      <button type="button" class="btn-solicitar">Solicitar</button>
-    </article>
-
-    {% endfor %}
-  </div>
-
-  <p id="sin-resultados" class="sin-resultados" hidden>
-    No se encontró ningún trámite con ese nombre.
-  </p>
+</header>
+<div class="tramites-grid catalogo-grid" id="tramites-grid">
+{% for t in tramites %}
+<article class="tramite-card servicio-card" data-nombre="{{ t.titulo|lower }}" data-descripcion="{{ t.descripcion|lower }}">
+<div class="servicio-identidad"><span class="servicio-icono"><i class="fa-solid {{ t.icono_fa|default:'fa-file-lines' }}" aria-hidden="true"></i></span><span class="servicio-numero">{{ forloop.counter|stringformat:"02d" }}</span></div>
+<h2>{{ t.titulo }}</h2><p class="descripcion">{{ t.descripcion }}</p>
+<div class="servicio-accion">
+{% if t.url %}<a href="{{ t.url }}">Iniciar solicitud <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a><span class="servicio-disponible">Disponible</span>
+{% else %}<button type="button" disabled>Próximamente</button><span class="servicio-disponible servicio-proximo">En preparación</span>{% endif %}
+</div>
+</article>
+{% endfor %}
+</div>
+<p id="sin-resultados" class="sin-resultados" hidden role="status">No se encontró ningún trámite con ese nombre.</p>
 </section>
-
-{% endblock %} {% block extra_js %}
-
-<script src="{% static 'solicitud/js/tramites.js' %}"></script>
 {% endblock %}
+{% block extra_js %}<script src="{% static 'solicitud/js/tramites.js' %}"></script>{% endblock %}

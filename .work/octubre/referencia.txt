@@ -1,0 +1,71 @@
+Universidad Veracruzana
+Reporte de Resultados
+Septiembre
+Hephys: Sistema web para la gestión de trámites escolares en la
+Facultad de Estadística e Informática
+Presentado por
+José Ángel Guzmán Zavaleta
+
+1. Estado Actual de las Tareas
+Terminados En Revisión En Proceso Tareas
+Terminados
+10.7% Terminados 10 (10.7%)
+En Revisión
+7.1%
+En Revisión 2 (7.1%)
+En Proceso
+7.1%
+En Proceso 2 (7.1%)
+Tareas 21 (75%)
+Tareas
+75%
+HEPHYS — Universidad Veracruzana
+
+2. Análisis de Retrasos y Riesgos Materializados
+Complejidad Dependencia Sobrecarga
+Backend y BD Académica Multitarea
+Implementación de reglas Dependencia externa para División de capacidad entre la
+transaccionales ACID y DB al validar la tarjeta HEP-04. construcción del software
+realizar HEP-05 y HEP-06. Hephys y las entregas
+Retención en pruebas documentales.
+Alta carga técnica
+Fricción de cambio de contexto
+HEPHYS — Universidad Veracruzana
+
+3. Excel utilizado desde Trello
+ID Nombre de Tarjeta Estado Etiquetas Fecha Inicio Fecha de Final Descripción Checklists / Tareas URL
+1 [HEP-01] Auditar protot Terminados FASE 1, Alta, Diagn 10/8/2026 21/8/2026 - **Historia de Usuario Checklist: [X] Se listan https://trello.com/
+**Como** desarrol
+2 [HEP-02] Mapear flujos Terminados FASE 1, Alta, Diagn 24/8/2026 4/9/2026 - **Historia de Usuario Checklist: [X] Definiciónhttps://trello.com/
+**Como** analista y
+3 [HEP-03] Formular Histo Terminados FASE 2, Alta, Requ 7/9/2026 14/9/2026 - **Historia de Usuario Checklist: [X] Cada HU https://trello.com/
+**Como** líder técn
+4 [HEP-04] Entregar Avan En Revisión Académico, Tesis, 21/9/2026 26/9/2026 - **Historia de Usuario Checklist: [X] Entrega f https://trello.com/
+**Como** estudiant
+5 [HEP-05] Requerimiento En Proceso FASE 2, Alta, Backe 28/9/2026 2/10/2026 - **Historia de Usuario Checklist: [ ] Los archiv https://trello.com/
+**Como** arquitecto
+6 [HEP-06] Diseño del Mo En Proceso FASE 3, Alta, Bases 5/10/2026 16/10/2026 - **Historia de Usuario Checklist: [ ] Las relaciohttps://trello.com/
+**Como** arquitecto
+7 [HEP-07] Segunda Entre En Revisión Alta, Académico, T 19/10/2026 23/10/2026 - **Historia de Usuario Checklist: [ ] Entrega y https://trello.com/
+**Como** estudiant
+8 [HEP-08] Configuración Tareas FASE 3, Seguridad, 26/10/2026 30/10/2026 - **Historia de Usuario Checklist: [ ] El middlewhttps://trello.com/
+Como desarrollador
+9 [HEP-09] Módulo Inglés Tareas FASE 3, Backend, I 2/11/2026 27/11/2026 - **Historia de Usuario Checklist: [ ] El sistema https://trello.com/
+**Como** estudiant
+10 [HEP-10] Módulo Inglés Tareas FASE 3, Alta, Admi 16/11/2026 20/11/2026 - **Historia de Usuario Checklist: [ ] El panel a https://trello.com/
+**Como** secretario
+11 [HEP-11] Tercera entreg Tareas FASE 3 23/11/2026 27/11/2026 https://trello.com/
+12 [HEP-12] Módulo Traspa Tareas FASE 3 30/11/2026 11/12/2026 https://trello.com/
+13 [HEP-13] Módulo Traspa Tareas FASE 3 4/1/2027 15/1/2027 https://trello.com/
+14 [HEP-14] Informe de res Tareas FASE 3 18/1/2027 22/1/2027 https://trello.com/
+15 [HEP-15] Módulo Traspa Tareas FASE 3 25/1/2027 29/1/2027 https://trello.com/
+
+4. Plan de Acción Técnico
+Limite de Trabajo en Automatización de Sincronización Técnica
+Proceso Integración y Pruebas y Documental
+Restringir a máximo 2 tareas Implementar scripts de Vincular de manera directa los
+simultáneas. No iniciar nuevas verificación automática para artefactos del software con los
+tareas hasta completar consultas y validación para HEP- capítulos de tesis para evitar re-
+anteriores. 05 y HEP-06. elaboración.
+Flujo Continuo Calidad y Agilidad Alineación FEI
+HEPHYS — Universidad Veracruzana

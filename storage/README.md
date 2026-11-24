@@ -9,8 +9,19 @@ propiedad (`CA-04`).
 
 | Carpeta | Contenido | Configuración |
 |---|---|---|
+| `secure_uploads/acreditacion_ingles/` | Comprobantes PDF de Acreditación de Inglés (HEP-09). | `CARPETA_COMPROBANTES_INGLES` |
 | `secure_uploads/` | Zona reservada para documentos sensibles. | `CARPETA_DOCUMENTOS_SEGUROS` |
-| `resoluciones/` | Resoluciones y constancias generadas por la institución. | `CARPETA_RESOLUCIONES` |
+| `resoluciones/` | Resoluciones de Inglés y Traspaso generadas por la institución. | `CARPETA_RESOLUCIONES` |
+
+> Los comprobantes de Inglés se guardan con nombre UUID y hash SHA-256. La
+> resolución de Inglés se cifra con AES-256-GCM y se guarda como `.pdf.enc`; la
+> de Traspaso se guarda como PDF normal. Ambas viven en `resoluciones/` y solo
+> se entregan mediante vistas con control de rol y propiedad.
+
+La carga de Inglés exige un PDF de hasta 5 MB con estructura y páginas
+analizables, sin contraseña. No basta una cabecera `%PDF-`. La descarga
+comprueba permisos y hash y responde con `Cache-Control: private, no-store`.
+Esta comprobación técnica no certifica la autenticidad académica del documento.
 
 ## Archivos que usa el sistema
 

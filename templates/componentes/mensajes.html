@@ -1,0 +1,13 @@
+{% if messages %}
+<div{% if not acceso %} class="mensajes"{% endif %}{% if not avisos_examen %} aria-live="polite"{% endif %}>
+  {% for message in messages %}
+    {% if acceso %}
+      <p class="auth-error-text" role="alert" tabindex="-1" data-errores-acceso>{{ message }}</p>
+    {% elif avisos_examen and "horario_subido" in message.tags %}
+      <template id="mensaje-horario-subido">{{ message }}</template>
+    {% else %}
+      <div class="mensaje mensaje--{{ message.level_tag }}" role="alert"{% if avisos_examen and message.level_tag == "error" %} data-aviso-modal{% endif %}>{{ message }}</div>
+    {% endif %}
+  {% endfor %}
+</div>
+{% endif %}

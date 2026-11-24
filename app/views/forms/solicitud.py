@@ -221,3 +221,45 @@ class SolicitudJustificanteForm(forms.Form):
             if error:
                 self.add_error("fecha_fin", error)
         return datos
+
+
+class SolicitudInglesForm(forms.Form):
+    """
+    Acreditación de Inglés (HEP-09): comprobante PDF y observaciones
+    opcionales. El archivo se valida por contenido, no solo por extensión.
+    """
+
+    TAMANO_MAXIMO_MB = 5
+
+    comprobante = forms.FileField(
+        label="Comprobante de acreditación de Inglés (PDF)",
+        widget=forms.ClearableFileInput(attrs={"accept": "application/pdf"}),
+        error_messages={
+            "required": "Debes adjuntar tu comprobante de Inglés en PDF."
+        },
+    )
+    observaciones = forms.CharField(
+        label="Observaciones (opcional)",
+        required=False,
+        max_length=300,
+        widget=forms.Textarea(
+            attrs={
+                "rows": 3,
+                "maxlength": "300",
+                "placeholder": "Ej. Nivel, institución o fecha de la certificación.",
+            }
+        ),
+        error_messages={
+            "max_length": "Las observaciones deben tener máximo 300 caracteres."
+        },
+    )
+
+    def clean_comprobante(self):
+        return validar_archivo_pdf(
+            self.cleaned_data["comprobante"],
+            tamano_maximo_mb=self.TAMANO_MAXIMO_MB,
+            comprobar_estructura=True,
+        )
+
+    def clean_observaciones(self):
+        return (self.cleaned_data.get("observaciones") or "").strip()

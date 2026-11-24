@@ -51,7 +51,12 @@ def escribir_bitacora(sender, instance, created, **kwargs):
     if not estado_anterior or estado_anterior == instance.estado:
         return
 
-    comentario = instance.motivo_rechazo or instance.observaciones or ""
+    comentario = (
+        instance.dictamen
+        or instance.motivo_rechazo
+        or instance.observaciones
+        or ""
+    )
     registrar_movimiento(
         instance,
         estatus_anterior=MAPA_ESTATUS_DOCUMENTADO.get(estado_anterior, estado_anterior),

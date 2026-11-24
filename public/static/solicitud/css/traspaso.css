@@ -1,0 +1,78 @@
+.traspaso-form,
+.detalle-traspaso {
+  width: 100%;
+  max-width: 62.5rem;
+  margin-inline: auto;
+}
+
+.traspaso-form .panel,
+.detalle-traspaso .panel {
+  padding: var(--espacio-panel);
+  margin-bottom: var(--espacio-seccion);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  background: var(--blanco);
+  box-shadow: var(--sombra);
+}
+
+.traspaso-form > p {
+  max-width: 70ch;
+  color: var(--texto-secundario);
+  font-size: 0.8125rem;
+}
+
+:is(.traspaso-form, .detalle-traspaso) label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+:is(.traspaso-form, .detalle-traspaso) :is(input:not([type="hidden"]), select, textarea) {
+  width: 100%;
+  padding: 0.4375rem 0.5625rem;
+  border: 1px solid var(--borde);
+}
+
+.traspaso-form .errorlist {
+  margin: 0.25rem 0 0;
+  padding-inline-start: 1.125rem;
+  color: #9b2f3e;
+}
+
+.traspaso-form .materia + .materia {
+  padding-top: var(--espacio-seccion);
+  border-top: 1px solid var(--borde);
+}
+
+.detalle-traspaso .datos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12.5rem), 1fr));
+  gap: var(--espacio-grid);
+}
+
+.detalle-traspaso .dato span {
+  display: block;
+  color: var(--texto-secundario);
+  font-size: 0.75rem;
+}
+
+.detalle-traspaso table {
+  width: 100%;
+}
+
+.detalle-traspaso table input {
+  min-width: 6.25rem;
+}
+
+.detalle-traspaso table select {
+  min-width: 8.125rem;
+}
+
+.detalle-traspaso .campo {
+  margin-top: var(--espacio-seccion);
+}
+
+.detalle-traspaso .acciones {
+  margin-top: var(--espacio-seccion);
+}

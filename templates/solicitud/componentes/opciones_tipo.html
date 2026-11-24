@@ -1,0 +1,9 @@
+<option value="">Todos</option>
+<option value="extraordinario"{% if tipo == "extraordinario" %} selected{% endif %}>Extraordinario</option>
+<option value="suficiencia"{% if tipo == "suficiencia" %} selected{% endif %}>Título de suficiencia</option>
+<option value="baja"{% if tipo == "baja" %} selected{% endif %}>{% if bajas_en_plural %}Bajas{% else %}Baja{% endif %} de Experiencias Educativas</option>
+<option value="alta"{% if tipo == "alta" %} selected{% endif %}>Alta de Experiencias Educativas</option>
+<option value="constancia"{% if tipo == "constancia" %} selected{% endif %}>Constancia de Estudios</option>
+<option value="justificante"{% if tipo == "justificante" %} selected{% endif %}>Justificante Médico</option>
+{% if not ocultar_ingles %}<option value="ingles"{% if tipo == "ingles" %} selected{% endif %}>Acreditación de Inglés</option>{% endif %}
+<option value="traspaso"{% if tipo == "traspaso" %} selected{% endif %}>Traspaso de Asignaturas</option>

@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% load static navegacion %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'solicitud/css/traspaso.css' %}" />
+{% endblock %}
+
+{% block content %}
+<div class="traspaso-form">
+  <h1>{% titulo_pagina %}</h1>
+  <p>
+    Registra las materias que cursaste en otra institución. Coordinación
+    revisará las equivalencias y Secretaría Académica emitirá el dictamen final.
+  </p>
+
+  <form method="post" novalidate>
+    {% csrf_token %}
+
+    <div class="panel">
+      <h2>Datos de la institución de origen</h2>
+      {{ form.non_field_errors }}
+      {{ form.as_p }}
+    </div>
+
+    <div class="panel">
+      <h2>Materias de origen</h2>
+      {{ formset.management_form }}
+      {{ formset.non_form_errors }}
+      {% for materia in formset %}
+      <div class="materia">
+        <h3>Materia {{ forloop.counter }}</h3>
+        {{ materia.non_field_errors }}
+        {{ materia.as_p }}
+      </div>
+      {% endfor %}
+    </div>
+
+    <button type="submit" class="btn btn-primario">Enviar solicitud de traspaso</button>
+  </form>
+</div>
+{% endblock %}

@@ -3,11 +3,13 @@ import re
 from django import forms
 from django.contrib.auth.password_validation import validate_password
 
+from app.models.estudiante import Estudiante
 from app.models.solicitud import CalendarioMatricula, PeriodoTramite
 from app.controllers.validadores import validar_archivo_pdf
 from app.models.usuario import User
 
 from app.controllers.constantes_administracion import CARRERA_CODES
+from app.views.forms.usuario import validar_formato_matricula
 
 PATRON_SOLO_LETRAS = r"^[A-Za-zÁÉÍÓÚáéíóúÑñÜü\s]+$"
 
@@ -119,25 +121,18 @@ class SubirCalendarioExamenesForm(forms.Form):
         return validar_archivo_pdf(self.cleaned_data["archivo_horario"])
 
 
-class _DatosSecretariaForm(forms.ModelForm):
+class _DatosUsuarioForm(forms.ModelForm):
     """
-    Campos y validaciones comunes para crear y editar una Secretaría de
-    Grupo. Todas las reglas viven aquí (servidor); las del navegador son
-    solo una ayuda y se pueden saltar.
+    Campos y validaciones comunes para las cuentas del portal.
     """
 
     class Meta:
         model = User
         fields = ["username", "first_name", "last_name", "email"]
 
-    def __init__(self, *args, **kwargs):
-        super().__init__(*args, **kwargs)
-        for campo in ("first_name", "last_name", "email"):
-            self.fields[campo].required = True
-
     def _validar_letras(self, campo, etiqueta):
         valor = (self.cleaned_data.get(campo) or "").strip()
-        if not re.match(PATRON_SOLO_LETRAS, valor):
+        if valor and not re.fullmatch(PATRON_SOLO_LETRAS, valor):
             raise forms.ValidationError(f"{etiqueta} solo debe contener letras.")
         return valor
 
@@ -149,6 +144,10 @@ class _DatosSecretariaForm(forms.ModelForm):
 
     def clean_username(self):
         username = self.cleaned_data["username"].strip()
+        if self.instance.rol == User.Rol.ALUMNO and self.instance.pk:
+            username = username.upper()
+            if username != self.instance.username.upper():
+                validar_formato_matricula(username)
         repetidos = User.objects.filter(username__iexact=username)
         if self.instance.pk:
             repetidos = repetidos.exclude(pk=self.instance.pk)
@@ -156,10 +155,16 @@ class _DatosSecretariaForm(forms.ModelForm):
             raise forms.ValidationError(
                 f"El nombre de usuario '{username}' ya está en uso."
             )
+        if Estudiante.objects.filter(matricula__iexact=username).exclude(
+            user_id=self.instance.pk
+        ).exists():
+            raise forms.ValidationError("La matrícula ya pertenece a otra cuenta.")
         return username
 
     def clean_email(self):
         email = self.cleaned_data["email"].strip().lower()
+        if not email or email == self.instance.email.lower():
+            return email
         repetidos = User.objects.filter(email__iexact=email)
         if self.instance.pk:
             repetidos = repetidos.exclude(pk=self.instance.pk)
@@ -178,8 +183,13 @@ class _DatosSecretariaForm(forms.ModelForm):
         validate_password(password, user=usuario_temporal)
 
 
-class CrearSecretariaForm(_DatosSecretariaForm):
+class CrearSecretariaForm(_DatosUsuarioForm):
     password = forms.CharField(strip=False, widget=forms.PasswordInput)
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        for campo in ("first_name", "last_name", "email"):
+            self.fields[campo].required = True
 
     def clean(self):
         cleaned_data = super().clean()
@@ -200,11 +210,33 @@ class CrearSecretariaForm(_DatosSecretariaForm):
         return usuario
 
 
-class EditarSecretariaForm(_DatosSecretariaForm):
+class EditarUsuarioForm(_DatosUsuarioForm):
     password = forms.CharField(strip=False, required=False, widget=forms.PasswordInput)
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.estudiante = None
+        if self.instance.rol == User.Rol.ALUMNO:
+            self.estudiante = getattr(self.instance, "perfil_estudiante", None)
+        if self.estudiante:
+            self.fields["first_name"] = forms.CharField(max_length=50)
+            self.fields["apellido_paterno"] = forms.CharField(max_length=50)
+            self.fields["apellido_materno"] = forms.CharField(max_length=50)
 
     def clean(self):
         cleaned_data = super().clean()
+        if self.estudiante:
+            apellidos = []
+            for campo, etiqueta in (
+                ("apellido_paterno", "El apellido paterno"),
+                ("apellido_materno", "El apellido materno"),
+            ):
+                if campo in cleaned_data:
+                    try:
+                        apellidos.append(self._validar_letras(campo, etiqueta))
+                    except forms.ValidationError as error:
+                        self.add_error(campo, error)
+            cleaned_data["last_name"] = " ".join(apellidos)
         password = cleaned_data.get("password")
         if password:
             try:
@@ -213,12 +245,21 @@ class EditarSecretariaForm(_DatosSecretariaForm):
                 self.add_error("password", error)
         return cleaned_data
 
-    def save(self, commit=True):
+    def save(self):
         usuario = super().save(commit=False)
+        campos = ["username", "first_name", "last_name", "email"]
         if self.cleaned_data.get("password"):
             usuario.set_password(self.cleaned_data["password"])
-        if commit:
-            usuario.save()
+            campos.append("password")
+        usuario.save(update_fields=campos)
+        if self.estudiante:
+            self.estudiante.matricula = usuario.username
+            self.estudiante.nombres = usuario.first_name
+            self.estudiante.apellido_paterno = self.cleaned_data["apellido_paterno"]
+            self.estudiante.apellido_materno = self.cleaned_data["apellido_materno"]
+            self.estudiante.save(update_fields=[
+                "matricula", "nombres", "apellido_paterno", "apellido_materno",
+            ])
         return usuario
 
 

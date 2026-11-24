@@ -1,7 +1,5 @@
 {% extends "base.html" %}
-{% load static %}
-
-{% block title %}Configurar Altas y Bajas{% endblock %}
+{% load static navegacion %}
 
 {% block extra_css %}
 <link rel="stylesheet" href="{% static 'administrador/css/tramites_administrador.css' %}" />
@@ -11,11 +9,11 @@
 <section class="tramites-page">
     <header class="page-header-fila">
         <div>
-            <h1>Configuración de Altas y Bajas</h1>
+            <h1>{% titulo_pagina %}</h1>
             <p class="descripcion">Establece las fechas y horas de apertura y cierre para que los alumnos puedan realizar sus trámites.</p>
         </div>
         <a href="{% url 'administrador:dashboard' %}" class="btn-regresar">
-            <i class="bi bi-arrow-left"></i> Regresar
+            <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Regresar
         </a>
     </header>
 
@@ -56,10 +54,10 @@
                             Guardar Horario Altas
                         </button>
                         <a href="{% url 'administrador:subir_oferta_pdf' %}" class="btn-solicitar btn-solicitar--accion-secundaria">
-                            <i class="bi bi-upload"></i> Subir Oferta PDF
+                            <i class="fa-solid fa-arrow-up-from-bracket" aria-hidden="true"></i> {% titulo_pagina 'administrador:subir_oferta_pdf' %}
                         </a>
                         <a href="{% url 'administrador:gestion_cupos' %}" class="btn-solicitar btn-solicitar--accion-secundaria">
-                            <i class="bi bi-people"></i> Gestionar Cupos
+                            <i class="fa-solid fa-users" aria-hidden="true"></i> {% titulo_pagina 'administrador:gestion_cupos' %}
                         </a>
                     </div>
                 </form>

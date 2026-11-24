@@ -1,0 +1,4 @@
+{% if request.GET.orden %}
+<input type="hidden" name="orden" value="{{ request.GET.orden }}">
+<input type="hidden" name="direccion" value="{{ request.GET.direccion }}">
+{% endif %}

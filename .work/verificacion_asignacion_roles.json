@@ -1,0 +1,98 @@
+[
+  {
+    "usuario": "angel",
+    "rol": "administrador",
+    "panel": "alumno",
+    "estado": 403
+  },
+  {
+    "usuario": "angel",
+    "rol": "administrador",
+    "panel": "secretaria_grupo",
+    "estado": 403
+  },
+  {
+    "usuario": "angel",
+    "rol": "administrador",
+    "panel": "coordinador",
+    "estado": 403
+  },
+  {
+    "usuario": "angel",
+    "rol": "administrador",
+    "panel": "administrador",
+    "estado": 200
+  },
+  {
+    "usuario": "jonsamblu",
+    "rol": "coordinador",
+    "panel": "alumno",
+    "estado": 403
+  },
+  {
+    "usuario": "jonsamblu",
+    "rol": "coordinador",
+    "panel": "secretaria_grupo",
+    "estado": 403
+  },
+  {
+    "usuario": "jonsamblu",
+    "rol": "coordinador",
+    "panel": "coordinador",
+    "estado": 200
+  },
+  {
+    "usuario": "jonsamblu",
+    "rol": "coordinador",
+    "panel": "administrador",
+    "estado": 403
+  },
+  {
+    "usuario": "caquiroz",
+    "rol": "secretaria_grupo",
+    "panel": "alumno",
+    "estado": 403
+  },
+  {
+    "usuario": "caquiroz",
+    "rol": "secretaria_grupo",
+    "panel": "secretaria_grupo",
+    "estado": 200
+  },
+  {
+    "usuario": "caquiroz",
+    "rol": "secretaria_grupo",
+    "panel": "coordinador",
+    "estado": 403
+  },
+  {
+    "usuario": "caquiroz",
+    "rol": "secretaria_grupo",
+    "panel": "administrador",
+    "estado": 403
+  },
+  {
+    "usuario": "S23021466",
+    "rol": "alumno",
+    "panel": "alumno",
+    "estado": 200
+  },
+  {
+    "usuario": "S23021466",
+    "rol": "alumno",
+    "panel": "secretaria_grupo",
+    "estado": 403
+  },
+  {
+    "usuario": "S23021466",
+    "rol": "alumno",
+    "panel": "coordinador",
+    "estado": 403
+  },
+  {
+    "usuario": "S23021466",
+    "rol": "alumno",
+    "panel": "administrador",
+    "estado": 403
+  }
+]

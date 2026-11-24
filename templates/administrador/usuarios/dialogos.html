@@ -1,0 +1,64 @@
+<dialog class="dialogo-usuarios dialogo-usuarios--confirmacion" id="modalDesactivarUsuario" aria-labelledby="tituloEstadoUsuario" aria-describedby="mensajeModalConfirmacion">
+    <form method="post" id="formDesactivarUsuario" class="formulario-usuario" data-url-base="{% url 'administrador:cambiar_estado_usuario' 0 %}">
+        {% csrf_token %}
+        {% include "administrador/usuarios/encabezado_dialogo.html" with titulo_id="tituloEstadoUsuario" titulo="Cambiar estado" icono="fa-user-check" only %}
+        <div class="dialogo-usuarios__cuerpo">
+            <p id="mensajeModalConfirmacion" class="mb-0"></p>
+        </div>
+        {% include "administrador/usuarios/acciones_dialogo.html" with accion="Confirmar" confirmar=True only %}
+    </form>
+</dialog>
+
+<dialog class="dialogo-usuarios" id="modalUsuario" aria-labelledby="tituloUsuario" aria-describedby="contextoUsuario">
+    <form method="post" id="formUsuario" class="formulario-usuario"
+          action="{% url 'administrador:crear_secretaria' %}">
+        {% csrf_token %}
+        {% include "administrador/usuarios/encabezado_dialogo.html" with titulo_id="tituloUsuario" titulo="Nueva secretaría de grupo" icono="fa-user-plus" contexto_id="contextoUsuario" only %}
+        <div class="dialogo-usuarios__cuerpo">
+            <div id="errorUsuario" class="dialogo-usuarios__error" tabindex="-1"></div>
+            <fieldset class="grupo-usuario">
+                <legend>Datos personales</legend>
+                <div class="campos-usuario">
+                    <div class="campo-usuario campo-usuario--nombres">
+                        <label for="usuario_nombre" class="form-label">Nombre(s)</label>
+                        <input type="text" id="usuario_nombre" name="first_name" class="form-control"
+                               maxlength="150" data-solo-letras required autofocus>
+                    </div>
+                    <div class="campo-usuario" id="apellidosUsuario">
+                        <label for="usuario_apellidos" class="form-label">Apellidos</label>
+                        <input type="text" id="usuario_apellidos" name="last_name" class="form-control"
+                               maxlength="150" data-solo-letras required>
+                    </div>
+                    <div class="campos-usuario campo-usuario--completo oculto" id="apellidosEstudiante">
+                        <div class="campo-usuario">
+                            <label for="usuario_apellido_paterno" class="form-label">Apellido paterno</label>
+                            <input type="text" id="usuario_apellido_paterno" name="apellido_paterno" class="form-control" maxlength="50" required disabled>
+                        </div>
+                        <div class="campo-usuario">
+                            <label for="usuario_apellido_materno" class="form-label">Apellido materno</label>
+                            <input type="text" id="usuario_apellido_materno" name="apellido_materno" class="form-control" maxlength="50" required disabled>
+                        </div>
+                    </div>
+                </div>
+            </fieldset>
+            <fieldset class="grupo-usuario">
+                <legend>Datos de acceso</legend>
+                <div class="campos-usuario">
+                    <div class="campo-usuario">
+                        <label for="usuario_identificador" class="form-label">Usuario</label>
+                        <input type="text" id="usuario_identificador" name="username" class="form-control"
+                               minlength="8" maxlength="15" aria-describedby="usuario_identificador_ayuda" required>
+                        <p id="usuario_identificador_ayuda" class="form-text">De 8 a 15 caracteres.</p>
+                    </div>
+                    <div class="campo-usuario">
+                        <label for="usuario_correo" class="form-label">Correo electrónico</label>
+                        <input type="email" id="usuario_correo" name="email" class="form-control" maxlength="254"
+                               placeholder="correo@uv.mx" required>
+                    </div>
+                    {% include "administrador/usuarios/campo_contrasena.html" with campo_id="usuario_contrasena" etiqueta="Contraseña temporal" ayuda="De 8 a 15 caracteres." obligatorio=True only %}
+                </div>
+            </fieldset>
+        </div>
+        {% include "administrador/usuarios/acciones_dialogo.html" with accion="Crear cuenta" only %}
+    </form>
+</dialog>

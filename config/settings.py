@@ -23,6 +23,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 # Obligatoria: si no está en el .env, Django no arranca (a propósito).
 SECRET_KEY = config("SECRET_KEY")
+HEPHYS_RESOLUTION_KEY = config("HEPHYS_RESOLUTION_KEY", default="")
 
 # En producción debe ser False (es el valor por defecto si no se define).
 DEBUG = config("DEBUG", default=False, cast=bool)
@@ -64,6 +65,7 @@ MIDDLEWARE = [
     # Después de AuthenticationMiddleware: registra quién hace cada cambio
     # de estado en bitacora_transaccional (HU-25).
     "app.controllers.middleware.AuditoriaMiddleware",
+    "app.controllers.middleware.NavegacionPortalMiddleware",
     "django.contrib.messages.middleware.MessageMiddleware",
     "django.middleware.clickjacking.XFrameOptionsMiddleware",
 ]
@@ -76,6 +78,11 @@ TEMPLATES = [
         "DIRS": [BASE_DIR / "templates"],
         "APP_DIRS": True,
         "OPTIONS": {
+            # Registro explícito: el menú no depende del descubrimiento de
+            # archivos nuevos por un proceso de Django que ya esté abierto.
+            "libraries": {
+                "navegacion": "app.templatetags.navegacion",
+            },
             "context_processors": [
                 "django.template.context_processors.request",
                 "django.contrib.auth.context_processors.auth",
@@ -139,6 +146,18 @@ AUTH_PASSWORD_VALIDATORS = [
     },
 ]
 
+PASSWORD_RESET_TIMEOUT = 30 * 60
+PASSWORD_RESET_ORIGIN = config("PASSWORD_RESET_ORIGIN", default="").rstrip("/")
+EMAIL_BACKEND = config("EMAIL_BACKEND", default="django.core.mail.backends.smtp.EmailBackend")
+EMAIL_HOST = config("EMAIL_HOST", default="localhost")
+EMAIL_PORT = config("EMAIL_PORT", default=587, cast=int)
+EMAIL_HOST_USER = config("EMAIL_HOST_USER", default="")
+EMAIL_HOST_PASSWORD = config("EMAIL_HOST_PASSWORD", default="")
+EMAIL_USE_TLS = config("EMAIL_USE_TLS", default=True, cast=bool)
+EMAIL_USE_SSL = config("EMAIL_USE_SSL", default=False, cast=bool)
+EMAIL_TIMEOUT = 8
+DEFAULT_FROM_EMAIL = config("DEFAULT_FROM_EMAIL", default="Hephys <hephys@localhost>")
+
 
 # ---------------------------------------------------------------------------
 # Internacionalización
@@ -195,6 +214,9 @@ CARPETA_PAPELES_HORARIOS = os.path.join(BASE_DIR, "Papeles", "horarios")
 # finales. Viven FUERA de static/ y de MEDIA_ROOT para que no se puedan
 # descargar sin pasar por una vista que valide rol y propiedad (CA-01/CA-04).
 CARPETA_DOCUMENTOS_SEGUROS = os.path.join(BASE_DIR, "storage", "secure_uploads")
+CARPETA_COMPROBANTES_INGLES = os.path.join(
+    CARPETA_DOCUMENTOS_SEGUROS, "acreditacion_ingles"
+)
 CARPETA_RESOLUCIONES = os.path.join(BASE_DIR, "storage", "resoluciones")
 
 

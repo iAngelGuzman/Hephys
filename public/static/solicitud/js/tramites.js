@@ -1,5 +1,5 @@
 // Buscador de la pantalla "Trámites Escolares" (filtra las tarjetas).
-document.addEventListener("DOMContentLoaded", function () {
+CicloPagina.registrar(function () {
   const buscador = document.getElementById("buscador-tramites");
   const tarjetas = document.querySelectorAll(".tramite-card");
   const sinResultados = document.getElementById("sin-resultados");

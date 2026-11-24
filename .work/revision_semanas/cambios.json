@@ -1,0 +1,1034 @@
+[
+  {
+    "archivo": "Semana 1 y 2.docx",
+    "parrafo": 52,
+    "antes": "Revisar el trabajo recepcional previo y el código fuente del prototipo desarrollado por Natalia Cancino Vega (diciembre 2025), con el propósito de identificar brechas técnicas, metodológicas y de seguridad, obteniendo los requerimientos para un sistema hacia una arquitectura robusta.",
+    "despues": "Revisar el trabajo recepcional de Natalia Cancino Vega (2025) y distinguir su prototipo React de la base Django recibida, para delimitar las brechas y las adaptaciones propias de Hephys (HEP-01)."
+  },
+  {
+    "archivo": "Semana 1 y 2.docx",
+    "parrafo": 55,
+    "antes": "Revisión de la Especificación de Requisitos de Software (ERS): Se revisaron los 42 requerimientos funcionales y los 18 casos de uso descritos en el trabajo anterior, seleccionando aquellos aplicables al flujo de trámites actual bajo criterios de ciberseguridad. (Ver Tabla 1)",
+    "despues": "Revisión de requisitos y casos de uso: Se toman los requerimientos del antecedente como insumo de análisis. Su selección y trazabilidad deben respaldarse con la versión consultada; el inventario no demuestra implementación. (Ver Tabla 1)."
+  },
+  {
+    "archivo": "Semana 1 y 2.docx",
+    "parrafo": 56,
+    "antes": "Auditoría de persistencia y almacenamiento en cliente: Se analizó el diseño anterior basado en React, constatando que la persistencia dependía exclusivamente del almacenamiento local del navegador (localStorage), careciendo de transaccionalidad, integridad y aislamiento de datos. ",
+    "despues": "Persistencia del prototipo: El antecedente describe un prototipo React con datos simulados en el navegador. Esta limitación se atribuye a ese prototipo; la base recibida para el proyecto actual utiliza Django y persistencia relacional en MySQL."
+  },
+  {
+    "archivo": "Semana 1 y 2.docx",
+    "parrafo": 57,
+    "antes": "Detección de vulnerabilidades de arquitectura: Se documentó la ausencia total de una capa de Backend, de una base de datos relacional y de controles de autenticación centralizados en servidor, lo que exponía el prototipo a riesgos críticos como la manipulación directa del estado en cliente y la falta de trazabilidad.",
+    "despues": "Diagnóstico de seguridad: Los riesgos de manipulación del estado del cliente orientan la revisión de autenticación, autorización y trazabilidad en servidor. Una vulnerabilidad de la base Django solo se considera confirmada cuando cuenta con evidencia y pasos de reproducción."
+  },
+  {
+    "archivo": "Semana 1 y 2.docx",
+    "parrafo": 58,
+    "antes": "Preparación del Entorno de Trabajo: Se estableció la estructura base del repositorio bajo una arquitectura limpia en capas, separando controladores, modelos de persistencia y vistas. (Ver Tabla 2)",
+    "despues": "Revisión de la base recibida: Se documenta la distribución existente de modelos Django, vistas y servicios de negocio. La reutilización de esta arquitectura se distingue de las adaptaciones y módulos incorporados por el proyecto. (Ver Tabla 2)."
+  },
+  {
+    "archivo": "Semana 1 y 2.docx",
+    "parrafo": 59,
+    "antes": "Consolidación de la Matriz de Brechas (Gap Analysis): Se clasificaron los riesgos derivados de la manipulación de datos y la ausencia de validaciones en servidor. Asimismo, se estructuraron las bases conceptuales para migrar los registros simulados hacia un esquema normalizado en MySQL. (Ver Tabla 3) ",
+    "despues": "Matriz de brechas: Se separan el prototipo React, la base Django recibida y la aportación propia. Las observaciones de diseño se distinguen de fallos reproducidos y de mejoras propuestas. (Ver Tabla 3)."
+  },
+  {
+    "archivo": "Semana 1 y 2.docx",
+    "parrafo": 62,
+    "antes": "Cierre del Diagnóstico Base: Se determinó que el prototipo anterior cumplió su cometido en la fase exploratoria de usabilidad (alcanzando una puntuación SUS de 86.5), pero carece de los cimientos técnicos indispensables para operar como un sistema de trámites oficial y seguro en la Facultad de Estadística e Informática (FEI). ",
+    "despues": "Resultado del diagnóstico: El prototipo previo constituye un antecedente de interfaz y usabilidad. Sus resultados de evaluación no acreditan la seguridad ni la usabilidad de la versión Django actual; las nuevas mediciones corresponden a HEP-21 y HEP-22."
+  },
+  {
+    "archivo": "Semana 1 y 2.docx",
+    "parrafo": 63,
+    "antes": "Definición de Criterios de Seguridad Iniciales: Se establecieron los lineamientos normativos preliminares basados en el catálogo OWASP Top 10 y la norma ISO/IEC 27001 que regirán el diseño de la base de datos y la lógica de controladores en PHP. ",
+    "despues": "Criterios de seguridad: La revisión considera riesgos de acceso indebido, archivos y persistencia. Su implementación corresponde a Python y Django sobre MySQL. Las referencias de seguridad orientan el trabajo; no implican certificación ni cumplimiento probado."
+  },
+  {
+    "archivo": "Semana 1 y 2.docx",
+    "parrafo": 75,
+    "antes": "Corresponde al CU 08 (Consultar Solicitudes) y CU 09 (Actualizar Estatus), implementando la línea de tiempo con los estados definidos en el proyecto (solicitado, revisión, autorizado, realizado, entregado).",
+    "despues": "Se relaciona con la consulta y actualización de solicitudes. Los estados internos de Django se distinguen de sus etiquetas de presentación; la actualización se observa al consultar nuevamente la solicitud, sin afirmar notificación en tiempo real."
+  },
+  {
+    "archivo": "Semana 1 y 2.docx",
+    "parrafo": 77,
+    "antes": "Responde a los requerimientos de usabilidad y patrones de diseño centrados en el usuario (DCU) descritos en el Capítulo II y III, garantizando la orientación espacial del usuario mediante la barra lateral y los menús expandibles.",
+    "despues": "Retoma patrones de navegación del antecedente para orientar la interfaz Django. La facilidad de uso de los nuevos módulos requiere evaluación propia."
+  },
+  {
+    "archivo": "Semana 1 y 2.docx",
+    "parrafo": 83,
+    "antes": "Agrupa la lógica de negocio para gestionar las peticiones de los trámites y coordinar las acciones entre la interfaz y la base de datos.",
+    "despues": "Agrupa servicios de negocio, reglas académicas, validadores y operaciones con transaction.atomic(); coordina los modelos Django."
+  },
+  {
+    "archivo": "Semana 1 y 2.docx",
+    "parrafo": 85,
+    "antes": "Contiene las clases de persistencia encargadas de conectar con MySQL, ejecutar consultas seguras y realizar transacciones atómicas para los registros académicos",
+    "despues": "Define entidades, relaciones y restricciones mediante el ORM de Django. La conexión se configura en config/ y las transacciones de negocio se delimitan en servicios y vistas."
+  },
+  {
+    "archivo": "Semana 1 y 2.docx",
+    "parrafo": 87,
+    "antes": "Maneja la interfaz de usuario con componentes adaptados y controles de validación visual.",
+    "despues": "Contiene vistas Django y formularios del servidor; las plantillas HTML se encuentran en templates/ y los recursos estáticos en public/static/."
+  },
+  {
+    "archivo": "Semana 1 y 2.docx",
+    "parrafo": 91,
+    "antes": "Aisla y protege el almacenamiento de los comprobantes en formato PDF, evita accesos no autorizados a documentos oficiales y sensibles.",
+    "despues": "Almacena comprobantes sensibles fuera de los recursos públicos. La protección depende también de vistas de descarga que validan rol y propiedad."
+  },
+  {
+    "archivo": "Semana 1 y 2.docx",
+    "parrafo": 93,
+    "antes": "Funciona como el directorio raíz, almacenando archivos de entrada principal y los recursos estáticos.",
+    "despues": "Contiene recursos estáticos en public/static/. El acceso a la aplicación se resuelve mediante URLs y vistas Django, con ASGI o WSGI."
+  },
+  {
+    "archivo": "Semana 1 y 2.docx",
+    "parrafo": 95,
+    "antes": "Permite mantener la calidad del software mediante pruebas automatizadas y la validación de requerimientos de seguridad.",
+    "despues": "Contiene pruebas automatizadas. Su existencia debe distinguirse de una ejecución satisfactoria con fecha, entorno y resultados."
+  },
+  {
+    "archivo": "Semana 1 y 2.docx",
+    "parrafo": 105,
+    "antes": "Implementación de persistencia sólida mediante transacciones ACID en MySQL.",
+    "despues": "Reutilizar la persistencia de la base Django y adaptar sus servicios y modelos MySQL a los nuevos trámites."
+  },
+  {
+    "archivo": "Semana 1 y 2.docx",
+    "parrafo": 108,
+    "antes": "Posibilidad de saltarse restricciones de navegación y vulnerar privilegios de usuario.",
+    "despues": "Riesgo de evasión de controles del cliente; comprobarlo contra la versión evaluada antes de reportarlo como vulnerabilidad."
+  },
+  {
+    "archivo": "Semana 1 y 2.docx",
+    "parrafo": 109,
+    "antes": "Aplicación estricta de un Middleware RBAC (Control de Acceso Basado en Roles) en el backend.",
+    "despues": "Aplicar login_required, rol_requerido y filtros de propiedad y ámbito en las vistas Django."
+  },
+  {
+    "archivo": "Semana 1 y 2.docx",
+    "parrafo": 115,
+    "antes": "Funcionalidad no contemplada.",
+    "despues": "Trazabilidad del prototipo pendiente de respaldar con la fuente consultada."
+  },
+  {
+    "archivo": "Semana 1 y 2.docx",
+    "parrafo": 116,
+    "antes": "Cero visibilidad para rastrear modificaciones, tiempos o acciones del personal administrativo.",
+    "despues": "La falta de evidencia en el prototipo no demuestra ausencia de bitácora en la base Django recibida."
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 62,
+    "antes": "Diseñar y modelar los flujos de trabajo de los trámites correspondientes a la Acreditación de Inglés y el Traspaso de Asignaturas Aprobadas, estructurando las bases funcionales y de seguridad que darán soporte a la especificación de requerimientos de la plataforma en PHP y MySQL.",
+    "despues": "Modelar los flujos de Acreditación de Inglés y Traspaso de Asignaturas (HEP-02), identificando actores, documentos, estados y permisos que guían su adaptación en Django y MySQL."
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 65,
+    "antes": "Mapeo de Flujos Operativos para Acreditación de Inglés: Se estructuró el diagrama de proceso para la validación de constancias externas y certificaciones (tales como EXAVER o CIX). Se definieron los puntos críticos de control donde el estudiante adjunta su comprobante digital y el secretario operador realiza el cotejo con las tablas de equivalencia institucional. ",
+    "despues": "Flujo de Inglés: Se documentan la carga del comprobante por el alumno y la revisión por la secretaria de grupo. Los certificados admitidos y las reglas de acreditación requieren respaldo institucional; el diseño del flujo no acredita su implementación."
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 66,
+    "antes": "Mapeo de Flujos Operativos para Traspaso de Asignaturas: Se modeló el procedimiento de transferencia y equivalencia crediticia para materias cursadas en otros programas educativos o instituciones. Se establecieron las transiciones de estatus para la revisión del kardex de origen y el dictamen colegiado por parte de la coordinación académica.",
+    "despues": "Flujo de Traspaso: Se documentan los datos de procedencia y las equivalencias propuestas, el dictamen de coordinación y la resolución final de Secretaría Académica. La equivalencia requiere revisión académica; no se deriva automáticamente de los créditos."
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 69,
+    "antes": "Estandarización de Procesos Académicos: Se eliminaron las ambigüedades operativas en los nuevos módulos, logrando documentar de forma precisa los estados que adoptará cada solicitud (Solicitado, En Revisión, Dictaminado, Autorizado o Rechazado).",
+    "despues": "Estados: El modelo actual guarda pendiente_academica, pendiente, pendiente_firma, aceptada, rechazada_academica y rechazada. MAPA_ESTATUS_DOCUMENTADO los presenta como Solicitado, En Revisión, Dictaminado, Autorizado o Rechazado; las etiquetas no son valores ENUM de MySQL."
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 70,
+    "antes": "Definición de Dependencias Documentales: Se determinaron los formatos y restricciones físicas y lógicas de los archivos que los usuarios deberán cargar en el sistema (como la restricción estricta de documentos PDF para comprobantes de inglés), sentando las bases técnicas para el desarrollo del almacenamiento seguro.",
+    "despues": "Documentos: El flujo de Inglés contempla comprobante PDF. La revisión actual del código permite documentar validación por contenido, límite de 5 MB, nombre UUID y hash SHA-256; estos mecanismos no autentican la constancia ni prueban que existían durante este periodo."
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 75,
+    "antes": "Descripción: El usuario accede a la plataforma e introduce sus credenciales institucionales.",
+    "despues": "El usuario se autentica con una cuenta de Hephys. Django valida sesión y rol; el inicio de sesión no implica integración con el acceso institucional de la UV."
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 79,
+    "antes": "Para Inglés: El alumno adjunta su constancia o certificación oficial en formato PDF y rechaza cualquier formato no autorizado.",
+    "despues": "Para Inglés: El alumno adjunta el comprobante PDF; la validación del servidor rechaza archivos que incumplen formato, contenido o tamaño."
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 80,
+    "antes": "Para Traspaso: El alumno ingresa el desglose de materias de origen y su equivalencia en la retícula de la FEI.",
+    "despues": "Para Traspaso: El alumno registra procedencia, materias, créditos y calificaciones de origen y una propuesta de destino, sujeta a dictamen."
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 82,
+    "antes": "Para Inglés: El archivo es renombrado automáticamente con un identificador, se almacena y se genera su huella digital.",
+    "despues": "Para Inglés: El diseño prevé un archivo privado con nombre UUID y huella SHA-256. La versión actual incluye este control; la huella verifica integridad, no firma ni autenticidad."
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 83,
+    "antes": "Para Traspaso: Se ejecuta una transacción para asegurar que la inserción simultánea del trámite y su detalle de materias se realice correctamente.",
+    "despues": "Para Traspaso: La versión actual agrupa solicitud, expediente y detalles mediante transaction.atomic(). Su comportamiento y concurrencia deben respaldarse con resultados de pruebas en MySQL."
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 84,
+    "antes": "Paso 5: Revisión y Validación por Secretaría Académica",
+    "despues": "Paso 5 Revisión según el trámite"
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 85,
+    "antes": "Descripción: El secretario o gestor escolar accede a su panel protegido para revisar las solicitudes pendientes.",
+    "despues": "Inglés: la secretaria de grupo revisa solicitudes de sus alumnos. Traspaso: coordinación revisa inicialmente las equivalencias y puede rechazar o turnar el expediente a Secretaría Académica."
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 86,
+    "antes": "Paso 6: Validación Final y Autorización por Coordinación",
+    "despues": "Paso 6 Dictamen y resolución"
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 87,
+    "antes": "Descripción: El coordinador académico evalúa el expediente validado por secretaría y emite la resolución definitiva (Aprobado o Rechazado).",
+    "despues": "Inglés: la secretaria de grupo emite el dictamen. Traspaso: Secretaría Académica emite la resolución final después de la revisión de coordinación; coordinación no sustituye esta autorización."
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 89,
+    "antes": "Descripción: Una vez autorizado el trámite, el sistema actualiza el estatus a AUTORIZADO y habilita la descarga de la constancia u oficio digital firmado para el estudiante, concluyendo el ciclo operativo.",
+    "despues": "La versión actual genera una resolución PDF con hash SHA-256 y descarga protegida. No implementa firma digital ni cifrado del PDF. El estado interno aceptada se presenta como Autorizado."
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 91,
+    "antes": "Tiempos estimados de respuesta",
+    "despues": "Estimaciones de planificación pendientes de validación institucional"
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 95,
+    "antes": "Tiempo Total Estimado",
+    "despues": "Estimación total no medida"
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 105,
+    "antes": "Causas principales de rechazo por trámite",
+    "despues": "Causas propuestas de rechazo sujetas a lineamientos confirmados"
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 108,
+    "antes": "Vigencia expirada: La certificación o examen presentado sobrepasa el periodo de vigencia permitido por la normativa institucional.",
+    "despues": "Vigencia: confirmar en lineamientos institucionales el plazo aplicable antes de utilizarlo como criterio de rechazo."
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 109,
+    "antes": "Nivel o puntaje insuficiente: El puntaje o nivel obtenido en la evaluación externa no satisface el puntaje mínimo requerido en el mapa curricular del programa educativo.",
+    "despues": "Nivel o puntaje: confirmar el umbral exigido por el programa educativo; no se establece aquí una validación automática."
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 110,
+    "antes": "Institución no acreditada: La constancia proviene de un centro de idiomas no reconocido en la tabla de equivalencias oficial de la UV.",
+    "despues": "Institución emisora: cotejar su reconocimiento con la fuente institucional vigente y conservar evidencia de la revisión."
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 112,
+    "antes": "Incompatibilidad de contenidos/créditos: El programa de estudios (syllabus) de la materia de origen no cubre el porcentaje mínimo de coincidencia (ej. 75%-80%) con el programa temático de la FEI.",
+    "despues": "Contenido y créditos: la coordinación debe evaluar la equivalencia con criterios institucionales confirmados; no se establece un porcentaje mínimo sin fuente."
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 113,
+    "antes": "Kárdex no oficial: El historial académico adjunto carece de sello institucional, firma digital o validación de la institución de origen.",
+    "despues": "Documentación académica: confirmar los requisitos de autenticidad y anexos exigidos. El formulario actual de Traspaso registra materias y procedencia; no debe darse por implementada una carga de kárdex."
+  },
+  {
+    "archivo": "Semana 3 y 4.docx",
+    "parrafo": 114,
+    "antes": "Calificación mínima no alcanzada: La asignatura fue acreditada con una calificación inferior a la nota mínima requerida para procesos de equivalencia/revalidación.",
+    "despues": "Calificación: confirmar la nota mínima institucional; el rango técnico de captura no equivale al criterio académico de aceptación."
+  },
+  {
+    "archivo": "Semana 5 y 6.docx",
+    "parrafo": 51,
+    "antes": "Diseñar y documentar formalmente las Historias de Usuario (HU) y los Casos de Abusos (Abuse Stories) para los módulos estratégicos de Acreditación de Inglés y Traspaso de Asignaturas de la plataforma HEPHYS, estableciendo los criterios de aceptación funcionales y las contramedidas de seguridad basadas en OWASP Top 10 e ISO/IEC 27001 para garantizar un desarrollo robusto y protegido por diseño.",
+    "despues": "Documentar las historias de usuario y casos de abuso de los nuevos módulos de Inglés y Traspaso (HEP-03), con criterios verificables para la base Django y MySQL, distinguiendo diseño, implementación y validación."
+  },
+  {
+    "archivo": "Semana 5 y 6.docx",
+    "parrafo": 54,
+    "antes": "Historias de Usuario (HU): Se estructuraron los requerimientos desde la perspectiva de los perfiles del sistema (Estudiante y Personal Administrativo), definiendo los flujos de creación, validación y seguimiento. (Ver Historia de Usuario)",
+    "despues": "Historias de usuario: Se especifican necesidades de alumno, secretaria de grupo, coordinación y Secretaría Académica, con criterios de aceptación para captura, revisión y seguimiento. El documento Historia de Usuario contiene los escenarios; su redacción no acredita su cumplimiento."
+  },
+  {
+    "archivo": "Semana 5 y 6.docx",
+    "parrafo": 55,
+    "antes": "Casos de Abuso (Amenazas y Riesgos): Se identificaron los vectores de ataque más críticos asociados a la manipulación de datos, subida de archivos y control de accesos, vinculando cada escenario con su respectiva solución a implementar. (Ver Casos de Abuso)",
+    "despues": "Casos de abuso: Se describen escenarios de archivos inválidos, manipulación de equivalencias, referencias directas y elevación de privilegios. Cada control propuesto debe vincularse con código y resultados de pruebas. (Ver Casos de Abuso)."
+  },
+  {
+    "archivo": "Semana 5 y 6.docx",
+    "parrafo": 57,
+    "antes": "Alineación con el Diseño Centrado en el Usuario (DCU): Se aseguró que los flujos de interacción descritos en las historias de usuario mantengan la simplicidad y claridad evaluadas positivamente en las pruebas de usabilidad del sistema.",
+    "despues": "Diseño centrado en el usuario: Las historias orientan la claridad de los flujos. Los resultados de usabilidad del prototipo previo no validan los módulos actuales; la evaluación SUS propia corresponde a HEP-21."
+  },
+  {
+    "archivo": "Semana 5 y 6.docx",
+    "parrafo": 58,
+    "antes": "Mitigación de Vulnerabilidades (Security by Design): Se definieron los mecanismos de defensa en la arquitectura para neutralizar los casos de abuso detectados. ",
+    "despues": "Seguridad desde los requisitos: Los casos de abuso definen controles esperados de sesión, rol, propiedad, carga de archivos e integridad. Su documentación no demuestra que las amenazas estén neutralizadas; las pruebas y su evidencia se registran por separado."
+  },
+  {
+    "archivo": "Semana 8.docx",
+    "parrafo": 20,
+    "antes": "24 DE SEPTIEMBRE AL 2 DE OCTUBRE",
+    "despues": "28 DE SEPTIEMBRE AL 2 DE OCTUBRE"
+  },
+  {
+    "archivo": "Semana 8.docx",
+    "parrafo": 42,
+    "antes": "24 DE SEPTIEMBRE AL 2 DE OCTUBRE",
+    "despues": "28 DE SEPTIEMBRE AL 2 DE OCTUBRE"
+  },
+  {
+    "archivo": "Semana 8.docx",
+    "parrafo": 56,
+    "antes": "Diseñar, configurar y documentar los Requerimientos Técnicos y la Interfaz con la Base de Datos Institucional, estableciendo los parámetros de conectividad segura, el uso de objetos de abstracción de datos (PDO) y la persistencia transaccional en MySQL para garantizar la integridad y disponibilidad de la información en la plataforma HEPHYS.",
+    "despues": "Documentar los requerimientos de persistencia y la conexión de Hephys mediante Django ORM y mysqlclient sobre MySQL (HEP-05), revisando configuración, credenciales, consultas y límites transaccionales de la base recibida."
+  },
+  {
+    "archivo": "Semana 8.docx",
+    "parrafo": 58,
+    "antes": "Durante este periodo de dos semanas se llevaron a cabo las siguientes acciones:",
+    "despues": "El reporte corresponde al periodo planificado del 28 de septiembre al 2 de octubre de 2026. Se revisan los siguientes componentes de la base Django:"
+  },
+  {
+    "archivo": "Semana 8.docx",
+    "parrafo": 59,
+    "antes": "Configuración del Módulo de Conexión (config/): Se estructuró el archivo centralizado de configuración de base de datos, implementando el patrón de conexión segura mediante PDO (PHP Data Objects) para asegurar el manejo de excepciones y la compatibilidad con MySQL.",
+    "despues": "Conexión centralizada: config/database.py construye DATABASES y config/settings.py integra la configuración de Django. El backend es django.db.backends.mysql, con mysqlclient y variables de entorno leídas mediante python-decouple."
+  },
+  {
+    "archivo": "Semana 8.docx",
+    "parrafo": 60,
+    "antes": "Implementación de Consultas Preparadas (Prepared Statements): Se definieron los lineamientos técnicos para evitar vulnerabilidades de inyección SQL (SQL Injection), obligando a que todas las consultas de inserción, actualización y consulta de trámites utilicen parámetros enlazados.",
+    "despues": "Consultas: Los modelos se consultan mediante el ORM de Django. Si se incorpora SQL directo, se deben enlazar parámetros, sin concatenar entradas del usuario. La parametrización no equivale a afirmar que toda consulta utiliza preparación nativa en el servidor."
+  },
+  {
+    "archivo": "Semana 8.docx",
+    "parrafo": 61,
+    "antes": "Alineación con el Motor Transaccional InnoDB: Se configuró el soporte para transacciones ACID a nivel de base de datos, indispensable para operaciones complejas como el Traspaso de Asignaturas, donde se requiere la inserción simultánea y atómica del trámite principal y su detalle de materias.",
+    "despues": "Transacciones: InnoDB aporta el motor transaccional; transaction.atomic() delimita las operaciones de negocio. Las claves foráneas comprueban relaciones, pero por sí solas no garantizan atomicidad. Los flujos nuevos requieren pruebas propias."
+  },
+  {
+    "archivo": "Semana 8.docx",
+    "parrafo": 62,
+    "antes": "Aislamiento de Credenciales y Parámetros Sensibles: Se establecieron controles para mantener las credenciales de acceso al servidor de base de datos fuera del control de versiones público, protegiendo la infraestructura institucional.",
+    "despues": "Credenciales: DB_NAME, DB_USER, DB_PASSWORD, DB_HOST y DB_PORT se obtienen de variables de entorno. No se reproducen secretos en el reporte ni se incorporan al control de versiones."
+  },
+  {
+    "archivo": "Semana 8.docx",
+    "parrafo": 64,
+    "antes": "Estandarización de la Persistencia: Se consolidó la separación entre la lógica de negocio (app/controllers/) y las clases de persistencia y consultas (app/models/), cumpliendo estrictamente con la arquitectura limpia en capas establecida para el proyecto.",
+    "despues": "Persistencia en capas: app/models/ define entidades del ORM; app/controllers/ contiene servicios de negocio; app/views/ contiene vistas y formularios; config/ centraliza ajustes y rutas. Se adapta la base recibida, sin atribuir su arquitectura completa como aportación nueva."
+  },
+  {
+    "archivo": "Semana 8.docx",
+    "parrafo": 65,
+    "antes": "Robustez ante Fallos de Conexión: Se integraron bloques de control de excepciones (try-catch) para capturar errores de conectividad o transacciones interrumpidas, permitiendo ejecutar operaciones de reversión (Rollback) automáticas en MySQL.",
+    "despues": "Manejo de fallos: Python emplea try/except y Django transaction.atomic() para revertir cambios de base de datos ante excepciones. Los archivos requieren limpieza explícita; no se revierten automáticamente por el rollback de MySQL."
+  },
+  {
+    "archivo": "Semana 8.docx",
+    "parrafo": 67,
+    "antes": "Parámetros de Configuración del Servidor (PDO / MySQL)",
+    "despues": "Configuración Django ORM y MySQL"
+  },
+  {
+    "archivo": "Semana 8.docx",
+    "parrafo": 68,
+    "antes": "Driver de Conexión: mysql:host=localhost;dbname=hephys_db;charset=utf8mb4",
+    "despues": "Backend: django.db.backends.mysql; driver: mysqlclient. Nombre, host, puerto y usuario se leen de variables de entorno."
+  },
+  {
+    "archivo": "Semana 8.docx",
+    "parrafo": 69,
+    "antes": "Modo de Errores: Configuración estricta de excepciones (PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION).",
+    "despues": "Opciones: charset=utf8mb4 e init_command con STRICT_TRANS_TABLES, NO_ENGINE_SUBSTITUTION y ERROR_FOR_DIVISION_BY_ZERO."
+  },
+  {
+    "archivo": "Semana 8.docx",
+    "parrafo": 70,
+    "antes": "Emulación de Consultas: Desactivada (PDO::ATTR_EMULATE_PREPARES => false) para forzar la validación nativa de tipos por parte del motor de base de datos.",
+    "despues": "Aislamiento: read committed. DB_SSL activa ssl_mode=REQUIRED y DB_SSL_CA permite indicar una CA; la configuración no prueba por sí misma una conexión TLS verificada."
+  },
+  {
+    "archivo": "Semana 8.docx",
+    "parrafo": 79,
+    "antes": "Uso obligatorio de Prepared Statements en app/models/",
+    "despues": "ORM Django; parámetros enlazados cuando se requiera SQL directo."
+  },
+  {
+    "archivo": "Semana 8.docx",
+    "parrafo": 80,
+    "antes": "Neutralizar intentos de manipulación de sintaxis SQL a través de formularios.",
+    "despues": "Evitar la concatenación de datos externos en SQL; verificar cada consulta directa."
+  },
+  {
+    "archivo": "Semana 8.docx",
+    "parrafo": 82,
+    "antes": "Soporte para transacciones ACID mediante InnoDB.",
+    "despues": "InnoDB y bloques transaction.atomic() en operaciones de negocio."
+  },
+  {
+    "archivo": "Semana 8.docx",
+    "parrafo": 83,
+    "antes": "Garantizar que los registros relacionales (ej. trámites y sus detalles) no queden incompletos o huérfanos.",
+    "despues": "Revertir la operación completa ante fallos; documentar pruebas y limpieza de archivos."
+  },
+  {
+    "archivo": "Semana 8.docx",
+    "parrafo": 85,
+    "antes": "Bloqueos de lectura/escritura gestionados por MySQL.",
+    "despues": "select_for_update() en servicios que requieren bloqueo, dentro de transacciones."
+  },
+  {
+    "archivo": "Semana 8.docx",
+    "parrafo": 86,
+    "antes": "Evitar conflictos cuando múltiples secretarios o estudiantes actualicen estatus simultáneamente.",
+    "despues": "Coordinar actualizaciones concurrentes; su eficacia debe comprobarse en MySQL con pruebas específicas."
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 57,
+    "antes": "Diseñar y documentar el Modelo Relacional en MySQL para la plataforma HEPHYS, estructurando las tablas correspondientes a usuarios, trámites, equivalencias y bitácoras transaccionales con soporte ACID, con el fin de garantizar la persistencia segura, la integridad referencial y la trazabilidad de las operaciones académicas.",
+    "despues": "Revisar y documentar el modelo relacional de Hephys mediante modelos y migraciones Django sobre MySQL (HEP-06), distinguiendo entidades heredadas, cambios propios y tablas añadidas después de este periodo."
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 60,
+    "antes": "Normalización del Esquema Relacional: Se diseñaron las tablas base en MySQL para separar la lógica de los usuarios, los trámites generales, los detalles específicos de traspasos y los registros de auditoría, evitando redundancias y anomalías en la actualización de datos.",
+    "despues": "Modelo de datos: Se documentan los modelos User, Estudiante, Solicitud y BitacoraTransaccional y sus relaciones. Las migraciones representan la evolución del esquema; el anexo muestra campos de la versión actual y no sustituye un diccionario completo."
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 61,
+    "antes": "Integridad Transaccional (ACID): Se configuraron las relaciones mediante claves foráneas y restricciones de motor (InnoDB) para asegurar que los registros complejos se ejecuten de manera atómica. ",
+    "despues": "Integridad: Las relaciones y restricciones se separan de la atomicidad de negocio. InnoDB y claves foráneas no ejecutan por sí solos una operación compuesta; los servicios Django utilizan transaction.atomic() y necesitan pruebas de rollback y concurrencia."
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 62,
+    "antes": "Mecanismos de Trazabilidad y Control de Folios: Se integraron campos únicos para los folios de seguimiento y una tabla de bitácora transaccional para auditar cada cambio de estatus realizado por el personal autorizado.",
+    "despues": "Seguimiento: Solicitud dispone de un folio y de movimientos en BitacoraTransaccional. El modelo actual registra estatus anterior y nuevo, usuario y fecha; su cobertura debe comprobarse para cada operación."
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 65,
+    "antes": "Consistencia de Datos Académicos: Se eliminó la dependencia de almacenamientos volátiles o del navegador (localStorage), consolidando una base de datos relacional robusta que protege la información institucional de la FEI.",
+    "despues": "Persistencia: La base Django recibida ya utiliza MySQL. La aportación consiste en revisar, documentar y adaptar el esquema a los nuevos flujos; no se presenta la persistencia heredada como una migración propia desde localStorage."
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 66,
+    "antes": "Soporte para Auditoría Institucional: Se estableció el registro automatizado de movimientos (logs), permitiendo conocer de forma exacta qué usuario, en qué fecha y bajo qué estatus procesó una solicitud.",
+    "despues": "Trazabilidad: La bitácora permite consultar movimientos registrados. Sus restricciones de aplicación no equivalen a inmutabilidad de MySQL ni a una auditoría completa certificada."
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 69,
+    "antes": "Tabla: usuarios",
+    "despues": "Tabla usuarios"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 70,
+    "antes": "Almacena la información institucional de los actores del sistema (estudiantes, secretarios y coordinadores), vinculada a sus roles para el control de acceso.",
+    "despues": "Modelo User de Django; los datos académicos se relacionan mediante Estudiante."
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 71,
+    "antes": "id_usuario (INT, PK, Auto_Increment)",
+    "despues": "id (clave primaria automática de Django)"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 72,
+    "antes": "matricula_o_nomina (VARCHAR(20), UNIQUE)",
+    "despues": "username (VARCHAR(150), UNIQUE; matrícula o nómina)"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 73,
+    "antes": "nombre (VARCHAR(100))",
+    "despues": "first_name y last_name (VARCHAR(150) cada uno)"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 74,
+    "antes": "correo (VARCHAR(100))",
+    "despues": "email (VARCHAR(254)); password (hash gestionado por Django)"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 75,
+    "antes": "rol (ENUM('estudiante', 'secretario', 'coordinador'))",
+    "despues": "rol (VARCHAR(20)): alumno, secretaria_grupo, coordinador, administrador"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 76,
+    "antes": "Tabla: tramites",
+    "despues": "Tabla tramites"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 77,
+    "antes": "Representa la solicitud general creada por el estudiante (núcleo del flujo operativo).",
+    "despues": "Modelo Solicitud; estudiante_id referencia Estudiante, no directamente usuarios."
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 78,
+    "antes": "id_tramite (INT, PK, Auto_Increment)",
+    "despues": "id (clave primaria automática de Django)"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 79,
+    "antes": "id_usuario (INT, FK -> usuarios.id_usuario)",
+    "despues": "estudiante_id (FK a Estudiante)"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 80,
+    "antes": "tipo_tramite (ENUM('ingles', 'traspaso', 'constancia', 'justificante'))",
+    "despues": "tipo_tramite (VARCHAR(20)): extraordinario, suficiencia, baja, alta, constancia, justificante, ingles, traspaso"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 81,
+    "antes": "estatus (ENUM('Solicitado', 'En Revisión', 'Dictaminado', 'Autorizado', 'Rechazado'))",
+    "despues": "estado (VARCHAR(20)): pendiente_academica, rechazada_academica, pendiente, pendiente_firma, aceptada, rechazada"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 82,
+    "antes": "folio (VARCHAR(50), UNIQUE)",
+    "despues": "folio (VARCHAR(50), UNIQUE; admite NULL en el modelo)"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 83,
+    "antes": "archivo_comprobante (VARCHAR(255))",
+    "despues": "documento_resolucion (FileField) y hash_resolucion (VARCHAR(64)); comprobante de Inglés en tabla separada"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 84,
+    "antes": "fecha_creacion (TIMESTAMP, DEFAULT CURRENT_TIMESTAMP)",
+    "despues": "fecha_solicitud (DateTimeField, auto_now_add)"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 85,
+    "antes": "fecha_actualizacion (TIMESTAMP, ON UPDATE CURRENT_TIMESTAMP)",
+    "despues": "fecha_actualizacion (DateTimeField, auto_now)"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 86,
+    "antes": "Tabla: detalle_traspasos (Específica para Traspaso de Asignaturas)",
+    "despues": "Tablas traspasos y detalles_traspaso de la versión actual"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 87,
+    "antes": "Almacena de forma normalizada el desglose de materias de origen y su propuesta de equivalencia en la retícula de la FEI.",
+    "despues": "Añadidas en migración 0005, posterior al periodo; la antigua detalle_traspasos se eliminó en 0003."
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 88,
+    "antes": "id_detalle (INT, PK, Auto_Increment)",
+    "despues": "traspasos: id, solicitud_id (OneToOne con tramites), institucion_origen y carrera_origen (VARCHAR(200))"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 89,
+    "antes": "id_tramite (INT, FK -> tramites.id_tramite, ON DELETE CASCADE)",
+    "despues": "detalles_traspaso: id, traspaso_id (FK a traspasos con CASCADE)"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 90,
+    "antes": "materia_origen (VARCHAR(150))",
+    "despues": "materia_origen (VARCHAR(200)) y clave_origen (VARCHAR(50))"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 91,
+    "antes": "institucion_origen (VARCHAR(150))",
+    "despues": "Procedencia institucional en traspasos; creditos_origen en detalles_traspaso"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 92,
+    "antes": "calificacion_origen (DECIMAL(5,2))",
+    "despues": "calificacion_origen (DECIMAL(5,2), rango técnico 0 a 100)"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 93,
+    "antes": "materia_equivalente_fei (VARCHAR(150))",
+    "despues": "materia_destino_nombre (VARCHAR(200)) y materia_equivalente_id (FK opcional a ExperienciaEducativa)"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 94,
+    "antes": "creditos (INT)",
+    "despues": "creditos_destino opcional; estado_equivalencia: pendiente, equivalente, no_equivalente"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 95,
+    "antes": "Tabla: bitacora_transaccional (Trazabilidad y Auditoría ACID)",
+    "despues": "Tabla bitacora_transaccional"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 96,
+    "antes": "Registra cada cambio de estatus y acción administrativa para cumplir con la trazabilidad institucional.",
+    "despues": "Modelo BitacoraTransaccional; registro de movimientos con restricciones de modificación en la aplicación."
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 97,
+    "antes": "id_bitacora (INT, PK, Auto_Increment)",
+    "despues": "id (clave primaria automática de Django)"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 98,
+    "antes": "id_tramite (INT, FK -> tramites.id_tramite)",
+    "despues": "id_tramite (columna FK a tramites.id; on_delete=PROTECT en Django)"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 99,
+    "antes": "id_usuario_responsable (INT, FK -> usuarios.id_usuario)",
+    "despues": "id_usuario_responsable (FK a usuarios.id; nullable, on_delete=SET_NULL)"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 100,
+    "antes": "estatus_anterior (VARCHAR(50))",
+    "despues": "estatus_anterior (VARCHAR(50), puede estar vacío)"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 101,
+    "antes": "estatus_nuevo (VARCHAR(50))",
+    "despues": "estatus_nuevo (VARCHAR(50))"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 102,
+    "antes": "comentarios (TEXT)",
+    "despues": "comentarios (TEXT)"
+  },
+  {
+    "archivo": "Semana 9 y 10.docx",
+    "parrafo": 103,
+    "antes": "fecha_movimiento (TIMESTAMP, DEFAULT CURRENT_TIMESTAMP)",
+    "despues": "fecha_movimiento (DateTimeField, auto_now_add)"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 57,
+    "antes": "Diseñar, configurar e implementar la arquitectura en PHP orientada a objetos, integrando la capa de persistencia segura mediante PDO (PHP Data Objects) y un Middleware de Control de Acceso Basado en Roles (RBAC) en la capa de controladores, para asegurar el aislamiento de privilegios y la correcta gestión de las peticiones en la plataforma HEPHYS.",
+    "despues": "Revisar y adaptar la arquitectura Django, el ORM sobre MySQL y el control de acceso por roles de Hephys (HEP-08), identificando componentes heredados, cambios propios y verificaciones pendientes."
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 59,
+    "antes": "Durante este periodo de dos semanas se llevaron a cabo las siguientes acciones:",
+    "despues": "El periodo planificado es del 26 al 30 de octubre de 2026. La tarjeta HEP-08 continúa En Proceso; los siguientes componentes describen la arquitectura revisada, sin darla por cerrada:"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 60,
+    "antes": "Estructuración Modular por Capas: Se consolidó la separación de responsabilidades dentro del repositorio, distribuyendo los componentes entre la configuración de base de datos (config/), los modelos de persistencia (app/models/) y los controladores de lógica de negocio (app/controllers/). ",
+    "despues": "Distribución de responsabilidades: config/ contiene ajustes y URLs; app/models/ define modelos ORM; app/controllers/ contiene servicios; app/views/ contiene vistas y formularios. templates/ y public/static/ proporcionan HTML, CSS y JavaScript."
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 61,
+    "antes": "Implementación de la Capa de Persistencia con PDO: Se desarrolló la conexión centralizada hacia MySQL utilizando sentencias preparadas (Prepared Statements) para prevenir ataques de inyección SQL y garantizar un manejo robusto de excepciones.",
+    "despues": "Persistencia Django: config/database.py centraliza la conexión MySQL mediante mysqlclient. El ORM parametriza los valores de las consultas; transaction.atomic() agrupa cambios de negocio y select_for_update() bloquea filas en operaciones que lo requieren."
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 62,
+    "antes": "Diseño e Integración del Middleware RBAC: Se programó una capa de intermediación (Middleware) en los controladores encargada de interceptar cada petición HTTP, verificar la sesión activa del usuario y validar si su rol asignado (estudiante, secretario, coordinador, administrador) cuenta con los permisos necesarios para acceder al recurso solicitado.",
+    "despues": "Autorización: rol_requerido combina login_required con la comprobación de request.user.rol. Las vistas aplican además filtros de propiedad y ámbito. El middleware de auditoría no sustituye estas comprobaciones. Los roles internos son alumno, secretaria_grupo, coordinador y administrador."
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 64,
+    "antes": "Superación del Modelo Previo: Se eliminó la dependencia de la gestión de rutas y estado en el cliente (React), trasladando la seguridad crítica al servidor para evitar escalamientos de privilegios.",
+    "despues": "Base y aportación: El prototipo React es un antecedente distinto de la base Django recibida. Se revisan y adaptan controles del servidor y se incorporan nuevos módulos; no se atribuye la arquitectura completa al trabajo de esta semana."
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 65,
+    "antes": "Centralización del Control de Seguridad: Se estandarizó la validación de credenciales, asegurando que cualquier intento de acceso anómalo o manipulación de rutas sea interceptado antes de ejecutar operaciones sobre la base de datos.",
+    "despues": "Validación pendiente: La existencia de controles y pruebas no acredita una ejecución satisfactoria ni la ausencia de vulnerabilidades. Deben conservarse versión de código, entorno y resultados. Trello mantiene HEP-08 abierto hasta completar sus criterios y evidencia."
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 67,
+    "antes": "Estructura de Tablas Principales",
+    "despues": "Anexo técnico de la versión actual"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 68,
+    "antes": "Tabla: usuarios",
+    "despues": "Tabla usuarios"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 69,
+    "antes": "Almacena la información institucional de los actores del sistema (estudiantes, secretarios y coordinadores), vinculada a sus roles para el control de acceso.",
+    "despues": "Modelo User de Django; los datos académicos se relacionan mediante Estudiante."
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 70,
+    "antes": "id_usuario (INT, PK, Auto_Increment)",
+    "despues": "id (clave primaria automática de Django)"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 71,
+    "antes": "matricula_o_nomina (VARCHAR(20), UNIQUE)",
+    "despues": "username (VARCHAR(150), UNIQUE; matrícula o nómina)"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 72,
+    "antes": "nombre (VARCHAR(100))",
+    "despues": "first_name y last_name (VARCHAR(150) cada uno)"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 73,
+    "antes": "correo (VARCHAR(100))",
+    "despues": "email (VARCHAR(254)); password (hash gestionado por Django)"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 74,
+    "antes": "rol (ENUM('estudiante', 'secretario', 'coordinador'))",
+    "despues": "rol (VARCHAR(20)): alumno, secretaria_grupo, coordinador, administrador"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 75,
+    "antes": "Tabla: tramites",
+    "despues": "Tabla tramites"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 76,
+    "antes": "Representa la solicitud general creada por el estudiante (núcleo del flujo operativo).",
+    "despues": "Modelo Solicitud; estudiante_id referencia Estudiante, no directamente usuarios."
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 77,
+    "antes": "id_tramite (INT, PK, Auto_Increment)",
+    "despues": "id (clave primaria automática de Django)"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 78,
+    "antes": "id_usuario (INT, FK -> usuarios.id_usuario)",
+    "despues": "estudiante_id (FK a Estudiante)"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 79,
+    "antes": "tipo_tramite (ENUM('ingles', 'traspaso', 'constancia', 'justificante'))",
+    "despues": "tipo_tramite (VARCHAR(20)): extraordinario, suficiencia, baja, alta, constancia, justificante, ingles, traspaso"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 80,
+    "antes": "estatus (ENUM('Solicitado', 'En Revisión', 'Dictaminado', 'Autorizado', 'Rechazado'))",
+    "despues": "estado (VARCHAR(20)): pendiente_academica, rechazada_academica, pendiente, pendiente_firma, aceptada, rechazada"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 81,
+    "antes": "folio (VARCHAR(50), UNIQUE)",
+    "despues": "folio (VARCHAR(50), UNIQUE; admite NULL en el modelo)"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 82,
+    "antes": "archivo_comprobante (VARCHAR(255))",
+    "despues": "documento_resolucion (FileField) y hash_resolucion (VARCHAR(64)); comprobante de Inglés en tabla separada"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 83,
+    "antes": "fecha_creacion (TIMESTAMP, DEFAULT CURRENT_TIMESTAMP)",
+    "despues": "fecha_solicitud (DateTimeField, auto_now_add)"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 84,
+    "antes": "fecha_actualizacion (TIMESTAMP, ON UPDATE CURRENT_TIMESTAMP)",
+    "despues": "fecha_actualizacion (DateTimeField, auto_now)"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 85,
+    "antes": "Tabla: detalle_traspasos (Específica para Traspaso de Asignaturas)",
+    "despues": "Tablas traspasos y detalles_traspaso de la versión actual"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 86,
+    "antes": "Almacena de forma normalizada el desglose de materias de origen y su propuesta de equivalencia en la retícula de la FEI.",
+    "despues": "Añadidas en migración 0005, posterior al periodo; la antigua detalle_traspasos se eliminó en 0003."
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 87,
+    "antes": "id_detalle (INT, PK, Auto_Increment)",
+    "despues": "traspasos: id, solicitud_id (OneToOne con tramites), institucion_origen y carrera_origen (VARCHAR(200))"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 88,
+    "antes": "id_tramite (INT, FK -> tramites.id_tramite, ON DELETE CASCADE)",
+    "despues": "detalles_traspaso: id, traspaso_id (FK a traspasos con CASCADE)"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 89,
+    "antes": "materia_origen (VARCHAR(150))",
+    "despues": "materia_origen (VARCHAR(200)) y clave_origen (VARCHAR(50))"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 90,
+    "antes": "institucion_origen (VARCHAR(150))",
+    "despues": "Procedencia institucional en traspasos; creditos_origen en detalles_traspaso"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 91,
+    "antes": "calificacion_origen (DECIMAL(5,2))",
+    "despues": "calificacion_origen (DECIMAL(5,2), rango técnico 0 a 100)"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 92,
+    "antes": "materia_equivalente_fei (VARCHAR(150))",
+    "despues": "materia_destino_nombre (VARCHAR(200)) y materia_equivalente_id (FK opcional a ExperienciaEducativa)"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 93,
+    "antes": "creditos (INT)",
+    "despues": "creditos_destino opcional; estado_equivalencia: pendiente, equivalente, no_equivalente"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 94,
+    "antes": "Tabla: bitacora_transaccional (Trazabilidad y Auditoría ACID)",
+    "despues": "Tabla bitacora_transaccional"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 95,
+    "antes": "Registra cada cambio de estatus y acción administrativa para cumplir con la trazabilidad institucional.",
+    "despues": "Modelo BitacoraTransaccional; registro de movimientos con restricciones de modificación en la aplicación."
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 96,
+    "antes": "id_bitacora (INT, PK, Auto_Increment)",
+    "despues": "id (clave primaria automática de Django)"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 97,
+    "antes": "id_tramite (INT, FK -> tramites.id_tramite)",
+    "despues": "id_tramite (columna FK a tramites.id; on_delete=PROTECT en Django)"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 98,
+    "antes": "id_usuario_responsable (INT, FK -> usuarios.id_usuario)",
+    "despues": "id_usuario_responsable (FK a usuarios.id; nullable, on_delete=SET_NULL)"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 99,
+    "antes": "estatus_anterior (VARCHAR(50))",
+    "despues": "estatus_anterior (VARCHAR(50), puede estar vacío)"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 100,
+    "antes": "estatus_nuevo (VARCHAR(50))",
+    "despues": "estatus_nuevo (VARCHAR(50))"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 101,
+    "antes": "comentarios (TEXT)",
+    "despues": "comentarios (TEXT)"
+  },
+  {
+    "archivo": "Semana 12.docx",
+    "parrafo": 102,
+    "antes": "fecha_movimiento (TIMESTAMP, DEFAULT CURRENT_TIMESTAMP)",
+    "despues": "fecha_movimiento (DateTimeField, auto_now_add)"
+  },
+  {
+    "archivo": "Casos de Abuso.docx",
+    "parrafo": 71,
+    "antes": "Validación binaria estricta en el backend para verificar el tipo real del archivo y almacenamiento aislado con nombres generados por UUID y hash SHA-256.",
+    "despues": "Control esperado en Django: validar extensión, contenido y tamaño del PDF; guardar con nombre UUID y hash SHA-256 fuera de los estáticos; autorizar cada descarga. Estos controles no detectan por sí solos una constancia académica falsificada: su autenticidad requiere cotejo institucional (HEP-09/10)."
+  },
+  {
+    "archivo": "Casos de Abuso.docx",
+    "parrafo": 76,
+    "antes": "Restricción única en base de datos mediante índices unicos en los números de folio/certificado y validación relacional previa por parte del secretario operador.",
+    "despues": "Control propuesto: verificar autenticidad y reutilización del certificado con la fuente institucional. ComprobanteIngles guarda archivo y hash, pero no contiene un folio de certificado con restricción UNIQUE. El bloqueo de solicitudes activas por alumno no evita reutilización entre alumnos (HEP-09/10)."
+  },
+  {
+    "archivo": "Casos de Abuso.docx",
+    "parrafo": 82,
+    "antes": "Uso de transacciones ACID en MySQL (InnoDB) y validación estricta en el servidor de los catálogos oficiales de asignaturas, ignorando cualquier valor manipulado en la petición del cliente.",
+    "despues": "Control en Django: validar datos y permisos en formularios y servicios, y someter la equivalencia al dictamen de coordinación. transaction.atomic() y las restricciones de MySQL preservan consistencia; no detectan por sí solas una equivalencia académica fraudulenta (HEP-12/13/20)."
+  },
+  {
+    "archivo": "Casos de Abuso.docx",
+    "parrafo": 90,
+    "antes": "Implementación del Middleware de Control de Acceso Basado en Roles (RBAC) y verificación obligatoria de propiedad en el controlador (app/controllers/), asegurando que el ID del usuario autenticado en la sesión coincida con el propietario del trámite consultado.",
+    "despues": "Control en Django: login_required y rol_requerido, más filtros de propiedad y ámbito en cada vista de detalle, descarga o actualización. Un rol válido no autoriza cualquier expediente. Comprobar solicitudes ajenas con distintos usuarios; no basta ocultar enlaces ni usar folios aleatorios (HEP-08/15)."
+  },
+  {
+    "archivo": "Casos de Abuso.docx",
+    "parrafo": 96,
+    "antes": "Gestión de sesiones seguras en el servidor y validación de permisos centralizada en el backend antes de renderizar vistas administrativas o ejecutar consultas de actualización de estatus.",
+    "despues": "Control en Django: sesión gestionada en servidor, rol leído de User.rol y comprobaciones antes de cada acción. Probar acceso sin sesión, cierre de sesión, rol incorrecto e intento de enviar un rol desde el cliente. Conservar resultados; las cookies de sesión seguras requieren configuración y verificación del despliegue (HEP-08/16)."
+  },
+  {
+    "archivo": "Historia de Usuario.docx",
+    "parrafo": 85,
+    "antes": "HU-19. Remitir expediente a coordinación9",
+    "despues": "HU-19. Recibir el dictamen de coordinación"
+  },
+  {
+    "archivo": "Historia de Usuario.docx",
+    "parrafo": 197,
+    "antes": "HU-19. Remitir expediente a coordinación",
+    "despues": "HU-19. Recibir el dictamen de coordinación"
+  },
+  {
+    "archivo": "Historia de Usuario.docx",
+    "parrafo": 198,
+    "antes": "Como personal de secretaría, quiero remitir una solicitud revisada a coordinación académica para que continúe el proceso de resolución.",
+    "despues": "Como Secretaría Académica, quiero recibir el Traspaso revisado por coordinación para emitir la resolución final de mi competencia."
+  },
+  {
+    "archivo": "Historia de Usuario.docx",
+    "parrafo": 200,
+    "antes": "Dado que la solicitud está lista para remitir, cuando confirmo la acción, entonces aparece en la bandeja de coordinación.",
+    "despues": "Dado que coordinación dictaminó el expediente de Traspaso, cuando lo turna, entonces Secretaría Académica puede revisarlo en el estado interno pendiente."
+  },
+  {
+    "archivo": "Historia de Usuario.docx",
+    "parrafo": 201,
+    "antes": "Dado que faltan condiciones para la remisión, cuando intento confirmarla, entonces recibo una explicación de lo pendiente.",
+    "despues": "Dado que falta el dictamen de coordinación, cuando se intenta emitir la resolución final, entonces el servidor rechaza la transición no permitida."
+  },
+  {
+    "archivo": "Historia de Usuario.docx",
+    "parrafo": 88,
+    "antes": "HU-20. Aprobar una solicitud10",
+    "despues": "HU-20. Dictaminar equivalencias y turnar Traspaso"
+  },
+  {
+    "archivo": "Historia de Usuario.docx",
+    "parrafo": 203,
+    "antes": "HU-20. Aprobar una solicitud",
+    "despues": "HU-20. Dictaminar equivalencias y turnar Traspaso"
+  },
+  {
+    "archivo": "Historia de Usuario.docx",
+    "parrafo": 204,
+    "antes": "Como personal autorizado de coordinación, quiero aprobar una solicitud que cumple los requisitos para comunicar una resolución favorable.",
+    "despues": "Como coordinación académica, quiero dictaminar las equivalencias de Traspaso y turnar el expediente a Secretaría Académica para que esta emita la resolución final."
+  },
+  {
+    "archivo": "Historia de Usuario.docx",
+    "parrafo": 206,
+    "antes": "Dado que tengo un expediente apto para resolver, cuando selecciono “Aprobar” y confirmo, entonces su resultado queda registrado.",
+    "despues": "Dado un Traspaso en pendiente_academica, cuando coordinación registra el dictamen y las equivalencias y confirma, entonces se guardan sus datos y la solicitud pasa a pendiente para Secretaría Académica."
+  },
+  {
+    "archivo": "Historia de Usuario.docx",
+    "parrafo": 207,
+    "antes": "Dado que la solicitud ya está resuelta, cuando vuelvo al expediente, entonces puedo consultar la resolución registrada.",
+    "despues": "Dado que el expediente ya fue turnado o resuelto, cuando se repite el dictamen inicial, entonces el servidor impide la transición inválida."
+  },
+  {
+    "archivo": "Historia de Usuario.docx",
+    "parrafo": 209,
+    "antes": "Como personal autorizado de coordinación, quiero rechazar una solicitud que no procede y registrar su motivo para comunicar una resolución fundamentada.",
+    "despues": "Como coordinación académica, quiero rechazar un expediente de Traspaso improcedente y registrar su motivo para comunicar el dictamen de mi etapa."
+  },
+  {
+    "archivo": "Historia de Usuario.docx",
+    "parrafo": 211,
+    "antes": "Dado que tengo un expediente apto para resolver, cuando selecciono “Rechazar” e ingreso el motivo, entonces queda registrado el resultado.",
+    "despues": "Dado un Traspaso en pendiente_academica, cuando coordinación confirma el rechazo con motivo, entonces la solicitud pasa a rechazada_academica y conserva responsable y fecha."
+  },
+  {
+    "archivo": "Historia de Usuario.docx",
+    "parrafo": 231,
+    "antes": "Como usuario autorizado de auditoría, quiero consultar movimientos de las solicitudes para revisar qué acciones fueron realizadas y cuándo.",
+    "despues": "Como Secretaría Académica o personal autorizado en su ámbito, quiero consultar movimientos de solicitudes para identificar las acciones registradas y sus responsables."
+  }
+]

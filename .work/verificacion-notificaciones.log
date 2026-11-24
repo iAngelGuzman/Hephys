@@ -1,0 +1,158 @@
+Creating test database for alias 'default'...
+
+....[ERROR] django.request: Internal Server Error: /solicitudes/ingles/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 18, in wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\views\tramites.py", line 92, in solicitar_ingles
+    crear_solicitud_ingles(estudiante, form)
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\servicios_solicitud.py", line 446, in crear_solicitud_ingles
+    comprobante.save()
+  File "C:\Users\JoseANG3L\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1198, in _execute_mock_call
+    raise effect
+RuntimeError: fallo simulado
+.[ERROR] django.request: Internal Server Error: /solicitudes/ingles/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 18, in wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\views\tramites.py", line 92, in solicitar_ingles
+    crear_solicitud_ingles(estudiante, form)
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\servicios_solicitud.py", line 441, in crear_solicitud_ingles
+    comprobante.archivo.save(
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\db\models\fields\files.py", line 98, in save
+    self.name = self.storage.save(name, content, max_length=self.field.max_length)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1198, in _execute_mock_call
+    raise effect
+OSError: sin espacio
+.[WARNING] django.request: Forbidden (Permission denied): /solicitudes/ingles/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /solicitudes/ingles/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+.[WARNING] django.request: Not Found: /estudiante/ver-comprobante-ingles/5/
+..[WARNING] django.request: Not Found: /estudiante/ver-comprobante-ingles/7/
+.[WARNING] django.security.csrf: Forbidden (CSRF cookie not set.): /solicitudes/ingles/
+.[WARNING] django.request: Not Found: /estudiante/ver-comprobante-ingles/9/
+..[WARNING] django.request: Forbidden (Permission denied): /secretaria/aprobar/10/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+...[ERROR] django.request: Internal Server Error: /secretaria/aprobar/13/
+.[WARNING] django.request: Conflict: /secretaria/aprobar/14/
+.[WARNING] django.request: Not Found: /secretaria/aprobar/15/
+.[WARNING] django.request: Not Found: /estudiante/ver-resolucion/16/
+..[WARNING] django.request: Not Found: /estudiante/ver-resolucion/18/
+.[WARNING] django.request: Conflict: /administrador/aprobar/19/
+.[WARNING] django.request: Not Found: /estudiante/ver-resolucion/20/
+.[WARNING] django.request: Not Found: /estudiante/ver-resolucion/21/
+.[WARNING] django.request: Conflict: /administrador/aprobar/22/
+..[WARNING] django.request: Forbidden (Permission denied): /coordinacion/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /coordinacion/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+..[WARNING] django.request: Not Found: /coordinacion/traspaso/25/
+...............[WARNING] django.request: Bad Request: /administrador/rechazar/33/
+.[WARNING] django.request: Method Not Allowed (GET): /administrador/rechazar/34/
+..[WARNING] django.request: Conflict: /administrador/rechazar/36/
+.[WARNING] django.request: Too Many Requests: /login/
+.[WARNING] django.request: Too Many Requests: /login/
+.[WARNING] django.request: Too Many Requests: /login/
+.......
+----------------------------------------------------------------------
+Ran 57 tests in 9.955s
+
+OK
+Destroying test database for alias 'default'...
+
+Found 57 test(s).
+System check identified no issues (0 silenced).

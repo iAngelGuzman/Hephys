@@ -1,0 +1,60 @@
+{% extends "estudiante/base_alumno.html" %}
+{% load static navegacion %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'solicitud/css/ingles.css' %}" />
+{% endblock %}
+
+{% block content %}
+<section class="tramite-form">
+  <h1>{% titulo_pagina %}</h1>
+  <p>
+    Adjunta tu comprobante de acreditación de Inglés en PDF, legible y sin
+    contraseña. Podrás consultar el estado del trámite en Mis solicitudes.
+    Solo tú, tu secretaría de grupo y la Secretaría Académica pueden consultar
+    el comprobante.
+  </p>
+
+  <form method="post" enctype="multipart/form-data" novalidate>
+    {% csrf_token %}
+
+    {% if form.non_field_errors %}
+    <div class="mensaje mensaje--error" role="alert">
+      {{ form.non_field_errors }}
+    </div>
+    {% endif %}
+
+    <div class="campo">
+      <label for="{{ form.comprobante.id_for_label }}">
+        {{ form.comprobante.label }}
+      </label>
+      {{ form.comprobante }}
+      <small>Formato PDF, máximo 5 MB. Verifica que se lean todos los datos.</small>
+      {% if form.comprobante.errors %}
+      <div class="mensaje mensaje--error" role="alert">
+        {{ form.comprobante.errors.0 }}
+      </div>
+      {% endif %}
+    </div>
+
+    <div class="campo">
+      <label for="{{ form.observaciones.id_for_label }}">
+        {{ form.observaciones.label }}
+      </label>
+      {{ form.observaciones }}
+      {% if form.observaciones.errors %}
+      <div class="mensaje mensaje--error" role="alert">
+        {{ form.observaciones.errors.0 }}
+      </div>
+      {% endif %}
+    </div>
+
+    <div class="acciones">
+      <a href="{% url 'solicitud:lista_tramites' %}" class="btn-secundario">
+        Cancelar
+      </a>
+      <button type="submit" class="btn-primario">Enviar solicitud</button>
+    </div>
+  </form>
+</section>
+{% endblock %}

@@ -4,7 +4,7 @@
  * reemplazan la tabla, la paginación, el texto de resultados y el JSON del
  * modal de detalle, sin recargar toda la página.
  */
-document.addEventListener("DOMContentLoaded", function () {
+CicloPagina.registrar(function (signal) {
   const formulario = document.getElementById("filtros");
   if (!formulario) return;
 
@@ -15,6 +15,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // Partes de la página que cambian con cada búsqueda.
   const IDS_A_REEMPLAZAR = [
+    "cabecera-solicitudes",
     "tabla-solicitudes",
     "paginacion-contenedor",
     "texto-resultados",
@@ -22,25 +23,39 @@ document.addEventListener("DOMContentLoaded", function () {
   ];
 
   let temporizador;
+  let solicitud;
+
+  signal.addEventListener("abort", () => {
+    clearTimeout(temporizador);
+    solicitud?.abort();
+  }, { once: true });
 
   function parametros(pagina) {
     const datos = new URLSearchParams();
     if (busqueda.value.trim()) datos.set("busqueda", busqueda.value.trim());
     if (tipo.value) datos.set("tipo", tipo.value);
     if (estado.value) datos.set("estado", estado.value);
+    const orden = formulario.elements.orden?.value;
+    if (orden) {
+      datos.set("orden", orden);
+      datos.set("direccion", formulario.elements.direccion.value);
+    }
     if (pagina > 1) datos.set("page", pagina);
     return datos.toString();
   }
 
   function filtrar(pagina = 1) {
     clearTimeout(temporizador);
+    solicitud?.abort();
     temporizador = setTimeout(function () {
       const consulta = parametros(pagina);
       const destino = consulta ? url + "?" + consulta : url;
 
-      fetch(destino, { headers: { "X-Requested-With": "XMLHttpRequest" } })
+      solicitud = new AbortController();
+      fetch(destino, { headers: { "X-Requested-With": "XMLHttpRequest" }, signal: solicitud.signal })
         .then((response) => response.text())
         .then(function (html) {
+          if (signal.aborted) return;
           const nuevo = new DOMParser().parseFromString(html, "text/html");
           for (const id of IDS_A_REEMPLAZAR) {
             const actual = document.getElementById(id);
@@ -50,7 +65,9 @@ document.addEventListener("DOMContentLoaded", function () {
           DetalleSolicitud.recargarDatos();
           window.history.pushState({}, "", destino);
         })
-        .catch((error) => console.error("Error al filtrar:", error));
+        .catch((error) => {
+          if (error.name !== "AbortError") console.error("Error al filtrar:", error);
+        });
     }, 300);
   }
 
@@ -63,7 +80,9 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   document.getElementById("paginacion-contenedor").addEventListener("click", function (event) {
-    const boton = event.target.closest("button[data-pagina]");
-    if (boton) filtrar(Number(boton.dataset.pagina));
+    const enlace = event.target.closest("a.page-link");
+    if (!enlace || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    filtrar(Number(new URL(enlace.href).searchParams.get("page")));
   });
 });

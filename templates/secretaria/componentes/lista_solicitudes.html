@@ -1,0 +1,74 @@
+<div class="contenedor">
+  <h1>{{ titulo }}</h1>
+
+  <div class="filtros">
+    {% include "solicitud/componentes/buscar_solicitud.html" %}
+    <div class="campo">
+      <label for="filtroTipo">Tipo de trámite</label>
+      <select id="filtroTipo">
+        {% include "solicitud/componentes/opciones_tipo.html" with ocultar_ingles=True only %}
+      </select>
+    </div>
+    {% if es_historial %}
+    <div class="campo">
+      <label for="filtroEstado">Estado</label>
+      <select id="filtroEstado">
+        <option value="">Todos</option>
+        <option value="aceptada">Aceptada</option>
+        <option value="rechazada">Rechazada</option>
+      </select>
+    </div>
+    {% endif %}
+    {% include "solicitud/componentes/limpiar_filtros.html" %}
+  </div>
+
+  {% include "solicitud/componentes/simbologia.html" only %}
+
+  <div class="tabla tabla-interactiva">
+    <table data-tabla-interactiva>
+      <thead>
+        <tr>
+          <th>Folio</th>
+          <th>Matrícula</th>
+          <th>Nombre del estudiante</th>
+          <th>Fecha</th>
+          <th>Tipo de trámite</th>
+          <th>Estado</th>
+          <th>Acción</th>
+        </tr>
+      </thead>
+      <tbody id="tablaSolicitudes">
+        {% for solicitud in solicitudes %}
+        <tr
+          data-tipo="{{ solicitud.tipo_tramite }}"
+          data-estado="{{ solicitud.estado }}"
+          data-matricula="{% if solicitud.estudiante %}{{ solicitud.estudiante.matricula }}{% else %}sin-asignar{% endif %}"
+        >
+          <td>S{{ solicitud.id|stringformat:"05d" }}</td>
+          <td>{% if solicitud.estudiante %}{{ solicitud.estudiante.matricula }}{% else %}-{% endif %}</td>
+          <td>{{ solicitud.estudiante.nombres }} {{ solicitud.estudiante.apellido_paterno }} {{ solicitud.estudiante.apellido_materno }}</td>
+          <td data-order="{{ solicitud.fecha_solicitud|date:'YmdHis' }}">{{ solicitud.fecha_solicitud|date:"d/m/Y" }}</td>
+          <td>{% include "solicitud/componentes/insignia_tipo.html" with solicitud=solicitud only %}</td>
+          <td>
+            <span class="badge{% if es_historial and solicitud.estado == 'aceptada' %} verde{% elif es_historial and solicitud.estado == 'rechazada' %} rojo{% elif not es_historial and solicitud.estado == 'pendiente' %} amarillo{% endif %}">
+              {{ solicitud.get_estado_display }}
+            </span>
+          </td>
+          <td>
+            {% if es_historial or solicitud.estado == 'pendiente' %}
+              {% include "solicitud/componentes/boton_detalle.html" with solicitud=solicitud es_historial=es_historial only %}
+            {% else %}
+              {% include "solicitud/componentes/boton_detalle.html" with atendida=True only %}
+            {% endif %}
+          </td>
+        </tr>
+        {% empty %}
+        <tr>
+          <td colspan="7">{% if es_historial %}No hay solicitudes en el historial.{% else %}No hay solicitudes registradas.{% endif %}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+</div>

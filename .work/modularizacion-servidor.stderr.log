@@ -1,0 +1,675 @@
+[14/Nov/2026 20:58:01] "GET /health HTTP/1.1" 200 34
+[14/Nov/2026 20:58:01] "GET /login/ HTTP/1.1" 200 3642
+[14/Nov/2026 20:58:04] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 20:58:04] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 20:58:34] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 20:58:34] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 20:59:04] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 20:59:04] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 20:59:18] "GET /login/ HTTP/1.1" 302 0
+[14/Nov/2026 20:59:18] "GET /administrador/ HTTP/1.1" 200 6404
+[14/Nov/2026 20:59:19] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 20:59:19] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 20:59:19] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 20:59:19] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 20:59:19] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 20:59:19] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 20:59:19] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 304 0
+[14/Nov/2026 20:59:19] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 20:59:19] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 20:59:19] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 20:59:19] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 20:59:19] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 20:59:34] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 20:59:34] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:00:04] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:00:04] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:00:34] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:00:34] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:01:04] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:01:04] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:01:34] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:01:34] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:01:38] "GET /administrador/ HTTP/1.1" 200 6404
+[14/Nov/2026 21:01:38] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:01:38] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:01:38] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:01:38] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:01:38] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:01:38] "GET /static/css/base.css HTTP/1.1" 200 2252
+[14/Nov/2026 21:01:38] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 200 5689
+[14/Nov/2026 21:01:38] "GET /static/css/sidebar.css HTTP/1.1" 200 2757
+[14/Nov/2026 21:01:38] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:01:38] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:01:38] "GET /static/css/institucional.css HTTP/1.1" 200 16561
+[14/Nov/2026 21:01:38] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:01:51] "GET /administrador/configurar-examenes/ HTTP/1.1" 200 12737
+[14/Nov/2026 21:01:51] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:01:51] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:01:51] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:01:51] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:01:51] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:01:51] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:01:51] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:01:51] "GET /static/administrador/css/gestionar_examenes.css HTTP/1.1" 200 5856
+[14/Nov/2026 21:01:51] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:01:51] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:01:51] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:01:51] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:01:51] "GET /static/administrador/js/administrar_examenes.js HTTP/1.1" 200 4586
+[14/Nov/2026 21:02:04] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:02:05] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:02:06] "GET /administrador/usuarios/ HTTP/1.1" 200 15949
+[14/Nov/2026 21:02:06] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:02:06] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:02:06] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:02:06] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:02:06] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:02:06] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:02:06] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:02:06] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:02:06] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:02:06] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:02:06] "GET /static/js/solo_letras.js HTTP/1.1" 304 0
+[14/Nov/2026 21:02:06] "GET /static/administrador/css/gestion_cupos.css HTTP/1.1" 200 7705
+[14/Nov/2026 21:02:06] "GET /static/administrador/js/control_usuarios.js HTTP/1.1" 304 0
+[14/Nov/2026 21:02:06] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:02:35] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:02:35] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:03:05] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:03:05] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:03:35] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:03:35] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:03:37] "GET /administrador/usuarios/ HTTP/1.1" 200 15949
+[14/Nov/2026 21:03:37] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:03:37] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:03:37] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:03:37] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:03:37] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:03:37] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:03:37] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:03:37] "GET /static/administrador/css/gestion_cupos.css HTTP/1.1" 304 0
+[14/Nov/2026 21:03:37] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:03:37] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:03:37] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:03:37] "GET /static/js/solo_letras.js HTTP/1.1" 304 0
+[14/Nov/2026 21:03:37] "GET /static/administrador/js/control_usuarios.js HTTP/1.1" 304 0
+[14/Nov/2026 21:03:37] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:04:03] "GET /login/ HTTP/1.1" 302 0
+[14/Nov/2026 21:04:03] "GET /administrador/ HTTP/1.1" 200 6404
+[14/Nov/2026 21:04:03] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:03] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:03] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:03] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:03] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:03] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:03] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:03] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:03] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:03] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:03] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:03] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:04:05] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:04:05] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:04:06] "GET /administrador/usuarios/ HTTP/1.1" 200 15949
+[14/Nov/2026 21:04:06] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:06] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:06] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:06] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:06] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:06] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:06] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:06] "GET /static/administrador/css/gestion_cupos.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:06] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:06] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:06] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:06] "GET /static/js/solo_letras.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:06] "GET /static/administrador/js/control_usuarios.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:06] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:04:09] "GET /login/ HTTP/1.1" 302 0
+[14/Nov/2026 21:04:09] "GET /administrador/ HTTP/1.1" 200 6404
+[14/Nov/2026 21:04:09] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:09] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:09] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:09] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:09] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:09] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:09] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:09] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:09] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:09] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:09] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:09] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:04:10] "GET /login/ HTTP/1.1" 302 0
+[14/Nov/2026 21:04:10] "GET /administrador/ HTTP/1.1" 200 6404
+[14/Nov/2026 21:04:10] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:10] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:10] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:10] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:10] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:10] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:10] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:10] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:10] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:10] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:10] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:10] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:04:13] "GET /administrador/usuarios/ HTTP/1.1" 200 15949
+[14/Nov/2026 21:04:13] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:13] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:13] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:13] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:13] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:13] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:13] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:13] "GET /static/administrador/css/gestion_cupos.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:13] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:13] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:13] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:13] "GET /static/administrador/js/control_usuarios.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:13] "GET /static/js/solo_letras.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:13] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:04:16] "GET /administrador/pendientes/ HTTP/1.1" 200 17119
+[14/Nov/2026 21:04:16] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:16] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:16] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:16] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:16] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:16] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:16] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:16] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:16] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:16] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:16] "GET /static/solicitud/css/lista_solicitudes.css HTTP/1.1" 200 12375
+[14/Nov/2026 21:04:16] "GET /static/solicitud/js/tabla_solicitudes.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:16] "GET /static/solicitud/js/detalle_solicitud.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:16] "GET /static/solicitud/js/acciones_solicitud.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:16] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:04:19] "GET /login/ HTTP/1.1" 302 0
+[14/Nov/2026 21:04:19] "GET /administrador/ HTTP/1.1" 200 6404
+[14/Nov/2026 21:04:19] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:19] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:19] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:19] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:19] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:19] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:19] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:19] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:19] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:19] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:19] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:19] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:04:21] "GET /login/ HTTP/1.1" 302 0
+[14/Nov/2026 21:04:21] "GET /administrador/ HTTP/1.1" 200 6404
+[14/Nov/2026 21:04:21] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:21] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:21] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:21] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:21] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:21] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:21] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:21] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:21] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:21] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:21] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:21] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:04:25] "GET /administrador/usuarios/ HTTP/1.1" 200 15949
+[14/Nov/2026 21:04:25] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:25] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:25] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:25] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:25] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:25] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:25] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:25] "GET /static/administrador/css/gestion_cupos.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:25] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:25] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:25] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:25] "GET /static/js/solo_letras.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:25] "GET /static/administrador/js/control_usuarios.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:25] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:04:27] "GET /login/ HTTP/1.1" 302 0
+[14/Nov/2026 21:04:27] "GET /administrador/ HTTP/1.1" 200 6404
+[14/Nov/2026 21:04:27] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:27] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:27] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:27] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:27] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:27] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:27] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:27] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:27] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:27] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:04:27] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:04:27] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:04:35] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:04:35] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:05:05] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:05:05] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:05:35] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:05:35] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:06:05] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:06:05] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:06:35] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:06:35] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:07:05] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:07:05] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:07:35] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:07:35] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:08:05] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:08:05] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:08:35] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:08:35] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:09:02] "POST /logout/ HTTP/1.1" 302 0
+[14/Nov/2026 21:09:02] "GET /login/ HTTP/1.1" 200 3642
+[14/Nov/2026 21:09:02] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:09:02] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:09:02] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:09:02] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:09:02] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:09:02] "GET /static/usuario/js/mostrar_password.js HTTP/1.1" 304 0
+[14/Nov/2026 21:09:02] "GET /static/usuario/css/auth.css HTTP/1.1" 200 7381
+[14/Nov/2026 21:09:02] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:09:05] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:09:05] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:09:12] "POST /login/ HTTP/1.1" 302 0
+[14/Nov/2026 21:09:12] "GET /administrador/ HTTP/1.1" 200 6404
+[14/Nov/2026 21:09:12] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:09:12] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:09:12] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:09:12] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:09:12] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:09:12] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:09:12] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:09:12] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 304 0
+[14/Nov/2026 21:09:12] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:09:12] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:09:12] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:09:12] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:09:17] "GET /administrador/configurar-examenes/ HTTP/1.1" 200 12737
+[14/Nov/2026 21:09:17] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:09:17] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:09:17] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:09:17] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:09:17] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:09:17] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:09:17] "GET /static/administrador/css/gestionar_examenes.css HTTP/1.1" 304 0
+[14/Nov/2026 21:09:17] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:09:17] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:09:17] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:09:17] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:09:17] "GET /static/administrador/js/administrar_examenes.js HTTP/1.1" 304 0
+[14/Nov/2026 21:09:17] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:09:35] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:09:35] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:10:05] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:10:05] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:10:35] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:10:35] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:11:05] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:11:05] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:11:35] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:11:35] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:12:05] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:12:05] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:12:26] "GET /administrador/configurar-examenes/ HTTP/1.1" 200 12737
+[14/Nov/2026 21:12:26] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:12:26] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:12:26] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:12:26] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:12:26] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:12:26] "GET /static/css/base.css HTTP/1.1" 200 2252
+[14/Nov/2026 21:12:26] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:12:26] "GET /static/css/institucional.css HTTP/1.1" 200 16083
+[14/Nov/2026 21:12:26] "GET /static/administrador/css/gestionar_examenes.css HTTP/1.1" 200 5722
+[14/Nov/2026 21:12:26] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:12:26] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:12:26] "GET /static/administrador/js/administrar_examenes.js HTTP/1.1" 304 0
+[14/Nov/2026 21:12:26] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:12:35] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:12:35] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:12:38] "GET /administrador/pendientes/ HTTP/1.1" 200 17119
+[14/Nov/2026 21:12:38] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:12:38] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:12:38] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:12:38] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:12:38] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:12:38] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:12:38] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:12:38] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:12:38] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:12:38] "GET /static/solicitud/js/detalle_solicitud.js HTTP/1.1" 304 0
+[14/Nov/2026 21:12:38] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:12:38] "GET /static/solicitud/js/tabla_solicitudes.js HTTP/1.1" 304 0
+[14/Nov/2026 21:12:38] "GET /static/solicitud/css/lista_solicitudes.css HTTP/1.1" 200 12393
+[14/Nov/2026 21:12:38] "GET /static/solicitud/js/acciones_solicitud.js HTTP/1.1" 304 0
+[14/Nov/2026 21:12:38] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:13:05] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:13:05] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:13:17] "GET /administrador/pendientes/ HTTP/1.1" 200 17119
+[14/Nov/2026 21:13:18] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:18] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:18] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:18] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:18] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:18] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:18] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:18] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:13:18] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:13:18] "GET /static/solicitud/css/lista_solicitudes.css HTTP/1.1" 200 12287
+[14/Nov/2026 21:13:18] "GET /static/solicitud/js/detalle_solicitud.js HTTP/1.1" 304 0
+[14/Nov/2026 21:13:18] "GET /static/solicitud/js/acciones_solicitud.js HTTP/1.1" 304 0
+[14/Nov/2026 21:13:18] "GET /static/solicitud/js/tabla_solicitudes.js HTTP/1.1" 304 0
+[14/Nov/2026 21:13:18] "GET /static/css/institucional.css HTTP/1.1" 200 16090
+[14/Nov/2026 21:13:18] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:13:30] "GET /administrador/ HTTP/1.1" 200 6404
+[14/Nov/2026 21:13:30] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:30] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:30] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:30] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:30] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:30] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:30] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:30] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:30] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:13:30] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 200 5626
+[14/Nov/2026 21:13:30] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:13:30] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:13:30] "GET /administrador/configurar-altas-bajas/ HTTP/1.1" 200 11386
+[14/Nov/2026 21:13:31] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:31] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:31] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:31] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:31] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:31] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:31] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:31] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:31] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:31] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:13:31] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:13:31] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:13:35] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:13:35] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:13:36] "GET /administrador/gestion-cupos/ HTTP/1.1" 200 9776
+[14/Nov/2026 21:13:36] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:36] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:36] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:36] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:36] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:36] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:36] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:36] "GET /static/administrador/css/gestion_cupos.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:36] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:13:36] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:13:36] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:13:36] "GET /static/administrador/js/gestion_cupos.js HTTP/1.1" 200 3267
+[14/Nov/2026 21:13:36] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:14:05] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:14:05] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:14:21] "GET /administrador/configurar-altas-bajas/ HTTP/1.1" 200 11386
+[14/Nov/2026 21:14:21] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:21] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:21] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:21] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:21] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:21] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:21] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:21] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 200 6037
+[14/Nov/2026 21:14:21] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:14:21] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:21] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:14:21] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:14:30] "GET /administrador/subir-oferta/ HTTP/1.1" 200 6245
+[14/Nov/2026 21:14:30] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:30] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:30] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:30] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:30] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:30] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:31] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:31] "GET /static/administrador/css/subir_oferta.css HTTP/1.1" 200 2440
+[14/Nov/2026 21:14:31] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:31] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:14:31] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:14:31] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:14:35] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:14:35] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:14:53] "GET /administrador/configurar-examenes/ HTTP/1.1" 200 12737
+[14/Nov/2026 21:14:54] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:54] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:54] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:54] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:54] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:54] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:54] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:54] "GET /static/administrador/css/gestionar_examenes.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:54] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:14:54] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:14:54] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:14:54] "GET /static/administrador/js/administrar_examenes.js HTTP/1.1" 304 0
+[14/Nov/2026 21:14:54] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:15:05] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:15:05] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:15:35] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:15:35] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:16:05] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:16:05] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:16:35] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:16:35] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:17:05] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:17:05] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:17:35] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:17:35] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:18:05] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:18:05] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:18:35] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:18:35] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:19:05] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:19:05] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:19:29] "GET /administrador/usuarios/ HTTP/1.1" 200 15949
+[14/Nov/2026 21:19:30] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:30] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:30] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:30] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:30] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:30] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:30] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:30] "GET /static/administrador/css/gestion_cupos.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:30] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:30] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:19:30] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:19:30] "GET /static/administrador/js/control_usuarios.js HTTP/1.1" 304 0
+[14/Nov/2026 21:19:30] "GET /static/js/solo_letras.js HTTP/1.1" 304 0
+[14/Nov/2026 21:19:30] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:19:35] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:19:35] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:19:37] "GET /administrador/pendientes/ HTTP/1.1" 200 17119
+[14/Nov/2026 21:19:37] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:37] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:37] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:37] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:37] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:37] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:37] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:37] "GET /static/solicitud/css/lista_solicitudes.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:37] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:37] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:19:37] "GET /static/solicitud/js/detalle_solicitud.js HTTP/1.1" 304 0
+[14/Nov/2026 21:19:37] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:19:37] "GET /static/solicitud/js/tabla_solicitudes.js HTTP/1.1" 304 0
+[14/Nov/2026 21:19:37] "GET /static/solicitud/js/acciones_solicitud.js HTTP/1.1" 304 0
+[14/Nov/2026 21:19:37] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:19:41] "GET /administrador/ HTTP/1.1" 200 6404
+[14/Nov/2026 21:19:41] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:41] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:41] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:41] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:41] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:41] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:41] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:41] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:19:41] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:41] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:19:41] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:41] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:19:44] "GET /administrador/configurar-examenes/ HTTP/1.1" 200 12737
+[14/Nov/2026 21:19:44] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:44] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:44] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:44] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:44] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:44] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:44] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:44] "GET /static/administrador/css/gestionar_examenes.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:44] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:19:44] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:19:44] "GET /static/administrador/js/administrar_examenes.js HTTP/1.1" 304 0
+[14/Nov/2026 21:19:44] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:19:44] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:20:05] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:20:05] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:20:13] "GET /administrador/ HTTP/1.1" 200 6404
+[14/Nov/2026 21:20:13] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:20:13] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:20:13] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:20:13] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:20:13] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:20:13] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:20:13] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:20:13] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:20:13] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 304 0
+[14/Nov/2026 21:20:13] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:20:13] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:20:13] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:20:17] "GET /administrador/configurar-examenes/ HTTP/1.1" 200 12737
+[14/Nov/2026 21:20:17] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:20:17] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:20:17] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[14/Nov/2026 21:20:17] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:20:17] "GET /static/css/base.css HTTP/1.1" 304 0
+[14/Nov/2026 21:20:17] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:20:17] "GET /static/css/topbar.css HTTP/1.1" 304 0
+[14/Nov/2026 21:20:17] "GET /static/administrador/css/gestionar_examenes.css HTTP/1.1" 304 0
+[14/Nov/2026 21:20:17] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[14/Nov/2026 21:20:17] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[14/Nov/2026 21:20:17] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[14/Nov/2026 21:20:17] "GET /static/administrador/js/administrar_examenes.js HTTP/1.1" 304 0
+[14/Nov/2026 21:20:17] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+[14/Nov/2026 21:20:35] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:20:35] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:21:05] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:21:05] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:21:35] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:21:35] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:22:05] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:22:05] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:22:35] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:22:35] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:23:05] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:23:05] "GET /v1/models HTTP/1.1" 404 4235
+[14/Nov/2026 21:23:35] "GET /health HTTP/1.1" 200 34
+Not Found: /v1/models
+[WARNING] django.request: Not Found: /v1/models
+[14/Nov/2026 21:23:35] "GET /v1/models HTTP/1.1" 404 4235

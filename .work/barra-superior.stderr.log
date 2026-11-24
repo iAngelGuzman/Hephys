@@ -1,0 +1,14 @@
+[15/Nov/2026 18:20:25] "GET /login/ HTTP/1.1" 200 3232
+[15/Nov/2026 18:20:44] "GET /administrador/ HTTP/1.1" 200 6854
+[15/Nov/2026 18:20:44] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[15/Nov/2026 18:20:44] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[15/Nov/2026 18:20:44] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[15/Nov/2026 18:20:44] "GET /static/css/boton_regresar.css HTTP/1.1" 304 0
+[15/Nov/2026 18:20:44] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 304 0
+[15/Nov/2026 18:20:44] "GET /static/css/base.css HTTP/1.1" 304 0
+[15/Nov/2026 18:20:44] "GET /static/css/institucional.css HTTP/1.1" 304 0
+[15/Nov/2026 18:20:44] "GET /static/css/topbar.css HTTP/1.1" 200 3176
+[15/Nov/2026 18:20:44] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[15/Nov/2026 18:20:44] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[15/Nov/2026 18:20:44] "GET /static/css/sidebar.css HTTP/1.1" 304 0
+[15/Nov/2026 18:20:44] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0

@@ -1,0 +1,19 @@
+{% extends "usuario/base_auth.html" %}
+
+{% block content %}
+{% include "usuario/componentes/encabezado_formulario.html" with icono="fa-key" instrucciones="Introduce tu matrícula o usuario y el correo registrado." %}
+<form method="post" class="auth-form" novalidate>
+  {% csrf_token %}
+  {% include "usuario/componentes/errores_formulario.html" with form=form only %}
+  {% include "usuario/componentes/campo_formulario.html" with campo=form.matricula icono="fa-user" only %}
+  {% include "usuario/componentes/campo_formulario.html" with campo=form.email icono="fa-envelope" only %}
+  <button type="submit" class="btn btn-primary auth-submit">Enviar enlace</button>
+</form>
+<div class="auth-switch">
+  <a href="{% url 'usuario:login' %}">Volver al inicio de sesión</a>
+</div>
+<p class="auth-support">
+  <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+  <span>Si necesitas registrar o actualizar tu correo, acude a Secretaría Académica.</span>
+</p>
+{% endblock %}

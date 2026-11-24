@@ -1,20 +1,13 @@
-{% extends "base.html" %} 
-{% load static %}
-{% block title %}
-Historial de Solicitudes Académicas {% endblock %} {% block extra_css %}
-<link rel="stylesheet" href="{% static 'solicitud/css/lista_solicitudes.css' %}" />
-{% endblock %} 
+{% extends "solicitud/base_lista.html" %}
+{% load navegacion %}
 
 {% block content %}
 
 <div class="contenedor">
-    <h1>Historial de Solicitudes Académicas</h1>
+    <h1>{% titulo_pagina %}</h1>
 
     <div class="filtros">
-        <div class="campo">
-            <label>Buscar por trámite, folio o matrícula</label>
-            <input type="text" id="buscarSolicitud" placeholder="Buscar..." />
-        </div>
+        {% include "solicitud/componentes/buscar_solicitud.html" %}
 
         <div class="campo">
             <label>Tipo de trámite</label>
@@ -24,6 +17,8 @@ Historial de Solicitudes Académicas {% endblock %} {% block extra_css %}
                 <option value="baja">Baja de Experiencias Educativas</option>
                 <option value="justificante">Justificante Médico</option>
                 <option value="constancia">Constancia de Estudios</option>
+                <option value="ingles">Acreditación de Inglés</option>
+                <option value="traspaso">Traspaso de Asignaturas</option>
             </select>
         </div>
 
@@ -37,9 +32,7 @@ Historial de Solicitudes Académicas {% endblock %} {% block extra_css %}
             </select>
         </div>
 
-        <button type="button" class="btn-limpiar" id="btnLimpiar">
-            Limpiar filtros
-        </button>
+        {% include "solicitud/componentes/limpiar_filtros.html" %}
     </div>
 
     <div class="simbologia-tramites">
@@ -49,11 +42,12 @@ Historial de Solicitudes Académicas {% endblock %} {% block extra_css %}
             <span class="item-simbologia"><span class="punto-color morado"></span> Bajas de EE</span>
             <span class="item-simbologia"><span class="punto-color turquesa"></span> Justificantes</span>
             <span class="item-simbologia"><span class="punto-color naranja"></span> Constancias</span>
+            <span class="item-simbologia"><span class="punto-color verde"></span> Traspasos</span>
         </div>
     </div>
 
-    <div class="tabla">
-        <table>
+    <div class="tabla tabla-interactiva">
+        <table data-tabla-interactiva>
             <thead>
                 <tr>
                     <th>Folio</th>
@@ -84,7 +78,7 @@ Historial de Solicitudes Académicas {% endblock %} {% block extra_css %}
                     </td>
 
                     <td>{{ solicitud.estudiante.nombres }} {{ solicitud.estudiante.apellido_paterno }} {{ solicitud.estudiante.apellido_materno }}</td>
-                    <td>{{ solicitud.fecha_solicitud|date:"d/m/Y" }}</td>
+                    <td data-order="{{ solicitud.fecha_solicitud|date:'YmdHis' }}">{{ solicitud.fecha_solicitud|date:"d/m/Y" }}</td>
                     <td>
                         <span class="badge {% if solicitud.tipo_tramite == 'alta' %} rosa {% elif solicitud.tipo_tramite == 'justificante' %} turquesa {% elif solicitud.tipo_tramite == 'constancia' %} naranja {% else %} morado {% endif %}">
                             {{ solicitud.get_tipo_tramite_display }}
@@ -96,10 +90,7 @@ Historial de Solicitudes Académicas {% endblock %} {% block extra_css %}
                         </span>
                     </td>
                     <td>
-                        <button type="button" class="btn-abrir"
-              data-abrir-solicitud="{{ solicitud.id }}">
-                            Ver detalles
-                        </button>
+                        {% include "solicitud/componentes/boton_detalle.html" with solicitud=solicitud es_historial=True only %}
                     </td>
                 </tr>
                 {% empty %}
@@ -111,23 +102,9 @@ Historial de Solicitudes Académicas {% endblock %} {% block extra_css %}
         </table>
     </div>
 
-    <div class="footer-tabla">
-        <p>Mostrando solicitudes</p>
-
-        <div class="paginacion">
-            <button type="button">&lt;</button>
-            <button type="button" class="activo">1</button>
-            <button type="button">&gt;</button>
-        </div>
-    </div>
 </div>
 
 {% include "solicitud/componentes/modal_detalle.html" with con_estudiante=True con_acciones=False %}
 
 {{ historial_json|json_script:"solicitudes-data" }}
-{% endblock %}
-
-{% block extra_js %}
-<script src="{% static 'solicitud/js/detalle_solicitud.js' %}"></script>
-<script src="{% static 'solicitud/js/tabla_solicitudes.js' %}"></script>
 {% endblock %}

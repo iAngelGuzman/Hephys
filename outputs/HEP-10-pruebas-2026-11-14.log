@@ -1,0 +1,285 @@
+2026-11-15T01:57:33.428106Z 0 [System] [MY-013169] [Server] C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe (mysqld 8.0.46) initializing of server in progress as process 10488
+2026-11-15T01:57:33.591961Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-11-15T01:57:35.174130Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-11-15T01:57:39.086725Z 5 [Warning] [MY-010453] [Server] root@localhost is created with an empty password ! Please consider switching off the --initialize-insecure option.
+Instancia aislada: MySQL 8.0.46
+Creating test database for alias 'default' ('test_hephys_hep10')...
+
+Found 52 test(s).
+Operations to perform:
+  Synchronize unmigrated apps: messages, runserver_nostatic, staticfiles
+  Apply all migrations: admin, app, auth, contenttypes, sessions
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0001_initial... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying app.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying app.0002_catalogo_inicial... OK
+  Applying app.0003_limpieza_tablas... OK
+  Applying app.0004_alter_solicitud_tipo_tramite_comprobanteingles... OK
+  Applying app.0005_traspaso_dictamen_resolucion... OK
+test_archivo_mayor_a_cinco_mb_se_rechaza (tests.test_ingles.InglesTests.test_archivo_mayor_a_cinco_mb_se_rechaza) ... ok
+test_archivo_que_no_es_pdf_se_rechaza (tests.test_ingles.InglesTests.test_archivo_que_no_es_pdf_se_rechaza) ... ok
+test_dueno_descarga_su_comprobante (tests.test_ingles.InglesTests.test_dueno_descarga_su_comprobante) ... ok
+test_envio_valido_guarda_uuid_hash_y_solicitud (tests.test_ingles.InglesTests.test_envio_valido_guarda_uuid_hash_y_solicitud) ... ok
+test_fallo_al_guardar_revierte_solicitud_y_borra_archivo (tests.test_ingles.InglesTests.test_fallo_al_guardar_revierte_solicitud_y_borra_archivo) ... [ERROR] django.request: Internal Server Error: /solicitudes/ingles/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 18, in wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\views\tramites.py", line 92, in solicitar_ingles
+    crear_solicitud_ingles(estudiante, form)
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\servicios_solicitud.py", line 446, in crear_solicitud_ingles
+    comprobante.save()
+  File "C:\Users\JoseANG3L\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1198, in _execute_mock_call
+    raise effect
+RuntimeError: fallo simulado
+ok
+test_fallo_del_almacenamiento_no_deja_solicitud (tests.test_ingles.InglesTests.test_fallo_del_almacenamiento_no_deja_solicitud) ... [ERROR] django.request: Internal Server Error: /solicitudes/ingles/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 18, in wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\views\tramites.py", line 92, in solicitar_ingles
+    crear_solicitud_ingles(estudiante, form)
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\servicios_solicitud.py", line 441, in crear_solicitud_ingles
+    comprobante.archivo.save(
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\db\models\fields\files.py", line 98, in save
+    self.name = self.storage.save(name, content, max_length=self.field.max_length)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\AppData\Local\Programs\Python\Python312\Lib\unittest\mock.py", line 1198, in _execute_mock_call
+    raise effect
+OSError: sin espacio
+ok
+test_formulario_y_carga_requieren_sesion_y_rol_alumno (tests.test_ingles.InglesTests.test_formulario_y_carga_requieren_sesion_y_rol_alumno) ... [WARNING] django.request: Forbidden (Permission denied): /solicitudes/ingles/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /solicitudes/ingles/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+ok
+test_hash_alterado_no_se_entrega (tests.test_ingles.InglesTests.test_hash_alterado_no_se_entrega) ... [WARNING] django.request: Not Found: /estudiante/ver-comprobante-ingles/5/
+ok
+test_no_permite_dos_solicitudes_en_tramite (tests.test_ingles.InglesTests.test_no_permite_dos_solicitudes_en_tramite) ... ok
+test_otro_alumno_no_descarga_el_comprobante (tests.test_ingles.InglesTests.test_otro_alumno_no_descarga_el_comprobante) ... [WARNING] django.request: Not Found: /estudiante/ver-comprobante-ingles/7/
+ok
+test_post_sin_csrf_se_rechaza_y_con_token_se_registra (tests.test_ingles.InglesTests.test_post_sin_csrf_se_rechaza_y_con_token_se_registra) ... [WARNING] django.security.csrf: Forbidden (CSRF cookie not set.): /solicitudes/ingles/
+ok
+test_secretaria_ajena_no_descarga_y_secretaria_asignada_si (tests.test_ingles.InglesTests.test_secretaria_ajena_no_descarga_y_secretaria_asignada_si) ... [WARNING] django.request: Not Found: /estudiante/ver-comprobante-ingles/9/
+ok
+test_sin_comprobante_no_crea_solicitud_ni_archivo (tests.test_ingles.InglesTests.test_sin_comprobante_no_crea_solicitud_ni_archivo) ... ok
+test_alumno_no_puede_dictaminar (tests.test_ingles_panel.InglesPanelTests.test_alumno_no_puede_dictaminar) ... [WARNING] django.request: Forbidden (Permission denied): /secretaria/aprobar/10/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+ok
+test_aprobar_registra_dictamen_responsable_y_resolucion (tests.test_ingles_panel.InglesPanelTests.test_aprobar_registra_dictamen_responsable_y_resolucion) ... ok
+test_dueno_descarga_su_resolucion (tests.test_ingles_panel.InglesPanelTests.test_dueno_descarga_su_resolucion) ... ok
+test_fallo_al_guardar_el_dictamen_retira_el_pdf_y_conserva_el_estado (tests.test_ingles_panel.InglesPanelTests.test_fallo_al_guardar_el_dictamen_retira_el_pdf_y_conserva_el_estado) ... [ERROR] django.request: Internal Server Error: /secretaria/aprobar/13/
+ok
+test_no_se_puede_dictaminar_dos_veces (tests.test_ingles_panel.InglesPanelTests.test_no_se_puede_dictaminar_dos_veces) ... [WARNING] django.request: Conflict: /secretaria/aprobar/14/
+ok
+test_otra_secretaria_no_puede_dictaminar (tests.test_ingles_panel.InglesPanelTests.test_otra_secretaria_no_puede_dictaminar) ... [WARNING] django.request: Not Found: /secretaria/aprobar/15/
+ok
+test_otro_alumno_no_descarga_la_resolucion (tests.test_ingles_panel.InglesPanelTests.test_otro_alumno_no_descarga_la_resolucion) ... [WARNING] django.request: Not Found: /estudiante/ver-resolucion/16/
+ok
+test_rechazar_registra_motivo_responsable_y_fecha (tests.test_ingles_panel.InglesPanelTests.test_rechazar_registra_motivo_responsable_y_fecha) ... ok
+test_resolucion_alterada_no_se_entrega (tests.test_ingles_panel.InglesPanelTests.test_resolucion_alterada_no_se_entrega) ... [WARNING] django.request: Not Found: /estudiante/ver-resolucion/18/
+ok
+test_no_se_puede_aprobar_antes_de_coordinacion (tests.test_traspaso.TraspasoAcademicaTests.test_no_se_puede_aprobar_antes_de_coordinacion) ... [WARNING] django.request: Conflict: /administrador/aprobar/19/
+ok
+test_resolucion_alterada_no_se_entrega (tests.test_traspaso.TraspasoAcademicaTests.test_resolucion_alterada_no_se_entrega) ... [WARNING] django.request: Not Found: /estudiante/ver-resolucion/20/
+ok
+test_resolucion_solo_para_quien_puede_ver_el_expediente (tests.test_traspaso.TraspasoAcademicaTests.test_resolucion_solo_para_quien_puede_ver_el_expediente) ... [WARNING] django.request: Not Found: /estudiante/ver-resolucion/21/
+ok
+test_secretaria_academica_aprueba_y_emite_resolucion (tests.test_traspaso.TraspasoAcademicaTests.test_secretaria_academica_aprueba_y_emite_resolucion) ... [WARNING] django.request: Conflict: /administrador/aprobar/22/
+ok
+test_secretaria_academica_rechaza (tests.test_traspaso.TraspasoAcademicaTests.test_secretaria_academica_rechaza) ... ok
+test_alumno_y_secretaria_no_entran_al_panel_de_coordinacion (tests.test_traspaso.TraspasoCoordinacionTests.test_alumno_y_secretaria_no_entran_al_panel_de_coordinacion) ... [WARNING] django.request: Forbidden (Permission denied): /coordinacion/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /coordinacion/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+ok
+test_coordinador_aprueba_y_turna_a_secretaria (tests.test_traspaso.TraspasoCoordinacionTests.test_coordinador_aprueba_y_turna_a_secretaria) ... ok
+test_coordinador_no_abre_expedientes_que_no_son_traspaso (tests.test_traspaso.TraspasoCoordinacionTests.test_coordinador_no_abre_expedientes_que_no_son_traspaso) ... [WARNING] django.request: Not Found: /coordinacion/traspaso/25/
+ok
+test_coordinador_rechaza_con_motivo (tests.test_traspaso.TraspasoCoordinacionTests.test_coordinador_rechaza_con_motivo) ... ok
+test_transicion_invalida_no_cambia_el_estado (tests.test_traspaso.TraspasoCoordinacionTests.test_transicion_invalida_no_cambia_el_estado) ... ok
+test_alta_valida_crea_solicitud_expediente_y_detalles (tests.test_traspaso.TraspasoModeloTests.test_alta_valida_crea_solicitud_expediente_y_detalles) ... ok
+test_bitacora_es_solo_anexar_en_la_aplicacion (tests.test_traspaso.TraspasoModeloTests.test_bitacora_es_solo_anexar_en_la_aplicacion) ... ok
+test_fallo_en_detalle_revierte_todo (tests.test_traspaso.TraspasoModeloTests.test_fallo_en_detalle_revierte_todo) ... ok
+test_no_permite_segundo_traspaso_activo (tests.test_traspaso.TraspasoModeloTests.test_no_permite_segundo_traspaso_activo) ... ok
+test_restriccion_de_calificacion_en_base_de_datos (tests.test_traspaso.TraspasoModeloTests.test_restriccion_de_calificacion_en_base_de_datos) ... ok
+test_alumno_no_entra_al_panel_administrativo (tests.test_roles.AccesoPorRolTests.test_alumno_no_entra_al_panel_administrativo) ... [WARNING] django.request: Forbidden (Permission denied): /administrador/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+ok
+test_alumno_no_entra_al_panel_de_secretaria (tests.test_roles.AccesoPorRolTests.test_alumno_no_entra_al_panel_de_secretaria) ... [WARNING] django.request: Forbidden (Permission denied): /secretaria/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+ok
+test_cerrar_sesion_revoca_el_acceso (tests.test_roles.AccesoPorRolTests.test_cerrar_sesion_revoca_el_acceso) ... ok
+test_secretaria_no_entra_al_panel_administrativo (tests.test_roles.AccesoPorRolTests.test_secretaria_no_entra_al_panel_administrativo) ... [WARNING] django.request: Forbidden (Permission denied): /administrador/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+ok
+test_sin_sesion_redirige_al_login (tests.test_roles.AccesoPorRolTests.test_sin_sesion_redirige_al_login) ... ok
+test_dashboard_solo_muestra_solicitudes_de_sus_alumnos (tests.test_roles.AlcanceSecretariaTests.test_dashboard_solo_muestra_solicitudes_de_sus_alumnos) ... ok
+test_no_puede_aprobar_solicitud_de_otra_secretaria (tests.test_roles.AlcanceSecretariaTests.test_no_puede_aprobar_solicitud_de_otra_secretaria) ... [WARNING] django.request: Not Found: /secretaria/aprobar/48/
+ok
+test_alumno_no_abre_el_comprobante_de_otro (tests.test_roles.PropiedadDeSolicitudesTests.test_alumno_no_abre_el_comprobante_de_otro) ... [WARNING] django.request: Not Found: /estudiante/ver-comprobante/
+ok
+test_alumno_no_abre_el_documento_medico_de_otro (tests.test_roles.PropiedadDeSolicitudesTests.test_alumno_no_abre_el_documento_medico_de_otro) ... [WARNING] django.request: Not Found: /estudiante/ver-documento-medico/52/
+ok
+test_si_un_nrc_no_tiene_cupo_no_se_descuenta_el_anterior (tests.test_roles.RollbackAprobacionTests.test_si_un_nrc_no_tiene_cupo_no_se_descuenta_el_anterior) ... [WARNING] django.request: Bad Request: /secretaria/aprobar/55/
+ok
+test_cabecera_pdf_sin_estructura_no_es_un_comprobante_valido (tests.test_ingles.ComprobanteInglesFormTests.test_cabecera_pdf_sin_estructura_no_es_un_comprobante_valido) ... ok
+test_extension_incorrecta_se_rechaza_aunque_el_contenido_sea_pdf (tests.test_ingles.ComprobanteInglesFormTests.test_extension_incorrecta_se_rechaza_aunque_el_contenido_sea_pdf) ... ok
+test_pdf_sin_paginas_se_rechaza (tests.test_ingles.ComprobanteInglesFormTests.test_pdf_sin_paginas_se_rechaza) ... ok
+test_pdf_truncado_se_rechaza (tests.test_ingles.ComprobanteInglesFormTests.test_pdf_truncado_se_rechaza) ... ok
+test_pdf_valido_no_depende_del_mime_y_rebobina_el_archivo (tests.test_ingles.ComprobanteInglesFormTests.test_pdf_valido_no_depende_del_mime_y_rebobina_el_archivo) ... ok
+
+----------------------------------------------------------------------
+Ran 52 tests in 388.287s
+
+OK
+Destroying test database for alias 'default' ('test_hephys_hep10')...
+
+  Applying sessions.0001_initial... OK
+System check identified no issues (0 silenced).

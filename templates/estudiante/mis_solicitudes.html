@@ -1,24 +1,20 @@
-{% extends "base.html" %} 
-{% load static %} 
+{% extends "solicitud/base_lista.html" %}
+{% load static navegacion tablas %}
 
-{% block title %}{% if es_historial %}Historial de solicitudes{% else %}Mis solicitudes{% endif %}{% endblock %} 
-
-{% block extra_css %}
-<link rel="stylesheet" href="{% static 'solicitud/css/lista_solicitudes.css' %}" />
-{% endblock %} 
+{% block estilos_tabla %}{% endblock %}
 
 {% block content %}
 <div class="contenedor">
   {# Esta plantilla sirve para "Mis solicitudes" (en trámite) y para el "Historial" (terminadas). #}
+  <h1>{% titulo_pagina %}</h1>
   {% if es_historial %}
-  <h1>Historial de solicitudes</h1>
   <p class="subtitulo-lista">Solicitudes que ya fueron aceptadas o rechazadas.</p>
   {% else %}
-  <h1>Mis solicitudes</h1>
   <p class="subtitulo-lista">Solicitudes que siguen en trámite. Cuando se acepten o rechacen pasarán a tu <a href="{% url 'estudiante:historial_solicitudes' %}">historial</a>.</p>
   {% endif %}
 
   <form method="GET" action="{% if es_historial %}{% url 'estudiante:historial_solicitudes' %}{% else %}{% url 'estudiante:mis_solicitudes' %}{% endif %}" class="filtros" id="filtros">
+    {% include "componentes/tablas/orden_actual.html" %}
     <div class="campo">
       <label for="busqueda">Buscar por folio o experiencia</label>
       <input
@@ -33,13 +29,7 @@
     <div class="campo">
       <label for="tipo">Tipo de trámite</label>
       <select name="tipo" id="tipo">
-        <option value="">Todos</option>
-        <option value="extraordinario" {% if tipo == "extraordinario" %}selected{% endif %}>Extraordinario</option>
-        <option value="suficiencia" {% if tipo == "suficiencia" %}selected{% endif %}>Título de suficiencia</option>
-        <option value="baja" {% if tipo == "baja" %}selected{% endif %}>Bajas de Experiencias Educativas</option>
-        <option value="alta" {% if tipo == "alta" %}selected{% endif %}>Alta de Experiencias Educativas</option>
-        <option value="constancia" {% if tipo == "constancia" %}selected{% endif %}>Constancia de Estudios</option>
-        <option value="justificante" {% if tipo == "justificante" %}selected{% endif %}>Justificante Médico</option>
+        {% include "solicitud/componentes/opciones_tipo.html" with tipo=tipo bajas_en_plural=True only %}
       </select>
     </div>
 
@@ -54,26 +44,16 @@
     </div>
   </form>
 
-  <div class="simbologia-tramites">
-    <span class="simbologia-titulo">Simbología de trámites:</span>
-    <div class="simbologia-items">
-      <span class="item-simbologia"><span class="punto-color azul"></span> Extraordinario</span>
-      <span class="item-simbologia"><span class="punto-color morado"></span> Bajas</span>
-      <span class="item-simbologia"><span class="punto-color rosa"></span> Altas</span>
-      <span class="item-simbologia"><span class="punto-color naranja"></span> Constancias</span>
-      <span class="item-simbologia"><span class="punto-color turquesa"></span> Justificantes</span>
-      <span class="item-simbologia"><span class="punto-color verde"></span> Suficiencia</span>
-    </div>
-  </div>
+  {% include "solicitud/componentes/simbologia.html" only %}
 
   <div class="tabla">
     <table>
-      <thead>
+      <thead id="cabecera-solicitudes">
         <tr>
-          <th>Folio</th>
-          <th>Tipo de trámite</th>
-          <th>Fecha de solicitud</th>
-          <th>Estado</th>
+          {% columna_ordenable "Folio" "folio" %}
+          {% columna_ordenable "Tipo de trámite" "tipo" %}
+          {% columna_ordenable "Fecha de solicitud" "fecha" %}
+          {% columna_ordenable "Estado" "estado" %}
           <th>Acción</th>
         </tr>
       </thead>
@@ -83,9 +63,7 @@
         <tr>
           <td>S{{ solicitud.id|stringformat:"05d" }}</td>
           <td>
-            <span class="badge {% if solicitud.tipo_tramite == 'extraordinario' %} azul {% elif solicitud.tipo_tramite == 'baja' %} morado {% elif solicitud.tipo_tramite == 'alta' %} rosa {% elif solicitud.tipo_tramite == 'constancia' %} naranja {% elif solicitud.tipo_tramite == 'justificante' %} turquesa {% else %} verde {% endif %}">
-              {{ solicitud.get_tipo_tramite_display }}
-            </span>
+            {% include "solicitud/componentes/insignia_tipo.html" with solicitud=solicitud only %}
           </td>
           <td>{{ solicitud.fecha_solicitud|date:"d/m/Y" }}</td>
           <td>
@@ -94,9 +72,7 @@
             </span>
           </td>
           <td>
-            <button type="button" class="btn-abrir" data-abrir-solicitud="{{ solicitud.id }}">
-              Abrir
-            </button>
+            {% include "solicitud/componentes/boton_detalle.html" with solicitud=solicitud only %}
           </td>
         </tr>
         {% empty %}
@@ -111,27 +87,7 @@
   <div class="footer-tabla">
     <p id="texto-resultados">Mostrando {{ solicitudes.object_list|length }} de {{ solicitudes.paginator.count }} resultados</p>
 
-    <div class="paginacion" id="paginacion-contenedor">
-      {% if solicitudes.has_previous %}
-        <button type="button" data-pagina="{{ solicitudes.previous_page_number }}">&lt;</button>
-      {% else %}
-        <button type="button" disabled>&lt;</button>
-      {% endif %}
-
-      {% for num in solicitudes.paginator.page_range %}
-        {% if solicitudes.number == num %}
-          <button type="button" class="activo" data-pagina="{{ num }}">{{ num }}</button>
-        {% else %}
-          <button type="button" data-pagina="{{ num }}">{{ num }}</button>
-        {% endif %}
-      {% endfor %}
-
-      {% if solicitudes.has_next %}
-        <button type="button" data-pagina="{{ solicitudes.next_page_number }}">&gt;</button>
-      {% else %}
-        <button type="button" disabled>&gt;</button>
-      {% endif %}
-    </div>
+    {% paginacion_tabla solicitudes %}
   </div>
 </div>
 
@@ -140,7 +96,6 @@
 {{ solicitudes_json|json_script:"solicitudes-data" }}
 {% endblock %}
 
-{% block extra_js %}
-<script src="{% static 'solicitud/js/detalle_solicitud.js' %}"></script>
+{% block scripts_lista %}
 <script src="{% static 'estudiante/js/mis_solicitudes.js' %}"></script>
 {% endblock %}

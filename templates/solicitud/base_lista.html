@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'solicitud/css/lista_solicitudes.css' %}" />
+{% block estilos_tabla %}{% include "componentes/tablas/estilos_datatables.html" %}{% endblock %}
+{% endblock %}
+
+{% block extra_js %}
+<script src="{% static 'solicitud/js/detalle_solicitud.js' %}"></script>
+{% block scripts_lista %}
+{% include "componentes/tablas/scripts_datatables.html" %}
+{% endblock %}
+{% endblock %}

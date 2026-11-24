@@ -1,0 +1,25 @@
+@import url("./base.css") layer(hephys-base);
+
+:root,
+html[data-theme] {
+  --primary: var(--azul);
+  --secondary: var(--azul-oscuro);
+  --header-bg: var(--azul);
+  --header-branding-color: var(--blanco);
+  --breadcrumbs-fg: var(--azul-claro);
+  --breadcrumbs-link-fg: var(--blanco);
+  --breadcrumbs-bg: var(--azul-oscuro);
+  --button-bg: var(--azul);
+  --button-hover-bg: var(--azul-oscuro);
+  --default-button-bg: var(--azul-oscuro);
+  --default-button-hover-bg: var(--azul);
+}
+
+#site-name {
+  font-weight: 650;
+}
+
+#site-name a:link,
+#site-name a:visited {
+  color: var(--blanco);
+}

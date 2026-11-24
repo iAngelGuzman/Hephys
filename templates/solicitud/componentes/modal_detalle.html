@@ -18,6 +18,8 @@ que deja la vista con |json_script:"solicitudes-data".
   data-url-horario="{% url 'estudiante:ver_horario_pdf' 0 %}"
   data-url-comprobante="{% url 'estudiante:ver_comprobante_pdf' %}"
   data-url-documento-medico="{% url 'estudiante:ver_documento_medico' 0 %}"
+  data-url-comprobante-ingles="{% url 'estudiante:ver_comprobante_ingles' 0 %}"
+  data-url-resolucion="{% url 'estudiante:ver_resolucion' 0 %}"
 >
   <div class="modal-contenido">
     <div class="modal-header">
@@ -93,6 +95,14 @@ que deja la vista con |json_script:"solicitudes-data".
           <div class="dato">
             <span>Estado</span>
             <strong id="modalEstado">-</strong>
+          </div>
+          <div class="dato dato--completo oculto" data-dato-traspaso>
+            <span>Institución de origen</span>
+            <strong id="modalInstitucionOrigen">-</strong>
+          </div>
+          <div class="dato dato--completo oculto" data-dato-traspaso>
+            <span>Materias de origen</span>
+            <strong id="modalMateriasOrigen">-</strong>
           </div>
           <div class="dato dato--completo oculto" id="contenedorMotivoBaja">
             <span id="etiquetaMotivo">Motivo de la baja</span>

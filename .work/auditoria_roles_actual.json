@@ -1,0 +1,62 @@
+[
+  {
+    "rol": "alumno",
+    "vista": "solicitud:lista_tramites",
+    "estado": 200,
+    "perfil_estudiante": true
+  },
+  {
+    "rol": "alumno",
+    "vista": "solicitud:solicitar_ingles",
+    "estado": 200,
+    "perfil_estudiante": true
+  },
+  {
+    "rol": "alumno",
+    "vista": "estudiante:mis_solicitudes",
+    "estado": 200,
+    "perfil_estudiante": true
+  },
+  {
+    "rol": "secretaria_grupo",
+    "vista": "secretaria:dashboard",
+    "estado": 200,
+    "perfil_estudiante": false
+  },
+  {
+    "rol": "secretaria_grupo",
+    "vista": "secretaria:historial_solicitudes",
+    "estado": 200,
+    "perfil_estudiante": false
+  },
+  {
+    "rol": "coordinador",
+    "vista": "coordinacion:dashboard",
+    "estado": 200,
+    "perfil_estudiante": false
+  },
+  {
+    "rol": "coordinador",
+    "vista": "coordinacion:historial",
+    "estado": 200,
+    "perfil_estudiante": false
+  },
+  {
+    "rol": "administrador",
+    "vista": "administrador:dashboard",
+    "estado": 200,
+    "perfil_estudiante": false
+  },
+  {
+    "rol": "administrador",
+    "vista": "administrador:control_usuarios",
+    "estado": 200,
+    "perfil_estudiante": false
+  },
+  {
+    "rol": "administrador",
+    "vista": "administrador:solicitudes_pendientes",
+    "estado": 200,
+    "perfil_estudiante": false
+  }
+]

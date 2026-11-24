@@ -1,10 +1,12 @@
 import json
 import logging
 
+from django.contrib import messages
 from django.db import transaction
 from django.db.models import Q
 from django.http import Http404, JsonResponse
 from django.shortcuts import get_object_or_404, render
+from django.utils import timezone
 from django.views.decorators.http import require_POST
 
 from app.models.estudiante import Estudiante
@@ -31,19 +33,27 @@ def dashboard(request):
     secretaria_perfil = _perfil_secretaria(request)
 
     solicitudes = (
-        Solicitud.objects.select_related("estudiante")
-        .prefetch_related("comprobantes")
+        Solicitud.objects.exclude(tipo_tramite=Solicitud.TipoTramite.INGLES).select_related("estudiante", "traspaso")
+        .prefetch_related("comprobantes", "traspaso__detalles")
         .filter(
             estudiante__secretaria=secretaria_perfil, estado=Solicitud.Estado.PENDIENTE
         )
     )
+
+    tipo = request.GET.get("tipo", "").strip()
+    if tipo in Solicitud.TipoTramite.values:
+        solicitudes = solicitudes.filter(tipo_tramite=tipo)
 
     datos_json = [sol.a_dict() for sol in solicitudes]
 
     return render(
         request,
         "secretaria/dashboard.html",
-        {"solicitudes": solicitudes, "solicitudes_json": datos_json},
+        {
+            "solicitudes": solicitudes,
+            "solicitudes_json": datos_json,
+            "tipo_seleccionado": tipo,
+        },
     )
 
 
@@ -59,6 +69,22 @@ class SolicitudNoAprobable(Exception):
         super().__init__(mensaje)
         self.mensaje = mensaje
         self.status = status
+
+
+def _leer_dictamen(request):
+    """
+    Lee el dictamen opcional del cuerpo JSON. Si la petición no trae cuerpo
+    (el modal puede aprobar sin texto), se usa un dictamen automático.
+    """
+    if not request.body:
+        return ""
+    try:
+        datos = json.loads(request.body)
+    except (json.JSONDecodeError, UnicodeDecodeError):
+        return ""
+    if not isinstance(datos, dict):
+        return ""
+    return str(datos.get("dictamen", "")).strip()
 
 
 def _descontar_cupos(solicitud):
@@ -113,11 +139,13 @@ def _registrar_baja(solicitud):
 @require_POST
 def aprobar_solicitud(request, solicitud_id):
     secretaria_perfil = _perfil_secretaria(request)
-
+    dictamen = _leer_dictamen(request) or (
+        "Aprobado por la secretaría de grupo."
+    )
     try:
         with transaction.atomic():
             solicitud = get_object_or_404(
-                Solicitud.objects.select_for_update(),
+                Solicitud.objects.select_for_update().exclude(tipo_tramite=Solicitud.TipoTramite.INGLES),
                 id=solicitud_id,
                 estudiante__secretaria=secretaria_perfil,
             )
@@ -133,7 +161,11 @@ def aprobar_solicitud(request, solicitud_id):
             if solicitud.tipo_tramite == Solicitud.TipoTramite.BAJA:
                 _registrar_baja(solicitud)
 
-            campos = ["estado"]
+            campos = ["estado", "revisor", "fecha_dictamen", "dictamen"]
+            solicitud.revisor = request.user
+            solicitud.fecha_dictamen = timezone.now()
+            solicitud.dictamen = dictamen
+
             if solicitud.tipo_tramite == Solicitud.TipoTramite.CONSTANCIA:
                 solicitud.estado = Solicitud.Estado.PENDIENTE_FIRMA
                 solicitud.observaciones = (
@@ -142,6 +174,7 @@ def aprobar_solicitud(request, solicitud_id):
                 campos.append("observaciones")
             else:
                 solicitud.estado = Solicitud.Estado.ACEPTADA
+
             solicitud.save(update_fields=campos)
 
     except SolicitudNoAprobable as error:
@@ -160,6 +193,10 @@ def aprobar_solicitud(request, solicitud_id):
             status=500,
         )
 
+    if solicitud.estado == Solicitud.Estado.PENDIENTE_FIRMA:
+        messages.success(request, "La constancia se turnó para firma.")
+    else:
+        messages.success(request, "La solicitud se aprobó correctamente.")
     return JsonResponse(
         {"success": True, "nuevo_estado": solicitud.get_estado_display()}
     )
@@ -190,7 +227,7 @@ def rechazar_solicitud(request, solicitud_id):
     try:
         with transaction.atomic():
             solicitud = get_object_or_404(
-                Solicitud.objects.select_for_update(),
+                Solicitud.objects.select_for_update().exclude(tipo_tramite=Solicitud.TipoTramite.INGLES),
                 id=solicitud_id,
                 estudiante__secretaria=secretaria_perfil,
             )
@@ -202,7 +239,20 @@ def rechazar_solicitud(request, solicitud_id):
 
             solicitud.estado = Solicitud.Estado.RECHAZADA
             solicitud.observaciones = motivo
-            solicitud.save(update_fields=["estado", "observaciones"])
+            solicitud.motivo_rechazo = motivo
+            solicitud.dictamen = motivo
+            solicitud.revisor = request.user
+            solicitud.fecha_dictamen = timezone.now()
+            solicitud.save(
+                update_fields=[
+                    "estado",
+                    "observaciones",
+                    "motivo_rechazo",
+                    "dictamen",
+                    "revisor",
+                    "fecha_dictamen",
+                ]
+            )
 
     except SolicitudNoAprobable as error:
         return JsonResponse(
@@ -220,6 +270,7 @@ def rechazar_solicitud(request, solicitud_id):
             status=500,
         )
 
+    messages.success(request, "La solicitud se rechazó correctamente.")
     return JsonResponse({"success": True})
 
 
@@ -227,8 +278,8 @@ def rechazar_solicitud(request, solicitud_id):
 def historial_solicitudes(request):
     secretaria_perfil = _perfil_secretaria(request)
     solicitudes = (
-        Solicitud.objects.select_related("estudiante")
-        .prefetch_related("comprobantes")
+        Solicitud.objects.exclude(tipo_tramite=Solicitud.TipoTramite.INGLES).select_related("estudiante", "traspaso")
+        .prefetch_related("comprobantes", "traspaso__detalles")
         .filter(estudiante__secretaria=secretaria_perfil)
         .filter(
             Q(estado__in=[Solicitud.Estado.ACEPTADA, Solicitud.Estado.RECHAZADA])

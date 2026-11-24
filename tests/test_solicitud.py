@@ -40,16 +40,18 @@ class BaseTramites(TestCase):
 class PantallasAlumnoTests(BaseTramites):
     def test_se_ven_todos_los_tramites(self):
         respuesta = self.client.get(reverse("solicitud:lista_tramites"))
+        self.assertContains(respuesta, "<h2>Acreditación de inglés</h2>", html=True)
         self.assertContains(respuesta, "Justificante Médico")
         self.assertContains(respuesta, "Constancia de Estudios")
         self.assertContains(respuesta, "Examen Extraordinario")
         self.assertContains(respuesta, "Altas / Bajas")
 
-    def test_no_se_puede_entrar_a_los_tramites(self):
+    def test_solo_los_tramites_implementados_tienen_acceso(self):
         respuesta = self.client.get(reverse("solicitud:lista_tramites"))
-        # Los botones "Solicitar" se ven, pero no son enlaces a ningún trámite.
-        self.assertContains(respuesta, 'class="btn-solicitar"', count=4)
-        self.assertContains(respuesta, 'href="/solicitudes/', count=1)  # solo el menú lateral
+        # Hay seis tarjetas; Inglés y Traspaso ya tienen formulario conectado.
+        self.assertContains(respuesta, 'disabled>Próximamente</button>', count=4)
+        self.assertContains(respuesta, 'href="/solicitudes/ingles/"', count=1)
+        self.assertContains(respuesta, 'href="/solicitudes/traspaso/"', count=1)
         self.assertEqual(self.client.get("/solicitudes/constancia-estudios/").status_code, 404)
 
 

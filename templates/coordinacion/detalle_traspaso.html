@@ -1,0 +1,120 @@
+{% extends "base.html" %}
+{% load static navegacion %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'solicitud/css/traspaso.css' %}" />
+{% endblock %}
+
+{% block content %}
+<div class="detalle-traspaso">
+  <h1>{% titulo_pagina %}</h1>
+
+  <div class="panel">
+    <div class="datos-grid">
+      <div class="dato"><span>Folio</span><strong>S{{ solicitud.id|stringformat:"05d" }}</strong></div>
+      <div class="dato"><span>Estado</span><strong>{{ solicitud.get_estado_display }}</strong></div>
+      <div class="dato"><span>Matrícula</span><strong>{{ solicitud.estudiante.matricula }}</strong></div>
+      <div class="dato"><span>Estudiante</span><strong>{{ solicitud.estudiante.nombres }} {{ solicitud.estudiante.apellido_paterno }} {{ solicitud.estudiante.apellido_materno }}</strong></div>
+      <div class="dato"><span>Programa educativo</span><strong>{{ solicitud.estudiante.carrera }}</strong></div>
+      <div class="dato"><span>Institución de origen</span><strong>{{ traspaso.institucion_origen }}</strong></div>
+      <div class="dato"><span>Carrera de origen</span><strong>{{ traspaso.carrera_origen }}</strong></div>
+      <div class="dato"><span>Promedio de origen</span><strong>{{ traspaso.promedio_origen|default:"-" }}</strong></div>
+      <div class="dato"><span>Semestre de origen</span><strong>{{ traspaso.semestre_origen|default:"-" }}</strong></div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>Materias y equivalencias</h2>
+    <form method="post" action="{% url 'coordinacion:aprobar_traspaso' solicitud.id %}">
+      {% csrf_token %}
+      <div class="tabla">
+      <table>
+        <thead>
+          <tr>
+            <th>Materia de origen</th>
+            <th>Clave</th>
+            <th>Créditos</th>
+            <th>Calificación</th>
+            <th>Equivalencia</th>
+            <th>Materia destino</th>
+            <th>Créditos destino</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for detalle in detalles %}
+          <tr>
+            <td>{{ detalle.materia_origen }}</td>
+            <td>{{ detalle.clave_origen|default:"-" }}</td>
+            <td>{{ detalle.creditos_origen }}</td>
+            <td>{{ detalle.calificacion_origen }}</td>
+            <td>
+              {% if puede_dictaminar %}
+              <select name="estado_{{ detalle.id }}">
+                {% for valor, nombre in estados_equivalencia %}
+                <option value="{{ valor }}" {% if detalle.estado_equivalencia == valor %}selected{% endif %}>{{ nombre }}</option>
+                {% endfor %}
+              </select>
+              {% else %}
+              {{ detalle.get_estado_equivalencia_display }}
+              {% endif %}
+            </td>
+            <td>
+              {% if puede_dictaminar %}
+              <input type="text" name="materia_destino_{{ detalle.id }}" value="{{ detalle.materia_destino_nombre }}" maxlength="200" />
+              {% else %}
+              {{ detalle.materia_destino_nombre|default:"-" }}
+              {% endif %}
+            </td>
+            <td>
+              {% if puede_dictaminar %}
+              <input type="number" name="creditos_destino_{{ detalle.id }}" value="{{ detalle.creditos_destino|default_if_none:'' }}" min="1" max="60" />
+              {% else %}
+              {{ detalle.creditos_destino|default:"-" }}
+              {% endif %}
+            </td>
+          </tr>
+          {% empty %}
+          <tr><td colspan="7">El expediente no tiene materias registradas.</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+      </div>
+
+      {% if puede_dictaminar %}
+      <div class="campo">
+        <label for="dictamen">Dictamen de coordinación</label>
+        <textarea id="dictamen" name="dictamen" rows="4" maxlength="1000" required placeholder="Describe el criterio de equivalencia aplicado."></textarea>
+      </div>
+      <div class="acciones">
+        <button type="submit" class="btn btn-primario">Aprobar y turnar a Secretaría Académica</button>
+      </div>
+      {% endif %}
+    </form>
+  </div>
+
+  {% if puede_dictaminar %}
+  <div class="panel">
+    <h2>Rechazar expediente</h2>
+    <form method="post" action="{% url 'coordinacion:rechazar_traspaso' solicitud.id %}">
+      {% csrf_token %}
+      <div class="campo">
+        <label for="motivo">Motivo del rechazo</label>
+        <textarea id="motivo" name="motivo" rows="3" maxlength="1000" required placeholder="Explica por qué no procede el traspaso."></textarea>
+      </div>
+      <div class="acciones">
+        <button type="submit" class="btn btn-outline-danger">Rechazar traspaso</button>
+      </div>
+    </form>
+  </div>
+  {% endif %}
+
+  {% if solicitud.dictamen %}
+  <div class="panel">
+    <h2>Dictamen registrado</h2>
+    <p>{{ solicitud.dictamen }}</p>
+    <p><strong>Responsable:</strong> {{ solicitud.revisor.nombre|default:"-" }}</p>
+    <p><strong>Fecha:</strong> {{ solicitud.fecha_dictamen|date:"d/m/Y H:i"|default:"-" }}</p>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

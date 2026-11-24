@@ -1,48 +1,39 @@
-{% load static %}
-<!doctype html>
-<html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{% block title %}Sistema de Solicitudes{% endblock %}</title>
-
-    <link rel="stylesheet" href="{% static 'css/base.css' %}" />
-    <link rel="stylesheet" href="{% static 'css/topbar.css' %}" />
-    <link rel="stylesheet" href="{% static 'css/sidebar.css' %}" />
-    <link rel="stylesheet" href="{% static 'css/boton_regresar.css' %}" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
-    {% block extra_css %}{% endblock %}
-  </head>
-
-  <body>
-    {% include "topbar.html" %}
-
-    <div class="layout">
-      {% if user.rol == "alumno" %}
-        {% include "estudiante/sidebar_alumno.html" %}
-      {% elif user.rol == "secretaria_grupo" %}
-        {% include "secretaria/sidebar_secretaria.html" %}
-      {% elif user.rol == "administrador" %}
-        {% include "administrador/sidebar_admin.html" %}
-      {% endif %}
-
-      <main class="contenido">
-        {% block mensajes %}
-          {% if messages %}
-            <div class="mensajes">
-              {% for message in messages %}
-                <div class="mensaje mensaje--{{ message.level_tag }}" role="alert">{{ message }}</div>
-              {% endfor %}
-            </div>
-          {% endif %}
-        {% endblock %}
-
-        {% block content %}{% endblock %}
-      </main>
-    </div>
-
-    <script src="{% static 'js/utilidades.js' %}"></script>
-    <script src="{% static 'js/topbar.js' %}"></script>
-    {% block extra_js %}{% endblock %}
-  </body>
-</html>
+{% extends request.fragmento_portal|yesno:"base_fragmento_portal.html,base_documento.html" %}
+{% load static navegacion %}
+{% block estilos %}
+{% if request.fragmento_portal %}
+<meta name="recursos-de-pagina" id="ultimo-estilo-compartido" />
+{% else %}
+<link rel="stylesheet" href="{% static 'css/topbar.css' %}" />
+<link rel="stylesheet" href="{% static 'css/sidebar.css' %}" />
+<link rel="stylesheet" id="ultimo-estilo-compartido" href="{% static 'css/boton_regresar.css' %}" />
+{% endif %}
+{% block extra_css %}{% endblock %}
+{% if not request.fragmento_portal %}
+<link rel="stylesheet" id="estilos-institucionales" href="{% static 'css/institucional.css' %}" />
+<link rel="expect" href="#contexto-pagina" blocking="render" />
+{% endif %}
+{% endblock %}
+{% block layout_class %}hephys-app d-flex flex-column p-0{% endblock %}
+{% block body %}
+{% if request.fragmento_portal %}
+<nav id="menuLateral">{% menu_lateral %}</nav>
+{% else %}
+<a class="skip-link" href="#contenido-principal">Saltar al contenido</a>
+{% include "topbar.html" %}
+{% include "sidebar.html" %}
+{% endif %}
+<main class="contenido d-flex flex-column" id="contenido-principal" tabindex="-1" data-cuenta="{{ user.pk }}:{{ user.rol }}:{{ user.username }}">
+<div class="contexto-pagina" id="contexto-pagina">
+{% ruta_institucional %}
+</div>
+{% block mensajes %}{% include "componentes/mensajes.html" with messages=messages only %}{% endblock %}
+{% block content %}{% endblock %}
+</main>
+{% if not request.fragmento_portal %}{% include "componentes/pie_institucional.html" only %}{% endif %}
+{% endblock %}
+{% block scripts %}
+{% if not request.fragmento_portal %}<script src="{% static 'js/utilidades.js' %}"></script>{% endif %}
+<div id="scripts-pagina" hidden>{% block extra_js %}{% endblock %}</div>
+{% if not request.fragmento_portal %}<script src="{% static 'js/navegacion_portal.js' %}"></script>{% endif %}
+{% endblock %}

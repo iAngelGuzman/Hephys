@@ -1,0 +1,17 @@
+{% extends "usuario/base_auth.html" %}
+
+{% block content %}
+{% if validlink %}
+  {% include "usuario/componentes/encabezado_formulario.html" with icono="fa-lock" %}
+  <form method="post" class="auth-form" novalidate>
+    {% csrf_token %}
+    {% include "usuario/componentes/errores_formulario.html" with form=form only %}
+    {% include "usuario/componentes/campo_formulario.html" with campo=form.new_password1 contrasena=True only %}
+    {% include "usuario/componentes/campo_formulario.html" with campo=form.new_password2 contrasena=True only %}
+    <button type="submit" class="btn btn-primary auth-submit">Guardar nueva contraseña</button>
+  </form>
+{% else %}
+  {% include "usuario/componentes/encabezado_formulario.html" with icono="fa-key" instrucciones="El enlace de recuperación venció, ya se usó o es inválido." %}
+  <a class="btn btn-primary auth-submit" href="{% url 'usuario:recuperar_contrasena' %}">Solicitar otro enlace</a>
+{% endif %}
+{% endblock %}

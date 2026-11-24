@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% load static navegacion %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'solicitud/css/lista_solicitudes.css' %}" />
+{% include "componentes/tablas/estilos_datatables.html" %}
+{% endblock %}
+
+{% block content %}
+<div class="contenedor">
+  <h1>{% titulo_pagina %}</h1>
+
+  <div class="tabla tabla-interactiva">
+    <table data-tabla-interactiva>
+      <thead>
+        <tr>
+          <th>Folio</th>
+          <th>Matrícula</th>
+          <th>Estudiante</th>
+          <th>Institución de origen</th>
+          <th>Estado</th>
+          <th>Fecha de dictamen</th>
+          <th>Acción</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for solicitud in solicitudes %}
+        <tr>
+          <td>S{{ solicitud.id|stringformat:"05d" }}</td>
+          <td>{{ solicitud.estudiante.matricula }}</td>
+          <td>
+            {{ solicitud.estudiante.nombres }}
+            {{ solicitud.estudiante.apellido_paterno }}
+            {{ solicitud.estudiante.apellido_materno }}
+          </td>
+          <td>{{ solicitud.traspaso.institucion_origen }}</td>
+          <td>
+            <span class="badge {% if solicitud.estado == 'aceptada' %} verde {% else %} rojo {% endif %}">
+              {{ solicitud.get_estado_display }}
+            </span>
+          </td>
+          <td data-order="{{ solicitud.fecha_dictamen|date:'YmdHis' }}">{{ solicitud.fecha_dictamen|date:"d/m/Y H:i"|default:"-" }}</td>
+          <td>
+            <a class="btn-abrir" href="{% url 'coordinacion:detalle_traspaso' solicitud.id %}">
+              Ver
+            </a>
+          </td>
+        </tr>
+        {% empty %}
+        <tr>
+          <td colspan="7">Todavía no hay traspasos dictaminados.</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}{% include "componentes/tablas/scripts_datatables.html" %}{% endblock %}

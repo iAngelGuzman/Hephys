@@ -1,7 +1,5 @@
 {% extends "base.html" %}
-{% load static %}
-
-{% block title %}Subir Oferta Educativa{% endblock %}
+{% load static navegacion %}
 
 {% block extra_css %}
 <link rel="stylesheet" href="{% static 'administrador/css/subir_oferta.css' %}" />
@@ -9,7 +7,7 @@
 
 {% block content %}
 <section class="tramites-page section-subir-oferta">
-    <h1>Subir Oferta Educativa por PDF</h1>
+    <h1>{% titulo_pagina %}</h1>
     <p class="descripcion">Sube el archivo PDF oficial con la estructura de horarios y bloques. El sistema procesará automáticamente las materias y los NRCs.</p>
 
 
@@ -29,7 +27,7 @@
 
             <div class="acciones-formulario">
                 <button type="submit" class="btn-primary">
-                    <i class="bi bi-upload"></i> Procesar y Subir Oferta
+                    <i class="fa-solid fa-arrow-up-from-bracket" aria-hidden="true"></i> Procesar y Subir Oferta
                 </button>
                 <a href="{% url 'administrador:configurar_altas_bajas' %}" class="btn-regresar">
                     Regresar

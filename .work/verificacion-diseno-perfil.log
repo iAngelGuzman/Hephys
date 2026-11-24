@@ -1,0 +1,361 @@
+Creating test database for alias 'default'...
+
+[WARNING] django.request: Forbidden (Permission denied): /secretaria/aprobar/999999/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /coordinacion/traspaso/999999/aprobar/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /administrador/usuarios/crear/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /solicitudes/ingles/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /coordinacion/traspaso/999999/aprobar/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /administrador/usuarios/crear/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /solicitudes/ingles/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /secretaria/aprobar/999999/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /administrador/usuarios/crear/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /solicitudes/ingles/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /secretaria/aprobar/999999/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /coordinacion/traspaso/999999/aprobar/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+......[WARNING] django.request: Forbidden (Permission denied): /administrador/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+..[WARNING] django.request: Forbidden (Permission denied): /secretaria/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /coordinacion/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /administrador/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /solicitudes/lista-tramites/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /coordinacion/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /administrador/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /solicitudes/lista-tramites/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /secretaria/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /administrador/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /solicitudes/lista-tramites/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /secretaria/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+[WARNING] django.request: Forbidden (Permission denied): /coordinacion/
+Traceback (most recent call last):
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\JoseANG3L\Desktop\UV\Semestre 7\Proyecto Integrador\Hephys\Pagina Web\Hephys\app\controllers\decoradores.py", line 14, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: No tienes permiso para acceder a esta sección.
+...
+----------------------------------------------------------------------
+Ran 11 tests in 3.608s
+
+OK
+Destroying test database for alias 'default'...
+
+Found 11 test(s).
+System check identified no issues (0 silenced).

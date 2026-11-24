@@ -1,0 +1,13 @@
+{% load navegacion %}
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>{% block title %}{% titulo_pagina %}{% endblock %} · Hephys</title>
+    {% block estilos %}{% endblock %}
+  </head>
+  <body class="hephys-app">
+    {% block body %}{% endblock %}
+    {% block scripts %}{% endblock %}
+  </body>
+</html>

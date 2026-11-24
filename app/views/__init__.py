@@ -15,6 +15,7 @@ _MODULOS = {
     "estudiante": "estudiante",
     "secretaria": "secretaria",
     "administracion": "administracion",
+    "coordinacion": "coordinacion",
     "tramites": "tramites",
     "salud": "salud",
     "forms": "forms",
@@ -33,6 +34,8 @@ _MAPA = {
     "ver_horario_pdf": ("estudiante", "ver_horario_pdf"),
     "ver_comprobante_pdf": ("estudiante", "ver_comprobante_pdf"),
     "ver_documento_medico": ("estudiante", "ver_documento_medico"),
+    "ver_resolucion": ("estudiante", "ver_resolucion"),
+    "solicitar_traspaso": ("tramites", "solicitar_traspaso"),
     # Secretaría
     "dashboard_secretaria": ("secretaria", "dashboard"),
     "aprobar_solicitud_secretaria": ("secretaria", "aprobar_solicitud"),
@@ -56,6 +59,12 @@ _MAPA = {
         "administracion",
         "historial_solicitudes",
     ),
+    # Coordinación académica (Traspaso)
+    "dashboard_coordinacion": ("coordinacion", "dashboard"),
+    "historial_traspasos_coordinacion": ("coordinacion", "historial"),
+    "detalle_traspaso_coordinacion": ("coordinacion", "detalle_traspaso"),
+    "aprobar_traspaso_coordinacion": ("coordinacion", "aprobar_traspaso"),
+    "rechazar_traspaso_coordinacion": ("coordinacion", "rechazar_traspaso"),
 }
 
 

@@ -1,0 +1,7 @@
+{% extends "usuario/base_auth.html" %}
+
+{% block content %}
+{% include "usuario/componentes/encabezado_formulario.html" with icono="fa-envelope" instrucciones="Si los datos coinciden con una cuenta activa, recibirás un enlace para crear una contraseña nueva." %}
+<p>El enlace vence en 30 minutos. Si el correo tarda en aparecer, revisa la carpeta de correo no deseado.</p>
+<a class="btn btn-primary auth-submit" href="{% url 'usuario:login' %}">Volver al inicio de sesión</a>
+{% endblock %}

@@ -1,0 +1,21 @@
+{% load static navegacion %}
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#12489e" />
+    <title>{% block title %}{% titulo_pagina %}{% endblock %} · Hephys</title>
+    <link rel="stylesheet" href="{% static 'vendor/bootstrap/bootstrap.min.css' %}" />
+    <link rel="stylesheet" href="{% static 'vendor/fontawesome/css/fontawesome.min.css' %}" />
+    <link rel="stylesheet" href="{% static 'vendor/fontawesome/css/solid.min.css' %}" />
+    <link rel="stylesheet" href="{% static 'css/base.css' %}" />
+    {% block estilos %}{% endblock %}
+  </head>
+  <body class="{% block layout_class %}{% endblock %} {% block body_class %}{% endblock %}">
+    {% block body %}{% endblock %}
+    <script src="{% static 'vendor/bootstrap/bootstrap.bundle.min.js' %}"></script>
+    <script src="{% static 'js/ciclo_pagina.js' %}"></script>
+    {% block scripts %}{% endblock %}
+  </body>
+</html>

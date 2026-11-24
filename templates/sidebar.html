@@ -1,0 +1,11 @@
+{% load navegacion %}
+<aside class="sidebar offcanvas-lg offcanvas-start" tabindex="-1" id="menuLateral" aria-labelledby="tituloMenuLateral">
+<div class="offcanvas-header d-lg-none"><h2 class="offcanvas-title" id="tituloMenuLateral">Menú principal</h2><button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" data-bs-target="#menuLateral" aria-label="Cerrar menú"></button></div>
+<div class="offcanvas-body d-flex flex-column overflow-y-auto">
+<div class="sidebar-intro"><span class="sidebar-eyebrow d-block">ESPACIO DE TRABAJO</span><strong>{{ user.get_rol_display }}</strong></div>
+<nav class="d-flex flex-column gap-1" aria-label="Navegación principal">
+{% menu_lateral %}
+</nav>
+<div class="sidebar-institution d-flex flex-column align-items-start"><span class="institution-icon d-grid"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></span><strong>Universidad Veracruzana</strong><span>Facultad de Estadística<br />e Informática</span><small>Región Xalapa</small></div>
+</div>
+</aside>

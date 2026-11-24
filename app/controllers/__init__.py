@@ -22,6 +22,18 @@ _MAPA = {
     "crear_solicitudes_baja": "servicios_solicitud",
     "crear_solicitud_constancia": "servicios_solicitud",
     "crear_solicitud_justificante": "servicios_solicitud",
+    "crear_solicitud_ingles": "servicios_solicitud",
+    # Traspaso de asignaturas
+    "crear_traspaso": "servicios_traspaso",
+    "aprobar_traspaso_coordinacion": "servicios_traspaso",
+    "rechazar_traspaso_coordinacion": "servicios_traspaso",
+    "aprobar_traspaso_academica": "servicios_traspaso",
+    "rechazar_traspaso_academica": "servicios_traspaso",
+    # Resoluciones
+    "generar_pdf": "resoluciones",
+    "emitir_resolucion": "resoluciones",
+    "emitir_resolucion_ingles": "resoluciones",
+    "emitir_resolucion_traspaso": "resoluciones",
     # Reglas académicas
     "tramite_abierto": "reglas",
     "validar_tramite_abierto": "reglas",

@@ -1,0 +1,8 @@
+<header class="dialogo-usuarios__encabezado">
+    <i class="fa-solid {{ icono }} dialogo-usuarios__icono" aria-hidden="true"></i>
+    <div>
+        <h2 id="{{ titulo_id }}">{{ titulo }}</h2>
+        {% if contexto_id %}<p id="{{ contexto_id }}" class="dialogo-usuarios__contexto"></p>{% endif %}
+    </div>
+    <button type="button" class="btn-close" data-cerrar-modal aria-label="Cerrar"></button>
+</header>

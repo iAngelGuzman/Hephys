@@ -1,0 +1,102 @@
+[
+  {
+    "vista": "usuario:login",
+    "estado": 200,
+    "perfil": null
+  },
+  {
+    "vista": "usuario:registrar_alumno",
+    "estado": 200,
+    "perfil": null
+  },
+  {
+    "vista": "solicitud:lista_tramites",
+    "estado": 200,
+    "perfil": "demo_alumno"
+  },
+  {
+    "vista": "solicitud:solicitar_ingles",
+    "estado": 200,
+    "perfil": "demo_alumno"
+  },
+  {
+    "vista": "solicitud:solicitar_traspaso",
+    "estado": 200,
+    "perfil": "demo_alumno"
+  },
+  {
+    "vista": "estudiante:mis_solicitudes",
+    "estado": 200,
+    "perfil": "demo_alumno"
+  },
+  {
+    "vista": "estudiante:historial_solicitudes",
+    "estado": 200,
+    "perfil": "demo_alumno"
+  },
+  {
+    "vista": "secretaria:dashboard",
+    "estado": 200,
+    "perfil": "demo_secretaria"
+  },
+  {
+    "vista": "secretaria:historial_solicitudes",
+    "estado": 200,
+    "perfil": "demo_secretaria"
+  },
+  {
+    "vista": "coordinacion:dashboard",
+    "estado": 200,
+    "perfil": "demo_coordinacion"
+  },
+  {
+    "vista": "coordinacion:historial",
+    "estado": 200,
+    "perfil": "demo_coordinacion"
+  },
+  {
+    "vista": "coordinacion:detalle_traspaso",
+    "estado": 200,
+    "perfil": "demo_coordinacion"
+  },
+  {
+    "vista": "administrador:dashboard",
+    "estado": 200,
+    "perfil": "demo_admin"
+  },
+  {
+    "vista": "administrador:control_usuarios",
+    "estado": 200,
+    "perfil": "demo_admin"
+  },
+  {
+    "vista": "administrador:solicitudes_pendientes",
+    "estado": 200,
+    "perfil": "demo_admin"
+  },
+  {
+    "vista": "administrador:historial_solicitudes",
+    "estado": 200,
+    "perfil": "demo_admin"
+  },
+  {
+    "vista": "administrador:configurar_examenes",
+    "estado": 200,
+    "perfil": "demo_admin"
+  },
+  {
+    "vista": "administrador:configurar_altas_bajas",
+    "estado": 200,
+    "perfil": "demo_admin"
+  },
+  {
+    "vista": "administrador:subir_oferta_pdf",
+    "estado": 200,
+    "perfil": "demo_admin"
+  },
+  {
+    "vista": "administrador:gestion_cupos",
+    "estado": 200,
+    "perfil": "demo_admin"
+  }
+]

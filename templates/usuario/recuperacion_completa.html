@@ -1,0 +1,6 @@
+{% extends "usuario/base_auth.html" %}
+
+{% block content %}
+{% include "usuario/componentes/encabezado_formulario.html" with icono="fa-circle-check" instrucciones="Ya puedes iniciar sesión con tu nueva contraseña." %}
+<a class="btn btn-primary auth-submit" href="{% url 'usuario:login' %}">Iniciar sesión</a>
+{% endblock %}

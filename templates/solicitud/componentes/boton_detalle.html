@@ -1,0 +1,3 @@
+<button type="button" class="btn-abrir{% if atendida %} deshabilitado{% endif %}"{% if atendida %} disabled{% else %} data-abrir-solicitud="{{ solicitud.id }}"{% endif %}>
+  {% if atendida %}Atendida{% elif es_historial %}Ver detalles{% else %}Abrir{% endif %}
+</button>

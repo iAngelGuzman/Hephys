@@ -1,0 +1,17 @@
+{
+  "forwardAndReverseAgree": true,
+  "sourceSha256": "c4f1c75d656ecae2e687c042fb7316d4de36de573c1025ccab2b8c90a6370617",
+  "workbookCellsCorrect": true,
+  "slideCount": 9,
+  "nativePieValues": [
+    5.0,
+    3.0,
+    20.0
+  ],
+  "packageFiles": [
+    "HEPHYS_Resultados_Octubre_2026_Entrega.pptx",
+    "HEPHYS_Analisis_Octubre_2026.xlsx",
+    "HEPHYS_Exportacion_2026-11-10.json",
+    "LEEME.txt"
+  ]
+}

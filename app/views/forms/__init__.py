@@ -8,17 +8,20 @@ _MAPA = {
     "ComprobantePagoForm": "solicitud",
     "SolicitudConstanciaForm": "solicitud",
     "SolicitudJustificanteForm": "solicitud",
+    "SolicitudInglesForm": "solicitud",
+    "TraspasoForm": "traspaso",
+    "DetalleTraspasoForm": "traspaso",
     "PeriodoTramiteForm": "administrador",
     "CalendarioMatriculaForm": "administrador",
     "SubirOfertaPDFForm": "administrador",
     "SubirCalendarioExamenesForm": "administrador",
     "CrearSecretariaForm": "administrador",
-    "EditarSecretariaForm": "administrador",
+    "EditarUsuarioForm": "administrador",
 }
 
 
 def __getattr__(nombre):
-    if nombre in {"usuario", "solicitud", "administrador"}:
+    if nombre in {"usuario", "solicitud", "traspaso", "administrador"}:
         return importlib.import_module(f"{__name__}.{nombre}")
     modulo = _MAPA.get(nombre)
     if modulo is None:

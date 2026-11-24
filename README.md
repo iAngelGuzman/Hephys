@@ -5,23 +5,58 @@ Estadística e Informática (FEI) de la Universidad Veracruzana.
 
 > **Estado de esta versión.** Están terminados el inicio de sesión, el registro
 > de alumnos, los paneles de la Secretaría Académica y de la secretaria de
-> grupo, y la pantalla **Trámites Escolares**. Cada tarjeta tiene su botón
-> **Solicitar**, pero **las pantallas de cada trámite aún no están incluidas**:
-> construirlas es el trabajo que sigue. La lógica de negocio de esos trámites ya
-> existe en `app/controllers/servicios_solicitud.py`. Antes de empezar, lee
+> grupo, y la pantalla **Trámites Escolares**. De esa pantalla funcionan dos
+> flujos completos: **Acreditación de Inglés** (HEP-09 y HEP-10) y **Traspaso de
+> Asignaturas** (HEP-12, HEP-13 y HEP-15). **Las pantallas de los cuatro flujos
+> de trámite heredados aún no están incluidas**: construirlas es el trabajo que
+> sigue. La lógica de negocio de esos flujos ya existe en
+> `app/controllers/servicios_solicitud.py`.
+>
+> **Inglés** ya tiene formulario, carga PDF protegida, panel de dictamen de la
+> Secretaría Académica, resolución PDF cifrada con AES-256-GCM, hash SHA-256 y
+> pruebas. **Traspaso** tiene modelos de equivalencias, formulario del alumno,
+> panel de coordinación, dictamen final de la Secretaría Académica, resolución
+> protegida y bitácora.
+> La correspondencia completa entre el tablero y el repositorio está en
+> [`TABLERO.md`](TABLERO.md). Antes de empezar, lee
 > [`GUIA_DESARROLLO.md`](GUIA_DESARROLLO.md).
+
+## Nombre y significado
+
+**Hephys** es un juego entre **Hephaestus** (Hefesto, dios griego de la forja y
+la tecnología) y *system*. El logotipo combina un pergamino —los trámites— con
+una pluma griega —la autorización—, y el eslogan del proyecto es
+**"Todos tus trámites, en un solo sistema"**.
 
 ## Roles
 
 | Rol | Qué puede hacer en esta versión |
 |---|---|
 | **Alumno** | Registrarse, iniciar sesión, ver la lista de trámites, consultar "Mis solicitudes" e historial y descargar sus comprobantes. |
-| **Secretaría Académica** (`administrador`) | Configurar periodos de altas y bajas, subir la oferta educativa y el calendario de exámenes, gestionar cupos, administrar usuarios y secretarias, y revisar solicitudes. |
-| **Secretaria de grupo** | Aprobar o rechazar las solicitudes de sus alumnos y consultar su historial. |
-| **Coordinación académica** (`coordinador`) | Rol definido en el modelo `User`, todavía sin vistas propias. |
+| **Secretaría Académica** (`administrador`) | Configurar periodos de altas y bajas, subir la oferta educativa y el calendario de exámenes, gestionar cupos, administrar usuarios y secretarias, emitir el dictamen de Inglés y resolver las solicitudes de Traspaso. |
+| **Secretaria de grupo** | Aprobar o rechazar las solicitudes de sus alumnos, excepto Inglés, cuyo dictamen corresponde a la Secretaría Académica, y consultar su historial. |
+| **Coordinación académica** (`coordinador`) | Revisar expedientes de Traspaso de Asignaturas, dictaminar equivalencias y turnarlos a la Secretaría Académica (HEP-13). |
 
 La autorización se resuelve con el campo `rol` de `usuarios`, no con grupos ni
 permisos individuales de Django.
+
+## Alcance y plan de trabajo
+
+El tablero de Trello organiza el trabajo en cinco fases. El repositorio no
+implementa todavía todo lo planeado; esta tabla resume qué corresponde a cada
+bloque:
+
+| Bloque | Tarjetas | Estado en el repositorio |
+|---|---|---|
+| Base recibida y adaptaciones | HEP-01, HEP-03, HEP-05, HEP-06, HEP-08 | Autenticación, cuatro roles, ORM/MySQL, bitácora y transacciones. La verificación de los ocho puntos de HEP-08 está en [`docs/HEP-08.md`](docs/HEP-08.md); las demás tarjetas conservan sus brechas documentales en `TABLERO.md`. |
+| Pantallas de los trámites heredados | HEP-02, HEP-08 | La lógica de negocio existe, pero las vistas, URLs y plantillas de los cuatro trámites heredados no están incluidas. Inglés sí tiene pantalla. |
+| Acreditación de Inglés | HEP-09, HEP-10 | HEP-09 figura en Terminados. Secretaría Académica resuelve Inglés. El PDF se cifra en reposo con AES-256-GCM y se verifica con SHA-256 en la descarga autorizada. Configuración en [HEP-10](docs/HEP-10.md). |
+| Traspaso de Asignaturas | HEP-12, HEP-13, HEP-15 | Implementado: modelos `traspasos` y `detalles_traspaso`, servicios transaccionales, panel de coordinación, dictamen final, resolución protegida y bitácora. |
+| Calidad, seguridad y operación | HEP-16 a HEP-25 | Parcial: hay configuración de seguridad, pruebas, cifrado en reposo de la resolución de Inglés y guía de despliegue, pero faltan SAST/DAST, pentest, usabilidad, medición de tiempos y manuales por rol. |
+| Tesis | HEP-04, HEP-07, HEP-11, HEP-26 a HEP-28 | Documentos académicos fuera del repositorio. |
+
+La matriz tarjeta por tarjeta, con evidencia y brechas, está en
+[`TABLERO.md`](TABLERO.md).
 
 ## Tecnologías
 
@@ -36,9 +71,15 @@ permisos individuales de Django.
 | Estáticos | WhiteNoise |
 | Producción | Gunicorn |
 | Configuración | `python-decouple` (`.env`) |
-| Frontend | HTML, CSS y JavaScript sin frameworks |
+| Frontend | Plantillas Django, Bootstrap 5.3.8, Font Awesome Free 6.7.2, CSS y JavaScript |
 
 El proyecto usa **solo MySQL**; no hay soporte para SQLite.
+
+HEP-09 permite solicitar Inglés desde **Trámites Escolares → Acreditación de
+Inglés** con un comprobante PDF obligatorio de hasta 5 MB y observaciones
+opcionales. Valida estructura y páginas, guarda el archivo privado y permite
+consultar el trámite en **Mis solicitudes**. La evidencia de implementación y
+los límites de la validación están en [`docs/HEP-09.md`](docs/HEP-09.md).
 
 ## Estructura del proyecto
 
@@ -60,19 +101,21 @@ Hephys/
 │   │   ├── limite_intentos.py              # Protección contra fuerza bruta
 │   │   ├── middleware.py / signals.py      # Auditoría automática
 │   │   └── constantes_*.py / excepciones_*.py
-│   ├── migrations/               # 0001_initial, 0002_catalogo_inicial, 0003_limpieza_tablas
+│   ├── migrations/               # 0001_initial a 0005_traspaso_dictamen_resolucion
 │   ├── management/commands/      # verificar_bd
 │   ├── models/                   # Persistencia (ORM sobre MySQL)
 │   │   ├── usuario.py            # User, roles y estado de la cuenta
 │   │   ├── estudiante.py         # Estudiante
 │   │   ├── secretaria.py         # Secretaria de grupo
 │   │   ├── solicitud.py          # Solicitud, bitácora, comprobantes y periodos
+│   │   ├── traspaso.py           # Traspaso, detalles de equivalencia y estados
 │   │   └── administrador.py      # Carrera y horarios de examen
 │   ├── templatetags/             # Filtros de plantillas
 │   └── views/                    # Vistas y formularios por rol
 │       ├── autenticacion.py      # Login, logout y registro
 │       ├── estudiante.py         # Mis solicitudes, historial y documentos
 │       ├── secretaria.py         # Panel y revisión de solicitudes
+│       ├── coordinacion.py       # Panel de dictamen de Traspaso
 │       ├── administracion.py     # Panel de la Secretaría Académica
 │       ├── tramites.py           # Lista de trámites del alumno
 │       ├── salud.py              # Sonda /health
@@ -88,7 +131,7 @@ Hephys/
 │   ├── static/                   # CSS, JS e imágenes compartidas y por módulo
 │   └── README.md
 ├── storage/                      # Documentos fuera de la zona pública
-│   ├── secure_uploads/           # Zona reservada para documentos sensibles
+│   ├── secure_uploads/           # Documentos sensibles; incluye acreditacion_ingles/
 │   └── resoluciones/             # Resoluciones y constancias emitidas
 ├── templates/                    # Plantillas compartidas y por módulo
 ├── tests/                        # Pruebas automatizadas
@@ -97,6 +140,7 @@ Hephys/
 ├── .env.example                  # Plantilla de variables de entorno
 ├── ESTRUCTURA.md                 # Mapeo detallado de la estructura
 ├── GUIA_DESARROLLO.md            # Cómo continuar el proyecto
+├── TABLERO.md                    # Trazabilidad entre el tablero y el repositorio
 ├── manage.py
 └── requirements.txt
 ```
@@ -104,13 +148,20 @@ Hephys/
 ## Base de datos
 
 La fuente de verdad del esquema son los modelos de Django. El esquema actual
-tiene **18 tablas**:
+tiene **21 tablas**:
 
 | Grupo | Tablas |
 |---|---|
-| Modelo relacional | `usuarios`, `estudiantes`, `secretarias`, `tramites`, `bitacora_transaccional`, `comprobantes_pago` |
+| Modelo relacional | `usuarios`, `estudiantes`, `secretarias`, `tramites`, `bitacora_transaccional`, `comprobantes_pago`, `comprobantes_ingles`, `traspasos`, `detalles_traspaso` |
 | Apoyo | `app_periodotramite`, `app_calendariomatricula`, `app_experienciaeducativa`, `app_experienciaeducativaoferta`, `app_carrera`, `app_horarioexamen` |
 | Infraestructura Django | `auth_permission`, `django_admin_log`, `django_content_type`, `django_migrations`, `django_session`, `cache_sistema` |
+
+> `comprobantes_ingles` guarda el nombre UUID, el hash SHA-256 y el
+> tamaño del PDF; el archivo vive en `storage/secure_uploads/acreditacion_ingles`.
+> La migración `app.0005_traspaso_dictamen_resolucion` agrega los campos de
+> dictamen y resolución a las solicitudes y crea las tablas actuales de
+> Traspaso. El panel de validación de Inglés reutiliza esos campos.
+> Consulta [HEP-10](docs/HEP-10.md) para el flujo y los controles de descarga.
 
 Características de la conexión:
 
@@ -131,11 +182,13 @@ están en [`database/README.md`](database/README.md).
 | `/login/`, `/logout/` | Público | Inicio y cierre de sesión |
 | `/registro/` | Público | Registro de alumnos |
 | `/solicitudes/lista-tramites/` | Alumno | Tarjetas de trámites |
+| `/solicitudes/ingles/` | Alumno | Formulario de Acreditación de Inglés (PDF) |
 | `/estudiante/mis-solicitudes/` | Alumno | Solicitudes en trámite |
 | `/estudiante/historial/` | Alumno | Historial de solicitudes |
 | `/estudiante/ver-comprobante/` | Alumno, secretaria, administrador | Descarga de papeleta |
 | `/estudiante/ver-horario/<id>/` | Alumno, secretaria, administrador | Descarga del horario PDF |
 | `/estudiante/ver-documento-medico/<id>/` | Alumno, secretaria, administrador | Descarga de justificante |
+| `/estudiante/ver-comprobante-ingles/<id>/` | Alumno, secretaria, administrador | Descarga protegida del comprobante de Inglés (valida hash) |
 | `/secretaria/` | Secretaria de grupo | Panel de revisión |
 | `/administrador/` | Secretaría Académica | Panel de configuración |
 | `/administrador/usuarios/` | Secretaría Académica | Alta y edición de usuarios |
@@ -249,6 +302,12 @@ python manage.py verificar_bd
 `verificar_bd` muestra motor, versión de MySQL, charset, `sql_mode`, número de
 tablas y confirma que todas usan InnoDB y que no quedan tablas en desuso.
 
+Después de actualizar el código, ejecuta también `python manage.py migrate`
+en la base que utiliza la página. `python manage.py migrate --check` confirma
+que no queden migraciones pendientes. Las pruebas usan su propia base: que
+pasen no garantiza que la base habitual tenga las columnas nuevas. Un error
+como `Unknown column 'dictamen'` indica que hay que revisar esa sincronización.
+
 ### 8. Crear el primer usuario
 
 ```bash
@@ -269,6 +328,19 @@ python manage.py runserver
 
 Abre `http://127.0.0.1:8000/`.
 
+### Recuperación de contraseña
+
+La opción **Olvidé mi contraseña** solicita la matrícula o el usuario y el
+correo registrado. Django envía un enlace de un solo uso que vence en
+30 minutos. Las cuentas sin correo pueden actualizarlo mediante Secretaría
+Académica en **Control de usuarios**.
+
+Para enviar correos reales, configura en el entorno `EMAIL_HOST`,
+`EMAIL_PORT`, `EMAIL_HOST_USER`, `EMAIL_HOST_PASSWORD` y
+`DEFAULT_FROM_EMAIL`. Usa `EMAIL_USE_TLS` o `EMAIL_USE_SSL` según
+tu proveedor. En producción, configura `PASSWORD_RESET_ORIGIN` con la
+dirección pública HTTPS de Hephys. Las pruebas capturan el correo en memoria.
+
 ## Pruebas
 
 ```bash
@@ -286,8 +358,20 @@ El comando descubre los archivos `test_*.py` de `tests/`:
 | `test_administrador.py` | Validaciones del panel: periodos, calendario, oferta, exámenes y cupos |
 | `test_plantillas.py` | HTML de las plantillas (etiquetas y atributos bien formados) |
 | `test_salud.py` | Sonda `/health` (200 y 503) |
+| `test_documentacion.py` | Existencia de `TABLERO.md`, cobertura de HEP-01 a HEP-28 y enlace desde el README |
+| `test_roles.py` | 403 por rol, redirección sin sesión, logout, propiedad de solicitudes (IDOR), alcance de secretaría y rollback de aprobación |
+| `test_matriz_roles.py` | Login de los cuatro roles, matriz de paneles y acciones, cuentas deshabilitadas, cierre de sesión y prevención de elevación de rol |
+| `test_admin.py` | Administrador de Django sin grupos eliminados; listado y edición de usuarios |
+| `test_ingles.py` | HEP-09: PDF válido, rechazo de archivo inválido o mayor a 5 MB, duplicados, descarga del dueño, IDOR, hash alterado y rollback con limpieza de archivo |
+| `test_ingles_panel.py` | HEP-10: dictamen de la Secretaría Académica, resolución cifrada en disco, descarga descifrada, aprobación repetida y bitácora |
+| `test_traspaso.py` | HEP-12/13/15: creación transaccional, duplicados de materia, panel de coordinación, transiciones de estado, IDOR y rollback |
 
-Estado actual: **39 pruebas en verde**.
+El 23 de noviembre de 2026 pasaron **128 pruebas** en una base de pruebas de
+MySQL 8.0.46, sin fallos. La corrida cubre los flujos de Inglés y Traspaso,
+incluido el rechazo de una aprobación repetida sin perder la resolución.
+Registro completo en
+[`outputs/suite-mysql-2026-11-23.log`](outputs/suite-mysql-2026-11-23.log).
+[Evidencia de HEP-10](docs/HEP-10.md)
 
 ### Pruebas manuales con Postman
 
@@ -348,23 +432,51 @@ a una instancia rota.
 ## Seguridad (resumen)
 
 - **Autorización por rol**: cada vista lleva `@rol_requerido`; no se usan
-  grupos ni permisos individuales de Django.
+  grupos ni permisos individuales de Django. El middleware de auditoría solo
+  identifica al usuario responsable, no autoriza: son dos controles distintos.
 - **Propiedad de los datos**: las consultas filtran por el usuario conectado,
   de modo que un alumno no puede ver solicitudes de otro cambiando el id.
-- **Contraseñas** con los cuatro validadores de Django.
+- **Contraseñas** con los cuatro validadores de Django y el hasher por defecto
+  de Django (PBKDF2); no se usa bcrypt.
 - **Fuerza bruta**: 5 intentos fallidos por usuario + IP y 20 por usuario desde
   cualquier IP; bloqueo de 15 minutos en la caché compartida.
-- **CSRF** activo, cookies `Secure` y HTTPS con `DEBUG=False`.
-- **SQL**: ORM de Django con sentencias preparadas; no se concatenan cadenas.
-- **Bitácora append-only**: `bitacora_transaccional` no se edita ni se borra y
-  su llave foránea usa `PROTECT`.
-- **Archivos**: justificantes, papeletas y resoluciones se guardan fuera de
-  `public/`, `static/` y `media/`, y solo se descargan mediante vistas con
-  control de rol y propiedad.
+- **CSRF** activo. Con `DEBUG=False` se configuran las cookies de sesión y
+  CSRF como `Secure`; la cookie de sesión es `HttpOnly` y ambas usan
+  `SameSite=Lax`. La cookie CSRF no es `HttpOnly` por defecto. La redirección
+  HTTPS se activa por defecto en producción y depende de su configuración;
+  los certificados y el proxy deben verificarse en el despliegue.
+- **SQL**: las consultas de HEP-09 usan parámetros a través del ORM de Django
+  y mysqlclient. Esto no implica preparación nativa de todas las consultas
+  en el servidor; `EMULATE_PREPARES` pertenece a PDO, no a esta configuración.
+- **Bitácora**: la aplicación no edita ni borra `bitacora_transaccional`; las
+  pruebas verifican que el admin no la modifica y que la llave foránea
+  `PROTECT` impide borrar una solicitud con historial. No se afirma
+  inalterabilidad absoluta a nivel de base de datos.
+- **Archivos**: justificantes, papeletas, comprobantes de Inglés y resoluciones
+  se guardan fuera de `public/`, `static/` y `media/`, y solo se descargan
+  mediante vistas con control de rol y propiedad. El comprobante de Inglés usa
+  nombre UUID y se verifica contra su hash SHA-256 antes de entregarse.
+- **Cifrado en reposo**: la resolución PDF de Inglés se cifra con AES-256-GCM
+  (nonce de 12 bytes, id de la solicitud como dato asociado) y se guarda como
+  `.pdf.enc`; al descargarla se descifra y se verifica el SHA-256 del PDF en
+  claro. La clave de 32 bytes vive en `HEPHYS_RESOLUTION_KEY`. El cifrado cubre
+  solo la resolución de Inglés; la de Traspaso y los comprobantes subidos usan
+  almacenamiento privado sin cifrado. El hash no es una firma digital: no hay
+  PKI ni no repudio.
 - **Secretos**: credenciales únicamente en `.env`; nunca en el código ni en git.
+
+La [verificación de seguridad de HEP-09](docs/HEP-09.md#seguridad-documentada-y-evidencia)
+separa controles implementados, pruebas ejecutadas y comprobaciones pendientes
+del despliegue. En la configuración local revisada `DEBUG=True`; el resultado
+satisfactorio de las pruebas funcionales no equivale a estar listo para producción.
 
 ## Documentación relacionada
 
+- [`TABLERO.md`](TABLERO.md) — trazabilidad entre el tablero de Trello y el repositorio.
+- [`docs/DISENO.md`](docs/DISENO.md) — diseño institucional, plantillas compartidas y navegación adaptable.
+- [`docs/ROLES.md`](docs/ROLES.md) — verificación de permisos por rol y requisitos de las cuentas.
+- [`docs/PREGUNTAS-PRESENTACION.md`](docs/PREGUNTAS-PRESENTACION.md) — guía de preguntas para la presentación.
+- [`docs/PREGUNTAS-SEGURIDAD.md`](docs/PREGUNTAS-SEGURIDAD.md) — modelo de amenazas, controles, límites y demo de seguridad.
 - [`ESTRUCTURA.md`](ESTRUCTURA.md) — mapeo de carpetas y capas.
 - [`GUIA_DESARROLLO.md`](GUIA_DESARROLLO.md) — cómo continuar y agregar trámites.
 - [`database/README.md`](database/README.md) — esquema, tablas y seguridad.

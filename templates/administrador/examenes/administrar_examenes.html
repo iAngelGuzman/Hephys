@@ -1,40 +1,26 @@
 {% extends "base.html" %} 
-{% load static %} 
-
-{% block title %}Gestión de Exámenes{% endblock %} 
+{% load static navegacion %}
 
 {% block extra_css %}
 <link rel="stylesheet" href="{% static 'administrador/css/gestionar_examenes.css' %}" />
 {% endblock %} 
 
 {% block mensajes %}
-{% if messages %}
-<div class="mensajes">
-  {% for message in messages %}
-    {% if "horario_subido" in message.tags %}
-      <template id="mensaje-horario-subido">{{ message }}</template>
-    {% elif message.level_tag == "error" %}
-      <div class="mensaje mensaje--error" role="alert" data-aviso-modal>{{ message }}</div>
-    {% else %}
-      <div class="mensaje mensaje--{{ message.level_tag }}" role="alert">{{ message }}</div>
-    {% endif %}
-  {% endfor %}
-</div>
-{% endif %}
+{% include "componentes/mensajes.html" with messages=messages avisos_examen=True only %}
 {% endblock %}
 
 {% block content %}
 <div class="admin-container">
   <header class="page-header page-header-fila">
     <div>
-      <h1>Gestión de Horarios de Exámenes</h1>
+      <h1>{% titulo_pagina %}</h1>
       <p class="subtitle">
         Sube el horario general en PDF para cada programa educativo.
       </p>
     </div>
 
     <a href="{% url 'administrador:dashboard' %}" class="btn-regresar">
-      <i class="bi bi-arrow-left"></i> Regresar
+      <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Regresar
     </a>
   </header>
 

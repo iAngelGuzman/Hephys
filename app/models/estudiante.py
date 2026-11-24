@@ -62,5 +62,10 @@ class Estudiante(models.Model):
         verbose_name_plural = "estudiantes"
         ordering = ["matricula"]
 
+    @property
+    def nombre_completo(self):
+        partes = (self.nombres.strip(), self.apellido_paterno.strip(), self.apellido_materno.strip())
+        return " ".join(parte for parte in partes if parte)
+
     def __str__(self):
         return self.matricula

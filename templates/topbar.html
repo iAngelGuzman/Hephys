@@ -1,66 +1,46 @@
-{% load static %}
+<header class="topbar navbar fixed-top flex-nowrap">
+  <div class="topbar-brand d-flex align-items-center">
+    <button class="sidebar-toggle d-grid d-lg-none flex-shrink-0 p-0" type="button" data-bs-toggle="offcanvas"
+            data-bs-target="#menuLateral" aria-controls="menuLateral" aria-label="Abrir menú de navegación">
+      <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
+    {% include "componentes/marca.html" only %}
+  </div>
 
-<header class="topbar">
-  <div class="user-box">
-    <span class="usuario">
-      {% if user.perfil_estudiante %}
-        {{ user.perfil_estudiante.nombres }} {{ user.perfil_estudiante.apellido_paterno }} {{ user.perfil_estudiante.apellido_materno }}
-      {% else %}
-        {{ user.first_name }} {{ user.last_name }}
-      {% endif %}
-    </span>
-
-    <div class="user-menu">
-      <button
-        type="button"
-        class="topbar-icon"
-        id="btnMenuUsuario"
-        aria-label="Menú de usuario"
-        aria-haspopup="true"
-      >
-        <img
-          src="{% static 'icons/people.png' %}"
-          alt="Perfil"
-          width="24"
-          height="24"
-        />
-      </button>
-
-      <div id="userDropdown" class="user-dropdown">
-        <div class="user-dropdown-header">
-          <img
-            src="{% static 'icons/people.png' %}"
-            alt="Perfil"
-            class="user-dropdown-avatar"
-          />
-
-          <p class="user-dropdown-name">
-            {% if user.perfil_estudiante %}
-              {{ user.perfil_estudiante.nombres }} {{ user.perfil_estudiante.apellido_paterno }} {{ user.perfil_estudiante.apellido_materno }}
-            {% else %}
-              {{ user.first_name }} {{ user.last_name }}
-            {% endif %}
-          </p>
-
-          <p class="user-dropdown-rol">{{ user.get_rol_display }}</p>
-        </div>
-
-        <hr class="user-dropdown-divider" />
-
-        <form method="POST" action="{% url 'usuario:logout' %}">
-          {% csrf_token %}
-
-          <button type="submit" class="logout-link">
-            <img
-              src="{% static 'icons/log-out.png' %}"
-              alt=""
-              class="logout-icon"
-            />
-
-            Cerrar sesión
-          </button>
-        </form>
+  <div class="dropdown user-menu ms-auto">
+    {% with nombre=user.perfil_estudiante.nombre_completo|default:user.nombre %}
+    <button class="profile-button dropdown-toggle d-flex align-items-center text-start" id="btnMenuUsuario" type="button"
+            data-bs-toggle="dropdown" data-bs-auto-close="outside" data-bs-offset="0,10" aria-expanded="false"
+            aria-controls="userDropdown" aria-label="Abrir perfil de {{ nombre }}">
+      <i class="fa-solid fa-user profile-icon d-grid flex-shrink-0 rounded-circle" aria-hidden="true"></i>
+      <strong class="profile-name text-truncate">{{ nombre }}</strong>
+      <i class="fa-solid fa-chevron-down profile-chevron flex-shrink-0" aria-hidden="true"></i>
+    </button>
+    <div id="userDropdown" class="dropdown-menu dropdown-menu-end user-dropdown p-0 overflow-hidden" aria-labelledby="btnMenuUsuario">
+      <div class="user-dropdown-header d-grid">
+        <strong>{{ nombre }}</strong>
+        <span>{{ user.get_rol_display }}</span>
       </div>
+      {% if nombre != user.username or user.email %}
+      <dl class="user-dropdown-details d-grid m-0">
+        {% if nombre != user.username %}
+        <dt>Usuario</dt>
+        <dd class="m-0">{{ user.username }}</dd>
+        {% endif %}
+        {% if user.email %}
+        <dt>Correo</dt>
+        <dd class="m-0">{{ user.email }}</dd>
+        {% endif %}
+      </dl>
+      {% endif %}
+      <form class="user-dropdown-actions" method="post" action="{% url 'usuario:logout' %}">
+        {% csrf_token %}
+        <button type="submit" class="dropdown-item logout-link d-flex align-items-center fw-semibold">
+          <i class="fa-solid fa-arrow-right-from-bracket" aria-hidden="true"></i>
+          Cerrar sesión
+        </button>
+      </form>
     </div>
+    {% endwith %}
   </div>
 </header>

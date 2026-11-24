@@ -1,0 +1,7 @@
+Recibimos una solicitud para cambiar la contraseña de tu cuenta de Hephys.
+
+Abre este enlace para crear una contraseña nueva:
+{% if origen %}{{ origen }}{% else %}{{ protocol }}://{{ domain }}{% endif %}{% url 'usuario:nueva_contrasena' uidb64=uid token=token %}
+
+El enlace es de un solo uso y vence en 30 minutos.
+Si no solicitaste el cambio, puedes ignorar este mensaje.

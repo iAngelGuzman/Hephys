@@ -18,6 +18,7 @@ from .solicitud import (
     MAPA_ESTATUS_DOCUMENTADO,
     BitacoraTransaccional,
     CalendarioMatricula,
+    ComprobanteIngles,
     ComprobantePago,
     EstadoSolicitud,
     ExperienciaEducativa,
@@ -27,6 +28,7 @@ from .solicitud import (
     TipoTramite,
     generar_folio,
 )
+from .traspaso import DetalleTraspaso, EstadoEquivalencia, Traspaso
 from .usuario import User
 
 __all__ = [
@@ -43,7 +45,12 @@ __all__ = [
     "MAPA_ESTATUS_DOCUMENTADO",
     "generar_folio",
     "ComprobantePago",
+    "ComprobanteIngles",
     "BitacoraTransaccional",
+    # Traspaso de asignaturas
+    "Traspaso",
+    "DetalleTraspaso",
+    "EstadoEquivalencia",
     # Periodos, oferta y exámenes
     "PeriodoTramite",
     "CalendarioMatricula",
