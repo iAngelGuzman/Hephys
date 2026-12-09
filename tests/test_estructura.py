@@ -6,9 +6,13 @@ desde ``public/``, que los documentos sensibles queden fuera de la zona
 pública y que las fachadas de ``app/`` reexporten las tres capas.
 """
 
+from io import StringIO
 from pathlib import Path
+from unittest.mock import patch
 
 from django.conf import settings
+from django.core.management import call_command
+from django.core.management.base import CommandError
 from django.db import connection
 from django.test import SimpleTestCase, TestCase
 
@@ -32,6 +36,8 @@ TABLAS_DOCUMENTADAS = {
     "bitacora_transaccional",
     "comprobantes_pago",
     "comprobantes_ingles",
+    "traspasos",
+    "detalles_traspaso",
 }
 
 TABLAS_ELIMINADAS = {
@@ -104,6 +110,26 @@ class EstructuraDeCarpetasTests(SimpleTestCase):
 
 
 class EsquemaDocumentadoTests(TestCase):
+    def test_verificar_bd_detecta_columna_faltante_en_modulo_de_equivalencias(self):
+        describir_tabla = connection.introspection.get_table_description
+
+        def descripcion_modificada(cursor, nombre_tabla):
+            columnas = describir_tabla(cursor, nombre_tabla)
+            if nombre_tabla == "detalles_traspaso":
+                return [columna for columna in columnas if columna.name != "calificacion_origen"]
+            return columnas
+
+        with patch.object(
+            connection.introspection,
+            "get_table_description",
+            side_effect=descripcion_modificada,
+        ):
+            with self.assertRaisesMessage(
+                CommandError,
+                "Faltan columnas en detalles_traspaso: calificacion_origen",
+            ):
+                call_command("verificar_bd", stdout=StringIO())
+
     def test_tablas_documentadas_son_innodb_y_utf8mb4(self):
         if connection.vendor != "mysql":
             self.skipTest("InnoDB y utf8mb4 solo se comprueban sobre MySQL.")

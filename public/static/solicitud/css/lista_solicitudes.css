@@ -637,6 +637,62 @@ body.modal-abierto {
   font-style: italic;
 }
 
+#modalSolicitud .modal-contenido {
+  width: min(100%, 43rem);
+  max-height: min(90dvh, 47rem);
+  overflow: hidden;
+}
+
+#modalSolicitud .modal-header {
+  background: var(--azul-oscuro);
+  color: white;
+}
+
+#modalSolicitud .modal-header h2,
+#modalSolicitud .modal-header p,
+#modalSolicitud .modal-cerrar {
+  color: inherit;
+}
+
+#modalSolicitud .modal-body {
+  min-height: 0;
+  overflow-y: auto;
+}
+
+#modalSolicitud .modal-seccion:not(:last-child) {
+  margin-bottom: 1rem;
+}
+
+#modalSolicitud .modal-seccion h3 {
+  margin-bottom: .6rem;
+  padding-bottom: .35rem;
+  color: var(--azul-oscuro);
+  font-size: .9375rem;
+}
+
+#modalSolicitud .modal-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  gap: .625rem 1rem;
+}
+
+#modalSolicitud .dato {
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+
+#modalSolicitud .dato span {
+  margin-bottom: .125rem;
+  color: #516579;
+  font-weight: 400;
+}
+
+#modalSolicitud .documentos {
+  padding: .5rem .75rem;
+  background: #f4f7fa;
+  overflow-wrap: anywhere;
+}
+
 .modal-contenido--confirmacion {
   max-width: 25rem;
   text-align: center;

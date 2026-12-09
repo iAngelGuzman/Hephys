@@ -1,5 +1,5 @@
 """
-Modelo del módulo Traspaso de Asignaturas (HEP-12).
+Modelo de Equivalencia/Revalidación de EE (HEP-11).
 
 Un expediente de traspaso se apoya en una ``Solicitud`` de tipo
 ``TipoTramite.TRASPASO`` para reutilizar el folio, la bitácora y el flujo de

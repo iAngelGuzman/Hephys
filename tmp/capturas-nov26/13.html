@@ -1,0 +1,197 @@
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <link rel="icon" type="image/png" href="/static/icons/hephysicon.png" />
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#12489e" />
+    <title>Acreditación de inglés · Hephys</title>
+    <link rel="stylesheet" href="/static/vendor/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="/static/vendor/fontawesome/css/fontawesome.min.css" />
+    <link rel="stylesheet" href="/static/vendor/fontawesome/css/solid.min.css" />
+    <link rel="stylesheet" href="/static/css/base.css" />
+    
+
+<link rel="stylesheet" href="/static/css/topbar.css" />
+<link rel="stylesheet" href="/static/css/sidebar.css" />
+<link rel="stylesheet" id="ultimo-estilo-compartido" href="/static/css/boton_regresar.css" />
+
+
+<link rel="stylesheet" href="/static/solicitud/css/ingles.css" />
+
+
+<link rel="stylesheet" id="estilos-institucionales" href="/static/css/institucional.css" />
+<link rel="expect" href="#contexto-pagina" blocking="render" />
+
+
+  </head>
+  <body class="hephys-app d-flex flex-column p-0 ">
+    
+
+<a class="skip-link" href="#contenido-principal">Saltar al contenido</a>
+<header class="topbar navbar fixed-top flex-nowrap">
+  <div class="topbar-brand d-flex align-items-center">
+    <button class="sidebar-toggle d-grid d-lg-none flex-shrink-0 p-0" type="button" data-bs-toggle="offcanvas"
+            data-bs-target="#menuLateral" aria-controls="menuLateral" aria-label="Abrir menú de navegación">
+      <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
+    <a class="brand-link d-inline-flex align-items-baseline text-decoration-none" href="/login/" aria-label="Hephys, inicio">
+  <strong class="flex-shrink-0">Hephys</strong>
+  <small>Sistema de trámites escolares</small>
+</a>
+
+  </div>
+
+  <div class="dropdown user-menu ms-auto">
+    
+    <button class="profile-button dropdown-toggle d-flex align-items-center text-start" id="btnMenuUsuario" type="button"
+            data-bs-toggle="dropdown" data-bs-auto-close="outside" data-bs-offset="0,10" aria-expanded="false"
+            aria-controls="userDropdown" aria-label="Abrir perfil de Ana Pérez López">
+      <i class="fa-solid fa-user profile-icon d-grid flex-shrink-0 rounded-circle" aria-hidden="true"></i>
+      <strong class="profile-name text-truncate">Ana Pérez López</strong>
+      <i class="fa-solid fa-chevron-down profile-chevron flex-shrink-0" aria-hidden="true"></i>
+    </button>
+    <div id="userDropdown" class="dropdown-menu dropdown-menu-end user-dropdown p-0 overflow-hidden" aria-labelledby="btnMenuUsuario">
+      <div class="user-dropdown-header d-grid">
+        <strong>Ana Pérez López</strong>
+        <span>Alumno</span>
+      </div>
+      
+      <dl class="user-dropdown-details d-grid m-0">
+        
+        <dt>Usuario</dt>
+        <dd class="m-0">S24000001</dd>
+        
+        
+      </dl>
+      
+      <form class="user-dropdown-actions" method="post" action="/logout/">
+        <input type="hidden" name="csrfmiddlewaretoken" value="Z4GrYek9P34X47SYCfRjGLepDJ31yDJv89u855EgPYTGNjXYmzfRqKawbqnsVVXP">
+        <button type="submit" class="dropdown-item logout-link d-flex align-items-center fw-semibold">
+          <i class="fa-solid fa-arrow-right-from-bracket" aria-hidden="true"></i>
+          Cerrar sesión
+        </button>
+      </form>
+    </div>
+    
+  </div>
+</header>
+
+
+<aside class="sidebar offcanvas-lg offcanvas-start" tabindex="-1" id="menuLateral" aria-labelledby="tituloMenuLateral">
+<div class="offcanvas-header d-lg-none"><h2 class="offcanvas-title" id="tituloMenuLateral">Menú principal</h2><button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" data-bs-target="#menuLateral" aria-label="Cerrar menú"></button></div>
+<div class="offcanvas-body d-flex flex-column overflow-y-auto">
+<div class="sidebar-intro"><span class="sidebar-eyebrow d-block">ESPACIO DE TRABAJO</span><strong>Alumno</strong></div>
+<nav class="d-flex flex-column gap-1" aria-label="Navegación principal">
+
+<a href="/solicitudes/lista-tramites/" class="menu-item d-flex align-items-center text-decoration-none activo" aria-current="location">
+  <i class="fa-solid fa-grip" aria-hidden="true"></i>
+  <span>Trámites escolares</span>
+</a>
+
+<a href="/estudiante/mis-solicitudes/" class="menu-item d-flex align-items-center text-decoration-none">
+  <i class="fa-solid fa-folder-open" aria-hidden="true"></i>
+  <span>Mis solicitudes</span>
+</a>
+
+<a href="/estudiante/historial/" class="menu-item d-flex align-items-center text-decoration-none">
+  <i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i>
+  <span>Historial de solicitudes</span>
+</a>
+
+
+</nav>
+<div class="sidebar-institution d-flex flex-column align-items-start"><span class="institution-icon d-grid"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></span><strong>Universidad Veracruzana</strong><span>Facultad de Estadística<br />e Informática</span><small>Región Xalapa</small></div>
+</div>
+</aside>
+
+
+<main class="contenido d-flex flex-column" id="contenido-principal" tabindex="-1" data-cuenta="3:alumno:S24000001">
+<div class="contexto-pagina" id="contexto-pagina">
+<nav class="ruta-institucional" aria-label="Ubicación">
+  <ol class="list-unstyled d-flex flex-wrap m-0 row-gap-1 column-gap-2">
+    
+    <li class="d-flex align-items-center gap-2">
+      
+      
+        <a href="/" class="text-decoration-underline">Portal institucional</a>
+      
+    </li>
+    
+    <li class="d-flex align-items-center gap-2">
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+      
+        <a href="/solicitudes/lista-tramites/" class="text-decoration-underline">Alumno</a>
+      
+    </li>
+    
+    <li class="d-flex align-items-center gap-2">
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+      
+        <span aria-current="page">Acreditación de inglés</span>
+      
+    </li>
+    
+  </ol>
+</nav>
+
+</div>
+
+
+
+<section class="tramite-form">
+  <h1>Acreditación de inglés</h1>
+  <p>
+    Adjunta tu comprobante de acreditación de Inglés en PDF, legible y sin
+    contraseña. Podrás consultar el estado del trámite en Mis solicitudes.
+    Solo tú, tu secretaría de grupo y la Secretaría Académica pueden consultar
+    el comprobante.
+  </p>
+
+  <form method="post" enctype="multipart/form-data" novalidate>
+    <input type="hidden" name="csrfmiddlewaretoken" value="Z4GrYek9P34X47SYCfRjGLepDJ31yDJv89u855EgPYTGNjXYmzfRqKawbqnsVVXP">
+
+    
+
+    <div class="campo">
+      <label for="id_comprobante">
+        Comprobante de acreditación de Inglés (PDF)
+      </label>
+      <input type="file" name="comprobante" accept="application/pdf" required id="id_comprobante">
+      <small>Formato PDF, máximo 5 MB. Verifica que se lean todos los datos.</small>
+      
+    </div>
+
+    <div class="campo">
+      <label for="id_observaciones">
+        Observaciones (opcional)
+      </label>
+      <textarea name="observaciones" cols="40" rows="3" maxlength="300" placeholder="Ej. Nivel, institución o fecha de la certificación." id="id_observaciones">
+</textarea>
+      
+    </div>
+
+    <div class="acciones">
+      <a href="/solicitudes/lista-tramites/" class="btn-secundario">
+        Cancelar
+      </a>
+      <button type="submit" class="btn-primario">Enviar solicitud</button>
+    </div>
+  </form>
+</section>
+
+</main>
+<footer class="pie-institucional">Facultad de Estadística e Informática · Región Xalapa</footer>
+
+
+    <script src="/static/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="/static/js/ciclo_pagina.js"></script>
+    
+<script src="/static/js/utilidades.js"></script>
+<div id="scripts-pagina" hidden></div>
+<script src="/static/js/navegacion_portal.js"></script>
+
+  </body>
+</html>

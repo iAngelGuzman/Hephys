@@ -6,15 +6,14 @@ Estadística e Informática (FEI) de la Universidad Veracruzana.
 > **Estado de esta versión.** Están terminados el inicio de sesión, el registro
 > de alumnos, los paneles de la Secretaría Académica y de la secretaria de
 > grupo, y la pantalla **Trámites Escolares**. De esa pantalla funcionan dos
-> flujos completos: **Acreditación de Inglés** (HEP-09 y HEP-10) y **Traspaso de
-> Asignaturas** (HEP-12, HEP-13 y HEP-15). **Las pantallas de los cuatro flujos
-> de trámite heredados aún no están incluidas**: construirlas es el trabajo que
-> sigue. La lógica de negocio de esos flujos ya existe en
-> `app/controllers/servicios_solicitud.py`.
+> flujos completos: **Acreditación de Inglés** (HEP-09 y HEP-10) y
+> **Equivalencia/Revalidación de EE** (HEP-11, HEP-12 y HEP-15). Secretaría
+> Académica consulta el informe de resultados de los dos módulos (HEP-14).
+> Las otras cuatro fichas del catálogo describen trámites heredados.
 >
 > **Inglés** ya tiene formulario, carga PDF protegida, panel de dictamen de la
 > Secretaría Académica, resolución PDF cifrada con AES-256-GCM, hash SHA-256 y
-> pruebas. **Traspaso** tiene modelos de equivalencias, formulario del alumno,
+> pruebas. **Equivalencia/Revalidación** tiene modelos, formulario del alumno,
 > panel de coordinación, dictamen final de la Secretaría Académica, resolución
 > protegida y bitácora.
 > La correspondencia completa entre el tablero y el repositorio está en
@@ -33,27 +32,28 @@ una pluma griega —la autorización—, y el eslogan del proyecto es
 | Rol | Qué puede hacer en esta versión |
 |---|---|
 | **Alumno** | Registrarse, iniciar sesión, ver la lista de trámites, consultar "Mis solicitudes" e historial y descargar sus comprobantes. |
-| **Secretaría Académica** (`administrador`) | Configurar periodos de altas y bajas, subir la oferta educativa y el calendario de exámenes, gestionar cupos, administrar usuarios y secretarias, emitir el dictamen de Inglés y resolver las solicitudes de Traspaso. |
+| **Secretaría Académica** (`administrador`) | Configurar periodos de altas y bajas, subir la oferta y el calendario de exámenes, gestionar cupos y cuentas, resolver los dos trámites y consultar resultados de estudiantes. |
 | **Secretaria de grupo** | Aprobar o rechazar las solicitudes de sus alumnos, excepto Inglés, cuyo dictamen corresponde a la Secretaría Académica, y consultar su historial. |
-| **Coordinación académica** (`coordinador`) | Revisar expedientes de Traspaso de Asignaturas, dictaminar equivalencias y turnarlos a la Secretaría Académica (HEP-13). |
+| **Coordinación académica** (`coordinador`) | Revisar expedientes de Equivalencia/Revalidación y turnar las solicitudes procedentes a Secretaría Académica (HEP-12). |
 
 La autorización se resuelve con el campo `rol` de `usuarios`, no con grupos ni
 permisos individuales de Django.
 
 ## Alcance y plan de trabajo
 
-El tablero de Trello organiza el trabajo en cinco fases. El repositorio no
-implementa todavía todo lo planeado; esta tabla resume qué corresponde a cada
-bloque:
+El cronograma de `Entrega Final/Cronograma.xlsx` organiza el trabajo en cinco
+fases. Los identificadores de esta tabla corresponden a las tarjetas de Trello.
 
 | Bloque | Tarjetas | Estado en el repositorio |
 |---|---|---|
 | Base recibida y adaptaciones | HEP-01, HEP-03, HEP-05, HEP-06, HEP-08 | Autenticación, cuatro roles, ORM/MySQL, bitácora y transacciones. La verificación de los ocho puntos de HEP-08 está en [`docs/HEP-08.md`](docs/HEP-08.md); las demás tarjetas conservan sus brechas documentales en `TABLERO.md`. |
-| Pantallas de los trámites heredados | HEP-02, HEP-08 | La lógica de negocio existe, pero las vistas, URLs y plantillas de los cuatro trámites heredados no están incluidas. Inglés sí tiene pantalla. |
+| Catálogo de trámites | HEP-02 | Inglés y Equivalencia/Revalidación se solicitan desde el catálogo. Las otras cuatro fichas presentan la descripción del trámite. |
 | Acreditación de Inglés | HEP-09, HEP-10 | HEP-09 figura en Terminados. Secretaría Académica resuelve Inglés. El PDF se cifra en reposo con AES-256-GCM y se verifica con SHA-256 en la descarga autorizada. Configuración en [HEP-10](docs/HEP-10.md). |
-| Traspaso de Asignaturas | HEP-12, HEP-13, HEP-15 | Implementado: modelos `traspasos` y `detalles_traspaso`, servicios transaccionales, panel de coordinación, dictamen final, resolución protegida y bitácora. |
-| Calidad, seguridad y operación | HEP-16 a HEP-25 | Parcial: hay configuración de seguridad, pruebas, cifrado en reposo de la resolución de Inglés y guía de despliegue, pero faltan SAST/DAST, pentest, usabilidad, medición de tiempos y manuales por rol. |
-| Tesis | HEP-04, HEP-07, HEP-11, HEP-26 a HEP-28 | Documentos académicos fuera del repositorio. |
+| Equivalencia/Revalidación de EE | HEP-11, HEP-12, HEP-15 | Modelos `traspasos` y `detalles_traspaso`, servicios transaccionales, revisión por Coordinación, resolución de Secretaría Académica y bitácora. |
+| Resultados de estudiantes | HEP-14 | Informe por periodo y corte, disponible en Secretaría Académica. [Alcance y muestra](docs/HEP-14.md). |
+| Integración institucional | HEP-16 a HEP-18 | Inventario de los módulos y verificación de esquema y pruebas en la base local. La integración y la validación corresponden a la nueva versión institucional. |
+| Evaluación y operación | HEP-19 a HEP-21 | Pendientes las sesiones de usabilidad, la medición de tiempos y la documentación de la versión integrada. |
+| Tesis | HEP-04, HEP-07, HEP-13 y HEP-22 a HEP-24 | Elaboración y revisión académica. [Borrador técnico de la propuesta](docs/HEP-13.md). |
 
 La matriz tarjeta por tarjeta, con evidencia y brechas, está en
 [`TABLERO.md`](TABLERO.md).
@@ -358,13 +358,13 @@ El comando descubre los archivos `test_*.py` de `tests/`:
 | `test_administrador.py` | Validaciones del panel: periodos, calendario, oferta, exámenes y cupos |
 | `test_plantillas.py` | HTML de las plantillas (etiquetas y atributos bien formados) |
 | `test_salud.py` | Sonda `/health` (200 y 503) |
-| `test_documentacion.py` | Existencia de `TABLERO.md`, cobertura de HEP-01 a HEP-28 y enlace desde el README |
+| `test_documentacion.py` | Cobertura de las 24 tarjetas vigentes en `TABLERO.md` y enlace desde el README |
 | `test_roles.py` | 403 por rol, redirección sin sesión, logout, propiedad de solicitudes (IDOR), alcance de secretaría y rollback de aprobación |
 | `test_matriz_roles.py` | Login de los cuatro roles, matriz de paneles y acciones, cuentas deshabilitadas, cierre de sesión y prevención de elevación de rol |
 | `test_admin.py` | Administrador de Django sin grupos eliminados; listado y edición de usuarios |
 | `test_ingles.py` | HEP-09: PDF válido, rechazo de archivo inválido o mayor a 5 MB, duplicados, descarga del dueño, IDOR, hash alterado y rollback con limpieza de archivo |
 | `test_ingles_panel.py` | HEP-10: dictamen de la Secretaría Académica, resolución cifrada en disco, descarga descifrada, aprobación repetida y bitácora |
-| `test_traspaso.py` | HEP-12/13/15: creación transaccional, duplicados de materia, panel de coordinación, transiciones de estado, IDOR y rollback |
+| `test_traspaso.py` | HEP-11, HEP-12 y HEP-15: creación transaccional, restricciones, paneles, cambios de estado y acceso a expedientes |
 
 El 23 de noviembre de 2026 pasaron **128 pruebas** en una base de pruebas de
 MySQL 8.0.46, sin fallos. La corrida cubre los flujos de Inglés y Traspaso,

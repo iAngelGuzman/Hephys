@@ -21,10 +21,10 @@ que deja la vista con |json_script:"solicitudes-data".
   data-url-comprobante-ingles="{% url 'estudiante:ver_comprobante_ingles' 0 %}"
   data-url-resolucion="{% url 'estudiante:ver_resolucion' 0 %}"
 >
-  <div class="modal-contenido">
-    <div class="modal-header">
+  <div class="modal-contenido" role="dialog" aria-modal="true" aria-labelledby="tituloDetalleSolicitud" aria-describedby="modalFolio">
+    <div class="modal-header px-3 py-2 gap-2">
       <div>
-        <h2>Información de la solicitud</h2>
+        <h2 id="tituloDetalleSolicitud" class="mb-1">Información de la solicitud</h2>
         <p id="modalFolio">Folio</p>
       </div>
       <button type="button" class="modal-cerrar" data-cerrar-modal aria-label="Cerrar">
@@ -32,10 +32,10 @@ que deja la vista con |json_script:"solicitudes-data".
       </button>
     </div>
 
-    <div class="modal-body">
+    <div class="modal-body p-3">
       {% if con_estudiante %}
       <div class="modal-seccion">
-        <h3>Datos del estudiante</h3>
+        <h3><i class="fa-solid fa-user-graduate me-2" aria-hidden="true"></i>Datos del estudiante</h3>
         <div class="modal-grid">
           <div class="dato">
             <span>Nombre completo</span>
@@ -54,7 +54,7 @@ que deja la vista con |json_script:"solicitudes-data".
       {% endif %}
 
       <div class="modal-seccion">
-        <h3>Datos del trámite</h3>
+        <h3><i class="fa-solid fa-file-lines me-2" aria-hidden="true"></i>Datos del trámite</h3>
         <div class="modal-grid">
           <div class="dato">
             <span>Tipo de trámite</span>
@@ -116,7 +116,7 @@ que deja la vista con |json_script:"solicitudes-data".
       </div>
 
       <div class="modal-seccion">
-        <h3>Documentos</h3>
+        <h3><i class="fa-solid fa-paperclip me-2" aria-hidden="true"></i>Documentos</h3>
         <div class="documentos" id="modalDocumentosContenedor">
           <p class="documentos-vacio">No hay documentos adjuntos para esta solicitud.</p>
         </div>
@@ -124,7 +124,7 @@ que deja la vista con |json_script:"solicitudes-data".
     </div>
 
     {% if con_acciones %}
-    <div class="modal-footer">
+    <div class="modal-footer px-3 py-2 gap-2">
       <button type="button" class="btn-rechazar" id="btnAbrirRechazo">Rechazar</button>
       <button type="button" class="btn-aprobar" id="btnAbrirAprobacion">Aprobar</button>
     </div>

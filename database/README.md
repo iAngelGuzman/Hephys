@@ -25,9 +25,15 @@ mysql -u root -p < database/crear_base.sql
 python manage.py migrate
 python manage.py createcachetable
 
-# 4. Comprobar conexión, charset, modo estricto e InnoDB
+# 4. Comprobar conexión, motor, tablas y columnas de ambos módulos
 python manage.py verificar_bd
 ```
+
+`verificar_bd` compara las tablas y columnas requeridas con los modelos
+de Django. Si falta una tabla o una columna, indica cuál y termina con error.
+Para revisar el estado de una copia MySQL antes de la integración
+institucional, usa `python manage.py migrate --plan` y conserva su salida junto
+con el resultado de `verificar_bd`.
 
 ## Modelo relacional (documentado en las semanas 9, 10 y 12)
 
@@ -64,8 +70,8 @@ elimina y el comando `verificar_bd` avisa si alguna reaparece.
 
 ### Estado de los módulos nuevos
 
-El tablero incluye **Acreditación de Inglés** (HEP-09 y HEP-10) y **Traspaso de
-Asignaturas** (HEP-12, HEP-13 y HEP-15).
+El tablero incluye **Acreditación de Inglés** (HEP-09 y HEP-10) y
+**Equivalencia/Revalidación de EE** (HEP-11, HEP-12 y HEP-15).
 
 - **HEP-09 ya está implementado**: la tabla `comprobantes_ingles` y la
   migración `app.0004_alter_solicitud_tipo_tramite_comprobanteingles` guardan el

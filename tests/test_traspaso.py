@@ -1,4 +1,4 @@
-"""Pruebas del módulo Traspaso de Asignaturas (HEP-12, HEP-13 y HEP-15)."""
+"""Pruebas de Equivalencia/Revalidación de EE (HEP-11, HEP-12 y HEP-15)."""
 
 import hashlib
 import json
@@ -8,7 +8,7 @@ from decimal import Decimal
 from pathlib import Path
 
 from django.core.files.storage import FileSystemStorage
-from django.db import IntegrityError
+from django.db import IntegrityError, transaction
 from django.test import TestCase, override_settings
 from django.urls import reverse
 
@@ -192,6 +192,23 @@ class TraspasoModeloTests(TraspasoBase):
                 tipo_tramite=Solicitud.TipoTramite.TRASPASO
             ).exists()
         )
+
+    def test_mysql_rechaza_una_materia_sin_expediente_existente(self):
+        solicitud = self._crear()
+        expediente = solicitud.traspaso
+        id_ausente = expediente.pk + 1
+        self.assertFalse(Traspaso.objects.filter(pk=id_ausente).exists())
+
+        with self.assertRaises(IntegrityError), transaction.atomic():
+            DetalleTraspaso.objects.create(
+                traspaso_id=id_ausente,
+                materia_origen="Materia de prueba",
+                creditos_origen=4,
+                calificacion_origen=Decimal("90.00"),
+            )
+
+        self.assertEqual(expediente.detalles.count(), 2)
+        self.assertFalse(DetalleTraspaso.objects.filter(traspaso_id=id_ausente).exists())
 
     def test_bitacora_es_solo_anexar_en_la_aplicacion(self):
         self._crear()
@@ -391,24 +408,26 @@ class TraspasoAcademicaTests(TraspasoBase):
 
     def test_resolucion_solo_para_quien_puede_ver_el_expediente(self):
         solicitud = self._traspaso_pendiente()
+        secretaria_otro_grupo = User.objects.create_user(
+            "secretaria_otro_grupo", rol=User.Rol.SECRETARIA_GRUPO
+        )
+        otro_grupo = Secretaria.objects.create(user=secretaria_otro_grupo)
+        self.otro_estudiante.secretaria = otro_grupo
+        self.otro_estudiante.save(update_fields=["secretaria"])
         self.client.force_login(self.admin)
-        self._aprobar_admin(solicitud)
-
-        self.client.force_login(self.otro_user)
-        self.assertEqual(
-            self.client.get(
-                reverse("estudiante:ver_resolucion", args=[solicitud.id])
-            ).status_code,
-            404,
+        self.assertEqual(self._aprobar_admin(solicitud).status_code, 200)
+        url = reverse("estudiante:ver_resolucion", args=[solicitud.id])
+        casos = (
+            (self.alumno_user, 200),
+            (self.secretaria_user, 200),
+            (self.coordinador, 200),
+            (self.otro_user, 404),
+            (secretaria_otro_grupo, 404),
         )
-
-        self.client.force_login(self.coordinador)
-        self.assertEqual(
-            self.client.get(
-                reverse("estudiante:ver_resolucion", args=[solicitud.id])
-            ).status_code,
-            200,
-        )
+        for usuario, estado_esperado in casos:
+            with self.subTest(usuario=usuario.username):
+                self.client.force_login(usuario)
+                self.assertEqual(self.client.get(url).status_code, estado_esperado)
 
     def test_resolucion_alterada_no_se_entrega(self):
         solicitud = self._traspaso_pendiente()

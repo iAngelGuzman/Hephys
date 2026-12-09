@@ -1,0 +1,53 @@
+[24/Nov/2026 08:44:49] "GET /health HTTP/1.1" 200 34
+[24/Nov/2026 08:44:49] "GET /login/ HTTP/1.1" 200 3869
+[24/Nov/2026 08:44:49] "GET /admin/login/ HTTP/1.1" 200 4267
+[24/Nov/2026 08:44:49] "GET /solicitudes/ingles/ HTTP/1.1" 302 0
+[24/Nov/2026 08:44:49] "GET /login/?next=/solicitudes/ingles/ HTTP/1.1" 200 3869
+[24/Nov/2026 08:46:08] "GET /login/ HTTP/1.1" 200 3869
+[24/Nov/2026 08:46:08] "HEAD /static/css/base.css HTTP/1.1" 200 0
+[24/Nov/2026 08:46:08] "HEAD /static/js/ciclo_pagina.js HTTP/1.1" 200 0
+[24/Nov/2026 08:46:08] "HEAD /static/usuario/css/auth.css HTTP/1.1" 200 0
+[24/Nov/2026 08:46:08] "HEAD /static/usuario/images/hephys-pergamino.svg HTTP/1.1" 200 0
+[24/Nov/2026 08:46:08] "HEAD /static/usuario/js/errores_acceso.js HTTP/1.1" 200 0
+[24/Nov/2026 08:46:08] "HEAD /static/usuario/js/mostrar_password.js HTTP/1.1" 200 0
+[24/Nov/2026 08:46:08] "HEAD /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 200 0
+[24/Nov/2026 08:46:08] "HEAD /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 200 0
+[24/Nov/2026 08:46:08] "HEAD /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 200 0
+[24/Nov/2026 08:46:08] "HEAD /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 200 0
+[24/Nov/2026 08:49:09] "GET /login/ HTTP/1.1" 302 0
+[24/Nov/2026 08:49:09] "GET /administrador/ HTTP/1.1" 200 8102
+[24/Nov/2026 08:49:09] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[24/Nov/2026 08:49:09] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[24/Nov/2026 08:49:09] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[24/Nov/2026 08:49:09] "GET /static/css/institucional.css HTTP/1.1" 200 15732
+[24/Nov/2026 08:49:09] "GET /static/css/topbar.css HTTP/1.1" 200 3972
+[24/Nov/2026 08:49:09] "GET /static/css/sidebar.css HTTP/1.1" 200 2508
+[24/Nov/2026 08:49:09] "GET /static/css/base.css HTTP/1.1" 200 3371
+[24/Nov/2026 08:49:09] "GET /static/css/boton_regresar.css HTTP/1.1" 200 597
+[24/Nov/2026 08:49:09] "GET /static/administrador/css/tramites_administrador.css HTTP/1.1" 200 6282
+[24/Nov/2026 08:49:09] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[24/Nov/2026 08:49:09] "GET /static/js/utilidades.js HTTP/1.1" 304 0
+[24/Nov/2026 08:49:09] "GET /static/js/navegacion_portal.js HTTP/1.1" 304 0
+[24/Nov/2026 08:49:09] "GET /static/js/ciclo_pagina.js HTTP/1.1" 304 0
+[24/Nov/2026 08:49:10] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 304 0
+Not Found: /favicon.ico
+[WARNING] django.request: Not Found: /favicon.ico
+[24/Nov/2026 08:49:10] "GET /favicon.ico HTTP/1.1" 404 5438
+[24/Nov/2026 08:49:17] "GET /administrador/ HTTP/1.1" 302 0
+[24/Nov/2026 08:49:17] "GET /login/?next=/administrador/ HTTP/1.1" 200 3869
+[24/Nov/2026 08:49:18] "GET /static/vendor/bootstrap/bootstrap.min.css HTTP/1.1" 304 0
+[24/Nov/2026 08:49:18] "GET /static/vendor/fontawesome/css/fontawesome.min.css HTTP/1.1" 304 0
+[24/Nov/2026 08:49:18] "GET /static/vendor/fontawesome/css/solid.min.css HTTP/1.1" 304 0
+[24/Nov/2026 08:49:18] "GET /static/vendor/bootstrap/bootstrap.bundle.min.js HTTP/1.1" 304 0
+[24/Nov/2026 08:49:18] "GET /static/usuario/css/auth.css HTTP/1.1" 304 0
+[24/Nov/2026 08:49:18] "GET /static/js/ciclo_pagina.js HTTP/1.1" 304 0
+[24/Nov/2026 08:49:18] "GET /static/css/base.css HTTP/1.1" 200 3371
+[24/Nov/2026 08:49:18] "GET /static/usuario/js/errores_acceso.js HTTP/1.1" 304 0
+[24/Nov/2026 08:49:18] "GET /static/usuario/images/hephys-pergamino.svg HTTP/1.1" 304 0
+[24/Nov/2026 08:49:18] "GET /static/usuario/js/mostrar_password.js HTTP/1.1" 200 902
+[24/Nov/2026 08:49:18] "GET /static/usuario/images/facultad-bordes-limpios.webp HTTP/1.1" 304 0
+[24/Nov/2026 08:49:18] "GET /static/vendor/fontawesome/webfonts/fa-solid-900.woff2 HTTP/1.1" 200 158220
+Not Found: /favicon.ico
+[WARNING] django.request: Not Found: /favicon.ico
+[24/Nov/2026 08:49:18] "GET /favicon.ico HTTP/1.1" 404 5438
+[24/Nov/2026 08:53:40] "GET /login/ HTTP/1.1" 200 3869

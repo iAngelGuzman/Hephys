@@ -1,5 +1,5 @@
 """
-Servicios transaccionales del módulo Traspaso de Asignaturas (HEP-12/13).
+Servicios transaccionales de Equivalencia/Revalidación de EE (HEP-11 y HEP-12).
 
 La solicitud, el expediente y sus detalles se crean dentro de una sola
 transacción: si falla cualquier detalle, no queda una solicitud a medias.

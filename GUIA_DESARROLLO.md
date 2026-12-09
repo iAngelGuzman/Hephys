@@ -21,11 +21,9 @@ no se desordene. Primero instala el proyecto siguiendo el [README](README.md).
 - Del lado del alumno: la pantalla **Trámites Escolares** (las tarjetas con
   buscador), "Mis solicitudes" y el historial.
 
-**Lo que falta (tu trabajo):** las pantallas de los cuatro trámites heredados.
-Las tarjetas de **Acreditación de Inglés** (HEP-09/HEP-10) y **Traspaso de
-Asignaturas** (HEP-12/HEP-13/HEP-15) ya tienen flujo completo; las otras cuatro
-tarjetas todavía tienen un botón **Solicitar** que no lleva a ningún lado. Los
-cuatro flujos heredados son:
+**Alcance del catálogo.** Acreditación de Inglés (HEP-09 y HEP-10) y
+Equivalencia/Revalidación de EE (HEP-11, HEP-12 y HEP-15) tienen flujo
+completo. Las otras cuatro fichas describen trámites heredados:
 
 | Trámite | Tipo en `Solicitud.TipoTramite` | Quién revisa |
 |---|---|---|
@@ -34,11 +32,10 @@ cuatro flujos heredados son:
 | Examen extraordinario / título de suficiencia | `extraordinario`, `suficiencia` | Secretaria de grupo |
 | Altas / bajas de experiencias educativas | `alta`, `baja` | Secretaría Académica → secretaria de grupo |
 
-> **Alcance del tablero.** Además de estos cuatro flujos, el tablero incluye
-> dos módulos nuevos: Acreditación de Inglés (HEP-09 y HEP-10) y Traspaso de
-> Asignaturas (HEP-12, HEP-13 y HEP-15). Inglés incluye carga segura y panel de
-> validación; Traspaso incluye modelos, migraciones, coordinación y resolución
-> final. La verificación de los cuatro roles, persistencia y bitácora de
+> **Evidencias del tablero.** Inglés incluye carga segura y resolución de
+> Secretaría Académica. Equivalencia/Revalidación incluye modelos,
+> migraciones, panel de Coordinación y resolución final. Secretaría Académica
+> tiene acceso al informe HEP-14. La verificación de los cuatro roles y la bitácora de
 > HEP-08 está en [`docs/HEP-08.md`](docs/HEP-08.md). El estado de los checklists
 > de Trello y la implementación se registran por separado en `TABLERO.md`.
 > El procedimiento de revisión de Inglés y la evidencia de sus pruebas están
@@ -67,6 +64,26 @@ plantillas.
 
 Lee esos archivos antes de escribir lógica nueva: es probable que lo que
 necesitas ya esté ahí.
+
+### Preparación para la integración institucional
+
+HEP-16 a HEP-18 corresponden a la base institucional de Hephys. Este inventario
+documenta la versión local para compararla con la versión aprobada cuando se
+reciba.
+
+| Componente | Dónde revisarlo antes de integrar |
+|---|---|
+| Acreditación de Inglés | Rutas de solicitudes y del panel de Secretaría Académica, modelo `ComprobanteIngles`, migración 0004, servicio de solicitud y [resolución cifrada](docs/HEP-10.md). |
+| Equivalencia/Revalidación | Rutas de solicitud, Coordinación y Secretaría Académica, [modelo y migración 0005](docs/HEP-12.md), y [pruebas del flujo](tests/test_traspaso.py). La migración 0006 homologa la etiqueta del trámite. |
+| Informe de estudiantes | [Rango de fechas, conteo y estado histórico](docs/HEP-14.md) a partir de las solicitudes y sus movimientos de bitácora. |
+| Controles compartidos | Autenticación, roles, filtros de expedientes, almacenamiento privado, bitácora y configuración MySQL. Revisa los cambios en estos componentes con la versión recibida. |
+
+Registra el repositorio y la revisión aprobada antes de comparar las bases.
+En una copia de prueba, revisa `python manage.py migrate --plan` antes de
+aplicar migraciones. Ejecuta `python manage.py verificar_bd` para comprobar
+las tablas y columnas y repite los recorridos de ambos módulos con cuentas
+ficticias. Conserva la versión evaluada, el resultado de MySQL y el registro
+de pruebas para HEP-17 y HEP-18.
 
 ---
 

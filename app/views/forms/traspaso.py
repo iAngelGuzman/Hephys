@@ -1,4 +1,4 @@
-"""Formularios del módulo Traspaso de Asignaturas (HEP-12/13)."""
+"""Formularios de Equivalencia/Revalidación de EE (HEP-11 y HEP-12)."""
 
 from decimal import Decimal
 

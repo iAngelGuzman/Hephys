@@ -89,7 +89,7 @@ python manage.py test
 |---|---|
 | `README.md` | Estado actual, instalación, rutas, esquema y seguridad. |
 | `GUIA_DESARROLLO.md` | Cómo continuar el proyecto y agregar trámites. |
-| `TABLERO.md` | Trazabilidad entre las tarjetas HEP-01 a HEP-28 y el repositorio. |
+| `TABLERO.md` | Trazabilidad entre las tarjetas vigentes HEP-01 a HEP-24 y el repositorio. |
 | `database/README.md` | Esquema MySQL, tablas eliminadas y decisiones de persistencia. |
 | `postman/README.md` | Cómo ejecutar la colección de pruebas manuales. |
 

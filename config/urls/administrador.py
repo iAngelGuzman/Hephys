@@ -1,5 +1,6 @@
 from django.urls import path
 from app.views import administracion as views
+from app.views.informes import resultados_estudiantes
 
 app_name = "administrador"
 urlpatterns = [
@@ -27,6 +28,7 @@ urlpatterns = [
     path("usuarios/editar/<int:user_id>/", views.editar_usuario, name="editar_usuario"),
     path("pendientes/", views.solicitudes_pendientes, name="solicitudes_pendientes"),
     path("historial/", views.historial_solicitudes, name="historial_solicitudes"),
+    path("resultados-estudiantes/", resultados_estudiantes, name="resultados_estudiantes"),
     path("aprobar/<int:pk>/", views.aprobar_solicitud, name="aprobar_solicitud"),
     path("rechazar/<int:pk>/", views.rechazar_solicitud, name="rechazar_solicitud"),
 ]

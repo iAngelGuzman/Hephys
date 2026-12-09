@@ -1,0 +1,397 @@
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <link rel="icon" type="image/png" href="/static/icons/hephysicon.png" />
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#12489e" />
+    <title>Historial de solicitudes · Hephys</title>
+    <link rel="stylesheet" href="/static/vendor/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="/static/vendor/fontawesome/css/fontawesome.min.css" />
+    <link rel="stylesheet" href="/static/vendor/fontawesome/css/solid.min.css" />
+    <link rel="stylesheet" href="/static/css/base.css" />
+    
+
+<link rel="stylesheet" href="/static/css/topbar.css" />
+<link rel="stylesheet" href="/static/css/sidebar.css" />
+<link rel="stylesheet" id="ultimo-estilo-compartido" href="/static/css/boton_regresar.css" />
+
+
+<link rel="stylesheet" href="/static/solicitud/css/lista_solicitudes.css" />
+
+<link rel="stylesheet" href="/static/vendor/datatables/dataTables.bootstrap5.min.css" />
+
+
+
+<link rel="stylesheet" id="estilos-institucionales" href="/static/css/institucional.css" />
+<link rel="expect" href="#contexto-pagina" blocking="render" />
+
+
+  </head>
+  <body class="hephys-app d-flex flex-column p-0 ">
+    
+
+<a class="skip-link" href="#contenido-principal">Saltar al contenido</a>
+<header class="topbar navbar fixed-top flex-nowrap">
+  <div class="topbar-brand d-flex align-items-center">
+    <button class="sidebar-toggle d-grid d-lg-none flex-shrink-0 p-0" type="button" data-bs-toggle="offcanvas"
+            data-bs-target="#menuLateral" aria-controls="menuLateral" aria-label="Abrir menú de navegación">
+      <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
+    <a class="brand-link d-inline-flex align-items-baseline text-decoration-none" href="/login/" aria-label="Hephys, inicio">
+  <strong class="flex-shrink-0">Hephys</strong>
+  <small>Sistema de trámites escolares</small>
+</a>
+
+  </div>
+
+  <div class="dropdown user-menu ms-auto">
+    
+    <button class="profile-button dropdown-toggle d-flex align-items-center text-start" id="btnMenuUsuario" type="button"
+            data-bs-toggle="dropdown" data-bs-auto-close="outside" data-bs-offset="0,10" aria-expanded="false"
+            aria-controls="userDropdown" aria-label="Abrir perfil de academica">
+      <i class="fa-solid fa-user profile-icon d-grid flex-shrink-0 rounded-circle" aria-hidden="true"></i>
+      <strong class="profile-name text-truncate">academica</strong>
+      <i class="fa-solid fa-chevron-down profile-chevron flex-shrink-0" aria-hidden="true"></i>
+    </button>
+    <div id="userDropdown" class="dropdown-menu dropdown-menu-end user-dropdown p-0 overflow-hidden" aria-labelledby="btnMenuUsuario">
+      <div class="user-dropdown-header d-grid">
+        <strong>academica</strong>
+        <span>Secretaría Académica</span>
+      </div>
+      
+      <form class="user-dropdown-actions" method="post" action="/logout/">
+        <input type="hidden" name="csrfmiddlewaretoken" value="LKDJr1dYTXVHXCPJFAXYJVtc2DOYrVF8UPrqySx5TSKqGOUJpUlwtUpjAk8pOdTs">
+        <button type="submit" class="dropdown-item logout-link d-flex align-items-center fw-semibold">
+          <i class="fa-solid fa-arrow-right-from-bracket" aria-hidden="true"></i>
+          Cerrar sesión
+        </button>
+      </form>
+    </div>
+    
+  </div>
+</header>
+
+
+<aside class="sidebar offcanvas-lg offcanvas-start" tabindex="-1" id="menuLateral" aria-labelledby="tituloMenuLateral">
+<div class="offcanvas-header d-lg-none"><h2 class="offcanvas-title" id="tituloMenuLateral">Menú principal</h2><button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" data-bs-target="#menuLateral" aria-label="Cerrar menú"></button></div>
+<div class="offcanvas-body d-flex flex-column overflow-y-auto">
+<div class="sidebar-intro"><span class="sidebar-eyebrow d-block">ESPACIO DE TRABAJO</span><strong>Secretaría Académica</strong></div>
+<nav class="d-flex flex-column gap-1" aria-label="Navegación principal">
+
+<a href="/administrador/" class="menu-item d-flex align-items-center text-decoration-none">
+  <i class="fa-solid fa-sliders" aria-hidden="true"></i>
+  <span>Configuración académica</span>
+</a>
+
+<a href="/administrador/usuarios/" class="menu-item d-flex align-items-center text-decoration-none">
+  <i class="fa-solid fa-users" aria-hidden="true"></i>
+  <span>Control de usuarios</span>
+</a>
+
+<a href="/administrador/pendientes/" class="menu-item d-flex align-items-center text-decoration-none">
+  <i class="fa-solid fa-inbox" aria-hidden="true"></i>
+  <span>Solicitudes pendientes</span>
+</a>
+
+<a href="/administrador/historial/" class="menu-item d-flex align-items-center text-decoration-none activo" aria-current="page">
+  <i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i>
+  <span>Historial de solicitudes</span>
+</a>
+
+
+</nav>
+<div class="sidebar-institution d-flex flex-column align-items-start"><span class="institution-icon d-grid"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></span><strong>Universidad Veracruzana</strong><span>Facultad de Estadística<br />e Informática</span><small>Región Xalapa</small></div>
+</div>
+</aside>
+
+
+<main class="contenido d-flex flex-column" id="contenido-principal" tabindex="-1" data-cuenta="2:administrador:academica">
+<div class="contexto-pagina" id="contexto-pagina">
+<nav class="ruta-institucional" aria-label="Ubicación">
+  <ol class="list-unstyled d-flex flex-wrap m-0 row-gap-1 column-gap-2">
+    
+    <li class="d-flex align-items-center gap-2">
+      
+      
+        <a href="/" class="text-decoration-underline">Portal institucional</a>
+      
+    </li>
+    
+    <li class="d-flex align-items-center gap-2">
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+      
+        <a href="/administrador/" class="text-decoration-underline">Secretaría Académica</a>
+      
+    </li>
+    
+    <li class="d-flex align-items-center gap-2">
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+      
+        <span aria-current="page">Historial de solicitudes</span>
+      
+    </li>
+    
+  </ol>
+</nav>
+
+</div>
+
+<div class="mensajes" aria-live="polite">
+  
+    
+      <div class="mensaje mensaje--success" role="alert">La solicitud se aprobó correctamente.</div>
+    
+  
+</div>
+
+
+
+
+<div class="contenedor">
+    <h1>Historial de solicitudes</h1>
+
+    <div class="filtros">
+        <div class="campo">
+  <label for="buscarSolicitud">Buscar por trámite, folio o matrícula</label>
+  <input type="text" id="buscarSolicitud" placeholder="Buscar..." />
+</div>
+
+
+        <div class="campo">
+            <label>Tipo de trámite</label>
+            <select id="filtroTipo">
+                <option value="">Todos</option>
+                <option value="alta">Alta de Experiencias Educativas</option>
+                <option value="baja">Baja de Experiencias Educativas</option>
+                <option value="justificante">Justificante Médico</option>
+                <option value="constancia">Constancia de Estudios</option>
+                <option value="ingles">Acreditación de Inglés</option>
+                <option value="traspaso">Traspaso de Asignaturas</option>
+            </select>
+        </div>
+
+        <div class="campo">
+            <label>Estado</label>
+            <select id="filtroEstado">
+                <option value="">Todos</option>
+                <option value="aceptada">Aceptada</option>
+                <option value="rechazada">Rechazada</option>
+                <option value="rechazada_academica">Rechazada por Secretaría Académica</option>
+            </select>
+        </div>
+
+        <button type="button" class="btn-limpiar" id="btnLimpiar">
+  Limpiar filtros
+</button>
+
+    </div>
+
+    <div class="simbologia-tramites">
+        <span class="simbologia-titulo">Simbología de trámites:</span>
+        <div class="simbologia-items">
+            <span class="item-simbologia"><span class="punto-color rosa"></span> Altas de EE</span>
+            <span class="item-simbologia"><span class="punto-color morado"></span> Bajas de EE</span>
+            <span class="item-simbologia"><span class="punto-color turquesa"></span> Justificantes</span>
+            <span class="item-simbologia"><span class="punto-color naranja"></span> Constancias</span>
+            <span class="item-simbologia"><span class="punto-color verde"></span> Traspasos</span>
+        </div>
+    </div>
+
+    <div class="tabla tabla-interactiva">
+        <table data-tabla-interactiva>
+            <thead>
+                <tr>
+                    <th>Folio</th>
+                    <th>Matrícula</th>
+                    <th>Nombre del estudiante</th>
+                    <th>Fecha</th>
+                    <th>Tipo de trámite</th>
+                    <th>Estado</th>
+                    <th>Acción</th>
+                </tr>
+            </thead>
+
+            <tbody id="tablaSolicitudes">
+                
+                <tr 
+                    data-tipo="ingles" 
+                    data-estado="aceptada"
+                    data-matricula="S24000001"
+                >
+                    <td>S00001</td>
+                    
+                    <td>
+                      
+                        S24000001
+                      
+                    </td>
+
+                    <td>Ana Pérez López</td>
+                    <td data-order="20261126214942">26/11/2026</td>
+                    <td>
+                        <span class="badge  morado ">
+                            Acreditación de Inglés
+                        </span>
+                    </td>
+                    <td>
+                        <span class="badge  verde ">
+                            Aceptada
+                        </span>
+                    </td>
+                    <td>
+                        <button type="button" class="btn-abrir" data-abrir-solicitud="1">
+  Ver detalles
+</button>
+
+                    </td>
+                </tr>
+                
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+
+<div
+  id="modalSolicitud"
+  class="modal-overlay"
+  data-url-horario="/estudiante/ver-horario/0/"
+  data-url-comprobante="/estudiante/ver-comprobante/"
+  data-url-documento-medico="/estudiante/ver-documento-medico/0/"
+  data-url-comprobante-ingles="/estudiante/ver-comprobante-ingles/0/"
+  data-url-resolucion="/estudiante/ver-resolucion/0/"
+>
+  <div class="modal-contenido">
+    <div class="modal-header">
+      <div>
+        <h2>Información de la solicitud</h2>
+        <p id="modalFolio">Folio</p>
+      </div>
+      <button type="button" class="modal-cerrar" data-cerrar-modal aria-label="Cerrar">
+        &times;
+      </button>
+    </div>
+
+    <div class="modal-body">
+      
+      <div class="modal-seccion">
+        <h3>Datos del estudiante</h3>
+        <div class="modal-grid">
+          <div class="dato">
+            <span>Nombre completo</span>
+            <strong id="modalNombre">-</strong>
+          </div>
+          <div class="dato">
+            <span>Matrícula</span>
+            <strong id="modalMatricula">-</strong>
+          </div>
+          <div class="dato">
+            <span>Programa educativo</span>
+            <strong id="modalCarrera">-</strong>
+          </div>
+        </div>
+      </div>
+      
+
+      <div class="modal-seccion">
+        <h3>Datos del trámite</h3>
+        <div class="modal-grid">
+          <div class="dato">
+            <span>Tipo de trámite</span>
+            <strong id="modalTipo">-</strong>
+          </div>
+          <div class="dato" data-dato-materia>
+            <span>Experiencia Educativa</span>
+            <strong id="modalMateria">-</strong>
+          </div>
+          <div class="dato" data-dato-materia>
+            <span>NRC de la materia</span>
+            <strong id="modalNrc">-</strong>
+          </div>
+          <div class="dato" data-dato-materia>
+            <span>Maestro / Docente</span>
+            <strong id="modalMaestro">-</strong>
+          </div>
+          <div class="dato" data-dato-materia>
+            <span>Estatus de inscripción</span>
+            <strong id="modalInscripcion">-</strong>
+          </div>
+          <div class="dato" data-dato-justificante>
+            <span>Días de inasistencia</span>
+            <strong id="modalInasistencia">-</strong>
+          </div>
+          <div class="dato" data-dato-justificante>
+            <span>Días autorizados</span>
+            <strong id="modalDiasAutorizados">-</strong>
+          </div>
+          <div class="dato" data-dato-pago>
+            <span>Folio de pago</span>
+            <strong id="modalFolioPago">-</strong>
+          </div>
+          <div class="dato">
+            <span>Fecha de solicitud</span>
+            <strong id="modalFecha">-</strong>
+          </div>
+          <div class="dato">
+            <span>Estado</span>
+            <strong id="modalEstado">-</strong>
+          </div>
+          <div class="dato dato--completo oculto" data-dato-traspaso>
+            <span>Institución de origen</span>
+            <strong id="modalInstitucionOrigen">-</strong>
+          </div>
+          <div class="dato dato--completo oculto" data-dato-traspaso>
+            <span>Materias de origen</span>
+            <strong id="modalMateriasOrigen">-</strong>
+          </div>
+          <div class="dato dato--completo oculto" id="contenedorMotivoBaja">
+            <span id="etiquetaMotivo">Motivo de la baja</span>
+            <strong id="modalMotivoBaja">-</strong>
+          </div>
+          <div class="dato dato--completo oculto" id="contenedorObservaciones">
+            <span>Observaciones</span>
+            <strong id="modalObservaciones">-</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-seccion">
+        <h3>Documentos</h3>
+        <div class="documentos" id="modalDocumentosContenedor">
+          <p class="documentos-vacio">No hay documentos adjuntos para esta solicitud.</p>
+        </div>
+      </div>
+    </div>
+
+    
+  </div>
+</div>
+
+<script id="solicitudes-data" type="application/json">[{"id": 1, "nombre": "Ana P\u00e9rez L\u00f3pez", "matricula": "S24000001", "carrera": "Lic. en Ingenier\u00eda de Software", "tipo_tramite": "ingles", "tipo_tramite_display": "Acreditaci\u00f3n de Ingl\u00e9s", "materia_nombre": "", "materia_nrc": "", "materia_maestro": "", "status_inscripcion": "-", "fecha_solicitud": "26/11/2026", "estado": "aceptada", "estado_display": "Aceptada", "dictamen": "Comprobante revisado en el entorno de prueba.", "motivo_rechazo": "", "observaciones": "Comprobante de prueba", "motivo_baja": "", "motivo_constancia": "", "motivo_justificante": "", "inasistencia": "", "inasistencia_inicio": "", "inasistencia_fin": "", "dias_autorizados": "", "tiene_documento_medico": false, "tiene_horario": false, "tiene_comprobante_ingles": true, "tiene_resolucion": true, "tiene_traspaso": false, "traspaso": null, "papeletas": []}]</script>
+
+</main>
+<footer class="pie-institucional">Facultad de Estadística e Informática · Región Xalapa</footer>
+
+
+    <script src="/static/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="/static/js/ciclo_pagina.js"></script>
+    
+<script src="/static/js/utilidades.js"></script>
+<div id="scripts-pagina" hidden>
+<script src="/static/solicitud/js/detalle_solicitud.js"></script>
+
+
+<script src="/static/vendor/datatables/dataTables.min.js"></script>
+<script src="/static/vendor/datatables/dataTables.bootstrap5.min.js"></script>
+<script src="/static/js/tablas_interactivas.js"></script>
+
+
+</div>
+<script src="/static/js/navegacion_portal.js"></script>
+
+  </body>
+</html>

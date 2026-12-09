@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% load navegacion tablas %}
+
+{% block content %}
+<div class="contenedor">
+  <h1>{% titulo_pagina %}</h1>
+  <p>Consulta las solicitudes de Acreditación de Inglés y Equivalencia/Revalidación de EE registradas en Hephys. La población del informe son los estudiantes con solicitudes en el periodo.</p>
+
+  <form method="get" class="row g-2 align-items-end mb-3">
+    {% for campo in periodo %}
+      <div class="col-12 col-sm-auto">
+        {{ campo.label_tag }}
+        {{ campo }}
+      </div>
+    {% endfor %}
+    <div class="col-12 col-sm-auto">
+      <button type="submit" class="btn btn-primary">Consultar</button>
+    </div>
+    {% if periodo.errors %}
+      <div class="col-12 text-danger" role="alert">
+        {% for campo in periodo %}
+          {% for error in campo.errors %}<p class="mb-0">{{ campo.label }}. {{ error }}</p>{% endfor %}
+        {% endfor %}
+      </div>
+    {% endif %}
+  </form>
+
+  {% if corte %}
+    <section class="mb-3" aria-labelledby="resumenResultados">
+      <h2 id="resumenResultados" class="h5">Resumen del {{ desde|date:"d/m/Y" }} al {{ corte|date:"d/m/Y" }}</h2>
+      <p class="mb-2"><strong>{{ total_estudiantes }}</strong> estudiantes con solicitudes y <strong>{{ total_solicitudes }}</strong> solicitudes.</p>
+      <ul class="list-inline mb-2">
+        {% for fila in resumen %}
+          <li class="list-inline-item border rounded px-2 py-1 mb-1">{{ fila.estatus_corte }} <strong>{{ fila.total }}</strong></li>
+        {% endfor %}
+      </ul>
+    </section>
+    <div class="table-responsive">
+      <table class="table table-sm table-striped align-middle">
+        <caption class="visually-hidden">Solicitudes y estado según el último movimiento de bitácora al corte</caption>
+        <thead>
+          <tr>
+            <th scope="col">Folio</th>
+            <th scope="col">Matrícula</th>
+            <th scope="col">Trámite</th>
+            <th scope="col">Fecha de solicitud</th>
+            <th scope="col">Estado al corte</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for solicitud in pagina %}
+            <tr>
+              <td>{{ solicitud.folio|default:"—" }}</td>
+              <td>{{ solicitud.estudiante.matricula }}</td>
+              <td>{{ solicitud.get_tipo_tramite_display }}</td>
+              <td>{{ solicitud.fecha_solicitud|date:"d/m/Y" }}</td>
+              <td>{{ solicitud.estatus_corte }}</td>
+            </tr>
+          {% empty %}
+            <tr><td colspan="5">No hay solicitudes de estos trámites en el periodo.</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% if pagina.has_other_pages %}{% paginacion_tabla pagina %}{% endif %}
+  {% endif %}
+</div>
+{% endblock %}

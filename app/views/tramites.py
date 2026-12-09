@@ -22,16 +22,6 @@ DetalleTraspasoFormSet = formset_factory(
 def lista_tramites(request):
     tramites = [
         {
-            "titulo": TITULOS_POR_RUTA["solicitud:solicitar_ingles"],
-            "descripcion": (
-                "Envía tu comprobante PDF para iniciar el trámite de "
-                "acreditación de Inglés."
-            ),
-            "icono": "certificate.jpg",
-            "icono_fa": "fa-language",
-            "url": reverse("solicitud:solicitar_ingles"),
-        },
-        {
             "titulo": "Justificante Médico",
             "descripcion": "Documento que certifica una inasistencia por motivos de salud.",
             "icono": "Justificantes.jpg",
@@ -57,6 +47,16 @@ def lista_tramites(request):
             "descripcion": "Solicitud para dar de alta o baja materias inscritas.",
             "icono": "course.jpg",
             "icono_fa": "fa-arrow-right-arrow-left",
+        },
+        {
+            "titulo": TITULOS_POR_RUTA["solicitud:solicitar_ingles"],
+            "descripcion": (
+                "Envía tu comprobante PDF para iniciar el trámite de "
+                "acreditación de Inglés."
+            ),
+            "icono": "certificate.jpg",
+            "icono_fa": "fa-language",
+            "url": reverse("solicitud:solicitar_ingles"),
         },
         {
             "titulo": TITULOS_POR_RUTA["solicitud:solicitar_traspaso"],
@@ -108,7 +108,7 @@ def solicitar_ingles(request):
 @rol_requerido(User.Rol.ALUMNO)
 def solicitar_traspaso(request):
     """
-    Formulario de Traspaso de Asignaturas (HEP-12).
+    Formulario de Equivalencia/Revalidación de EE.
 
     El alumno captura la procedencia y una o varias materias con su
     calificación. La solicitud, el expediente y los detalles se guardan en
@@ -136,7 +136,7 @@ def solicitar_traspaso(request):
             else:
                 messages.success(
                     request,
-                    "Solicitud de Traspaso de Asignaturas enviada correctamente.",
+                    "Solicitud de Equivalencia/Revalidación enviada correctamente.",
                 )
                 return redirect("estudiante:mis_solicitudes")
     else:

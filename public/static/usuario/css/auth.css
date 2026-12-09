@@ -50,17 +50,6 @@
   margin-block:auto;
 }
 
-.auth-login-intro {
-  text-align:center;
-}
-
-.auth-login-brand {
-  display:block;
-  width:min(100%,15rem);
-  height:auto;
-  margin-inline:auto;
-}
-
 .auth-login-intro h1 {
   margin:0.75rem 0 0;
   font-size:1.3125rem;

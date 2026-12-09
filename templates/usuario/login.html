@@ -4,9 +4,9 @@
 {% block body_class %}auth-login{% endblock %}
 
 {% block content %}
-<header class="auth-login-intro mb-3">
-  <img class="auth-login-brand" src="{% static 'usuario/images/hephys-pergamino.svg' %}"
-       width="340" height="233" alt="Hephys. Todos tus trámites, en un solo sistema">
+<header class="auth-login-intro text-center mb-3">
+  <img class="img-fluid h-100 d-block mx-auto" src="{% static 'usuario/images/hephys-logo.png' %}"
+       width="320" alt="Hephys">
   <h1>{% titulo_pagina %}</h1>
   {% if error_acceso or messages %}
   <div class="mt-2">

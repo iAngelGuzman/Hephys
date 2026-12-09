@@ -12,13 +12,27 @@ las tablas del modelo relacional existen.
 from django.core.management.base import BaseCommand, CommandError
 from django.db import connection
 
-TABLAS_REQUERIDAS = (
-    "usuarios",
-    "estudiantes",
-    "secretarias",
-    "tramites",
-    "bitacora_transaccional",
-    "comprobantes_pago",
+from app.models.estudiante import Estudiante
+from app.models.secretaria import Secretaria
+from app.models.solicitud import (
+    BitacoraTransaccional,
+    ComprobanteIngles,
+    ComprobantePago,
+    Solicitud,
+)
+from app.models.traspaso import DetalleTraspaso, Traspaso
+from app.models.usuario import User
+
+MODELOS_REQUERIDOS = (
+    User,
+    Estudiante,
+    Secretaria,
+    Solicitud,
+    BitacoraTransaccional,
+    ComprobantePago,
+    ComprobanteIngles,
+    Traspaso,
+    DetalleTraspaso,
 )
 
 TABLAS_EN_DESUSO = (
@@ -69,6 +83,26 @@ class Command(BaseCommand):
                 """
             )
             tablas = cursor.fetchall()
+            existentes = {nombre for nombre, _ in tablas}
+            errores_esquema = []
+            for modelo in MODELOS_REQUERIDOS:
+                tabla = modelo._meta.db_table
+                if tabla not in existentes:
+                    errores_esquema.append(f"Falta la tabla {tabla}")
+                    continue
+                columnas = {
+                    campo.name
+                    for campo in connection.introspection.get_table_description(cursor, tabla)
+                }
+                faltantes = sorted(
+                    campo.column
+                    for campo in modelo._meta.local_concrete_fields
+                    if campo.column not in columnas
+                )
+                if faltantes:
+                    errores_esquema.append(
+                        f"Faltan columnas en {tabla}: {', '.join(faltantes)}"
+                    )
 
         self.stdout.write(self.style.SUCCESS("Conexión correcta"))
         self.stdout.write(f"  Motor:        {connection.vendor} ({connection.settings_dict['ENGINE']})")
@@ -85,19 +119,17 @@ class Command(BaseCommand):
                 )
             )
 
-        existentes = {nombre for nombre, _ in tablas}
-        faltantes = [tabla for tabla in TABLAS_REQUERIDAS if tabla not in existentes]
-        if faltantes:
-            self.stdout.write(
-                self.style.WARNING(
-                    "  Faltan tablas (corre `python manage.py migrate`): "
-                    + ", ".join(faltantes)
-                )
+        if errores_esquema:
+            raise CommandError(
+                "El esquema no coincide con los modelos de Hephys. "
+                "Revisa el historial y el plan de migraciones.\n"
+                + "\n".join(errores_esquema)
             )
-        else:
-            self.stdout.write(
-                self.style.SUCCESS("  Estructura del modelo relacional completa.")
+        self.stdout.write(
+            self.style.SUCCESS(
+                "  Tablas y columnas requeridas de Inglés y Equivalencia/Revalidación verificadas."
             )
+        )
 
         en_desuso = [tabla for tabla in TABLAS_EN_DESUSO if tabla in existentes]
         if en_desuso:

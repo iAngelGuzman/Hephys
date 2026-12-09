@@ -127,7 +127,7 @@ class TipoTramite(models.TextChoices):
     CONSTANCIA = "constancia", "Constancia de Estudios"
     JUSTIFICANTE = "justificante", "Justificante Médico"
     INGLES = "ingles", "Acreditación de Inglés"
-    TRASPASO = "traspaso", "Traspaso de Asignaturas"
+    TRASPASO = "traspaso", "Equivalencia/Revalidación de EE"
 
 
 class EstadoSolicitud(models.TextChoices):

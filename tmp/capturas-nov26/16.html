@@ -1,0 +1,385 @@
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <link rel="icon" type="image/png" href="/static/icons/hephysicon.png" />
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#12489e" />
+    <title>Traspaso de asignaturas · Hephys</title>
+    <link rel="stylesheet" href="/static/vendor/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="/static/vendor/fontawesome/css/fontawesome.min.css" />
+    <link rel="stylesheet" href="/static/vendor/fontawesome/css/solid.min.css" />
+    <link rel="stylesheet" href="/static/css/base.css" />
+    
+
+<link rel="stylesheet" href="/static/css/topbar.css" />
+<link rel="stylesheet" href="/static/css/sidebar.css" />
+<link rel="stylesheet" id="ultimo-estilo-compartido" href="/static/css/boton_regresar.css" />
+
+
+<link rel="stylesheet" href="/static/solicitud/css/traspaso.css" />
+
+
+<link rel="stylesheet" id="estilos-institucionales" href="/static/css/institucional.css" />
+<link rel="expect" href="#contexto-pagina" blocking="render" />
+
+
+  </head>
+  <body class="hephys-app d-flex flex-column p-0 ">
+    
+
+<a class="skip-link" href="#contenido-principal">Saltar al contenido</a>
+<header class="topbar navbar fixed-top flex-nowrap">
+  <div class="topbar-brand d-flex align-items-center">
+    <button class="sidebar-toggle d-grid d-lg-none flex-shrink-0 p-0" type="button" data-bs-toggle="offcanvas"
+            data-bs-target="#menuLateral" aria-controls="menuLateral" aria-label="Abrir menú de navegación">
+      <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
+    <a class="brand-link d-inline-flex align-items-baseline text-decoration-none" href="/login/" aria-label="Hephys, inicio">
+  <strong class="flex-shrink-0">Hephys</strong>
+  <small>Sistema de trámites escolares</small>
+</a>
+
+  </div>
+
+  <div class="dropdown user-menu ms-auto">
+    
+    <button class="profile-button dropdown-toggle d-flex align-items-center text-start" id="btnMenuUsuario" type="button"
+            data-bs-toggle="dropdown" data-bs-auto-close="outside" data-bs-offset="0,10" aria-expanded="false"
+            aria-controls="userDropdown" aria-label="Abrir perfil de Ana Pérez López">
+      <i class="fa-solid fa-user profile-icon d-grid flex-shrink-0 rounded-circle" aria-hidden="true"></i>
+      <strong class="profile-name text-truncate">Ana Pérez López</strong>
+      <i class="fa-solid fa-chevron-down profile-chevron flex-shrink-0" aria-hidden="true"></i>
+    </button>
+    <div id="userDropdown" class="dropdown-menu dropdown-menu-end user-dropdown p-0 overflow-hidden" aria-labelledby="btnMenuUsuario">
+      <div class="user-dropdown-header d-grid">
+        <strong>Ana Pérez López</strong>
+        <span>Alumno</span>
+      </div>
+      
+      <dl class="user-dropdown-details d-grid m-0">
+        
+        <dt>Usuario</dt>
+        <dd class="m-0">S24000001</dd>
+        
+        
+      </dl>
+      
+      <form class="user-dropdown-actions" method="post" action="/logout/">
+        <input type="hidden" name="csrfmiddlewaretoken" value="AkecVGRyUoua0Ej7s1ZNqfz8kNwV3g8QJp2T2xbFUjjTJQo7clnlaevfSuQmqyma">
+        <button type="submit" class="dropdown-item logout-link d-flex align-items-center fw-semibold">
+          <i class="fa-solid fa-arrow-right-from-bracket" aria-hidden="true"></i>
+          Cerrar sesión
+        </button>
+      </form>
+    </div>
+    
+  </div>
+</header>
+
+
+<aside class="sidebar offcanvas-lg offcanvas-start" tabindex="-1" id="menuLateral" aria-labelledby="tituloMenuLateral">
+<div class="offcanvas-header d-lg-none"><h2 class="offcanvas-title" id="tituloMenuLateral">Menú principal</h2><button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" data-bs-target="#menuLateral" aria-label="Cerrar menú"></button></div>
+<div class="offcanvas-body d-flex flex-column overflow-y-auto">
+<div class="sidebar-intro"><span class="sidebar-eyebrow d-block">ESPACIO DE TRABAJO</span><strong>Alumno</strong></div>
+<nav class="d-flex flex-column gap-1" aria-label="Navegación principal">
+
+<a href="/solicitudes/lista-tramites/" class="menu-item d-flex align-items-center text-decoration-none activo" aria-current="location">
+  <i class="fa-solid fa-grip" aria-hidden="true"></i>
+  <span>Trámites escolares</span>
+</a>
+
+<a href="/estudiante/mis-solicitudes/" class="menu-item d-flex align-items-center text-decoration-none">
+  <i class="fa-solid fa-folder-open" aria-hidden="true"></i>
+  <span>Mis solicitudes</span>
+</a>
+
+<a href="/estudiante/historial/" class="menu-item d-flex align-items-center text-decoration-none">
+  <i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i>
+  <span>Historial de solicitudes</span>
+</a>
+
+
+</nav>
+<div class="sidebar-institution d-flex flex-column align-items-start"><span class="institution-icon d-grid"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></span><strong>Universidad Veracruzana</strong><span>Facultad de Estadística<br />e Informática</span><small>Región Xalapa</small></div>
+</div>
+</aside>
+
+
+<main class="contenido d-flex flex-column" id="contenido-principal" tabindex="-1" data-cuenta="3:alumno:S24000001">
+<div class="contexto-pagina" id="contexto-pagina">
+<nav class="ruta-institucional" aria-label="Ubicación">
+  <ol class="list-unstyled d-flex flex-wrap m-0 row-gap-1 column-gap-2">
+    
+    <li class="d-flex align-items-center gap-2">
+      
+      
+        <a href="/" class="text-decoration-underline">Portal institucional</a>
+      
+    </li>
+    
+    <li class="d-flex align-items-center gap-2">
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+      
+        <a href="/solicitudes/lista-tramites/" class="text-decoration-underline">Alumno</a>
+      
+    </li>
+    
+    <li class="d-flex align-items-center gap-2">
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+      
+        <span aria-current="page">Traspaso de asignaturas</span>
+      
+    </li>
+    
+  </ol>
+</nav>
+
+</div>
+
+
+
+<div class="traspaso-form">
+  <h1>Traspaso de asignaturas</h1>
+  <p>
+    Registra las materias que cursaste en otra institución. Coordinación
+    revisará las equivalencias y Secretaría Académica emitirá el dictamen final.
+  </p>
+
+  <form method="post" novalidate>
+    <input type="hidden" name="csrfmiddlewaretoken" value="AkecVGRyUoua0Ej7s1ZNqfz8kNwV3g8QJp2T2xbFUjjTJQo7clnlaevfSuQmqyma">
+
+    <div class="panel">
+      <h2>Datos de la institución de origen</h2>
+      
+      <p>
+    <label for="id_institucion_origen">Institución de origen:</label>
+    <input type="text" name="institucion_origen" maxlength="200" required id="id_institucion_origen">
+    
+    
+  </p>
+
+  
+  <p>
+    <label for="id_carrera_origen">Carrera de origen:</label>
+    <input type="text" name="carrera_origen" maxlength="200" required id="id_carrera_origen">
+    
+    
+  </p>
+
+  
+  <p>
+    <label for="id_promedio_origen">Promedio de origen (opcional):</label>
+    <input type="number" name="promedio_origen" min="0" max="100" step="0.01" id="id_promedio_origen">
+    
+    
+  </p>
+
+  
+  <p>
+    <label for="id_semestre_origen">Semestre de origen (opcional):</label>
+    <input type="number" name="semestre_origen" min="1" max="12" id="id_semestre_origen">
+    
+    
+  </p>
+
+  
+  <p>
+    <label for="id_observaciones">Observaciones (opcional):</label>
+    <textarea name="observaciones" cols="40" rows="3" maxlength="300" placeholder="Información adicional del expediente." id="id_observaciones">
+</textarea>
+    
+    
+      
+    
+  </p>
+    </div>
+
+    <div class="panel">
+      <h2>Materias de origen</h2>
+      <input type="hidden" name="form-TOTAL_FORMS" value="3" id="id_form-TOTAL_FORMS"><input type="hidden" name="form-INITIAL_FORMS" value="0" id="id_form-INITIAL_FORMS"><input type="hidden" name="form-MIN_NUM_FORMS" value="1" id="id_form-MIN_NUM_FORMS"><input type="hidden" name="form-MAX_NUM_FORMS" value="1000" id="id_form-MAX_NUM_FORMS">
+      
+      
+      <div class="materia">
+        <h3>Materia 1</h3>
+        
+        <p>
+    <label for="id_form-0-materia_origen">Materia de origen:</label>
+    <input type="text" name="form-0-materia_origen" maxlength="200" id="id_form-0-materia_origen">
+    
+    
+  </p>
+
+  
+  <p>
+    <label for="id_form-0-clave_origen">Clave de origen (opcional):</label>
+    <input type="text" name="form-0-clave_origen" maxlength="50" id="id_form-0-clave_origen">
+    
+    
+  </p>
+
+  
+  <p>
+    <label for="id_form-0-creditos_origen">Créditos:</label>
+    <input type="number" name="form-0-creditos_origen" min="1" max="60" id="id_form-0-creditos_origen">
+    
+    
+  </p>
+
+  
+  <p>
+    <label for="id_form-0-calificacion_origen">Calificación:</label>
+    <input type="number" name="form-0-calificacion_origen" min="0" max="100" step="0.01" id="id_form-0-calificacion_origen">
+    
+    
+  </p>
+
+  
+  <p>
+    <label for="id_form-0-materia_destino_nombre">Materia equivalente en Hephys (opcional):</label>
+    <input type="text" name="form-0-materia_destino_nombre" maxlength="200" id="id_form-0-materia_destino_nombre">
+    
+    
+  </p>
+
+  
+  <p>
+    <label for="id_form-0-observaciones">Observaciones (opcional):</label>
+    <textarea name="form-0-observaciones" cols="40" rows="2" maxlength="300" id="id_form-0-observaciones">
+</textarea>
+    
+    
+      
+    
+  </p>
+      </div>
+      
+      <div class="materia">
+        <h3>Materia 2</h3>
+        
+        <p>
+    <label for="id_form-1-materia_origen">Materia de origen:</label>
+    <input type="text" name="form-1-materia_origen" maxlength="200" id="id_form-1-materia_origen">
+    
+    
+  </p>
+
+  
+  <p>
+    <label for="id_form-1-clave_origen">Clave de origen (opcional):</label>
+    <input type="text" name="form-1-clave_origen" maxlength="50" id="id_form-1-clave_origen">
+    
+    
+  </p>
+
+  
+  <p>
+    <label for="id_form-1-creditos_origen">Créditos:</label>
+    <input type="number" name="form-1-creditos_origen" min="1" max="60" id="id_form-1-creditos_origen">
+    
+    
+  </p>
+
+  
+  <p>
+    <label for="id_form-1-calificacion_origen">Calificación:</label>
+    <input type="number" name="form-1-calificacion_origen" min="0" max="100" step="0.01" id="id_form-1-calificacion_origen">
+    
+    
+  </p>
+
+  
+  <p>
+    <label for="id_form-1-materia_destino_nombre">Materia equivalente en Hephys (opcional):</label>
+    <input type="text" name="form-1-materia_destino_nombre" maxlength="200" id="id_form-1-materia_destino_nombre">
+    
+    
+  </p>
+
+  
+  <p>
+    <label for="id_form-1-observaciones">Observaciones (opcional):</label>
+    <textarea name="form-1-observaciones" cols="40" rows="2" maxlength="300" id="id_form-1-observaciones">
+</textarea>
+    
+    
+      
+    
+  </p>
+      </div>
+      
+      <div class="materia">
+        <h3>Materia 3</h3>
+        
+        <p>
+    <label for="id_form-2-materia_origen">Materia de origen:</label>
+    <input type="text" name="form-2-materia_origen" maxlength="200" id="id_form-2-materia_origen">
+    
+    
+  </p>
+
+  
+  <p>
+    <label for="id_form-2-clave_origen">Clave de origen (opcional):</label>
+    <input type="text" name="form-2-clave_origen" maxlength="50" id="id_form-2-clave_origen">
+    
+    
+  </p>
+
+  
+  <p>
+    <label for="id_form-2-creditos_origen">Créditos:</label>
+    <input type="number" name="form-2-creditos_origen" min="1" max="60" id="id_form-2-creditos_origen">
+    
+    
+  </p>
+
+  
+  <p>
+    <label for="id_form-2-calificacion_origen">Calificación:</label>
+    <input type="number" name="form-2-calificacion_origen" min="0" max="100" step="0.01" id="id_form-2-calificacion_origen">
+    
+    
+  </p>
+
+  
+  <p>
+    <label for="id_form-2-materia_destino_nombre">Materia equivalente en Hephys (opcional):</label>
+    <input type="text" name="form-2-materia_destino_nombre" maxlength="200" id="id_form-2-materia_destino_nombre">
+    
+    
+  </p>
+
+  
+  <p>
+    <label for="id_form-2-observaciones">Observaciones (opcional):</label>
+    <textarea name="form-2-observaciones" cols="40" rows="2" maxlength="300" id="id_form-2-observaciones">
+</textarea>
+    
+    
+      
+    
+  </p>
+      </div>
+      
+    </div>
+
+    <button type="submit" class="btn btn-primario">Enviar solicitud de traspaso</button>
+  </form>
+</div>
+
+</main>
+<footer class="pie-institucional">Facultad de Estadística e Informática · Región Xalapa</footer>
+
+
+    <script src="/static/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="/static/js/ciclo_pagina.js"></script>
+    
+<script src="/static/js/utilidades.js"></script>
+<div id="scripts-pagina" hidden></div>
+<script src="/static/js/navegacion_portal.js"></script>
+
+  </body>
+</html>

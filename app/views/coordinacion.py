@@ -1,5 +1,5 @@
 """
-Panel de coordinación académica para Traspaso de Asignaturas (HEP-13).
+Panel de Coordinación para Equivalencia/Revalidación de EE (HEP-12).
 
 Coordinación revisa las materias de origen, marca su equivalencia y turna el
 expediente a la Secretaría Académica. Todas las acciones se validan en el

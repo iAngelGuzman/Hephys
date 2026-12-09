@@ -240,7 +240,7 @@ def ver_comprobante_ingles(request, solicitud_id):
 )
 def ver_resolucion(request, solicitud_id):
     """
-    Descarga protegida de la resolución final (HEP-10/HEP-13).
+    Descarga protegida de la resolución final (HEP-10, HEP-12 y HEP-15).
 
     Solo se entrega a quien puede ver la solicitud: el alumno dueño, la
     secretaría de su grupo, coordinación (solo traspasos) o Secretaría

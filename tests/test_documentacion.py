@@ -16,8 +16,8 @@ class DocumentacionTests(SimpleTestCase):
         texto = (BASE_DIR / "TABLERO.md").read_text(encoding="utf-8")
         faltantes = [
             f"HEP-{numero:02d}"
-            for numero in range(1, 29)
-            if f"HEP-{numero:02d}" not in texto
+            for numero in range(1, 25)
+            if f"| [HEP-{numero:02d}](https://trello.com/c/" not in texto
         ]
         self.assertEqual(
             faltantes,

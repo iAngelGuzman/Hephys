@@ -213,5 +213,5 @@ def emitir_resolucion_ingles(solicitud, revisor):
 
 def emitir_resolucion_traspaso(solicitud, revisor):
     return emitir_resolucion(
-        solicitud, revisor, "Traspaso de Asignaturas"
+        solicitud, revisor, solicitud.get_tipo_tramite_display()
     )
